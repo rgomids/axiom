@@ -34,6 +34,18 @@
   Projects created by `project configure` carry no policy and block until an
   authored policy is installed.
 
+## [0.25.0](https://github.com/rgomids/axiom/compare/v0.24.2...v0.25.0) (2026-12-03)
+
+
+### Features
+
+* **runtime:** run Codex and Claude stages without permission prompts ([#403](https://github.com/rgomids/axiom/issues/403)) ([5cd783b](https://github.com/rgomids/axiom/commit/5cd783bd2ac8189a1b9c85a790472b5335139c78))
+
+
+### Bug Fixes
+
+* **workflow:** preserve and enforce canonical stage concurrency ([#405](https://github.com/rgomids/axiom/issues/405)) ([4270d5e](https://github.com/rgomids/axiom/commit/4270d5eabcca09430c382a0488562e31f7d07934))
+
 ## [0.24.2](https://github.com/rgomids/axiom/compare/v0.24.1...v0.24.2) (2026-11-17)
 
 
