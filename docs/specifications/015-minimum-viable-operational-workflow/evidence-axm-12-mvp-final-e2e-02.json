@@ -1,0 +1,1472 @@
+{
+  "schema_version": 1,
+  "attempt": "MVP-FINAL-E2E-02",
+  "outcome": "PARTIAL",
+  "backend_recommendation": "NO-GO",
+  "human_acceptance": "PENDING",
+  "source_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+  "release": "v0.25.0",
+  "entry_head": "b9f51bf0746a264457cc898f7a9a4633865bb634",
+  "branch": "docs/axm-12-mvp-final-e2e",
+  "pr_url": "https://github.com/rgomids/axiom/pull/407",
+  "preflight": {
+    "timestamp_utc": "2026-12-15T03:31:58Z",
+    "host": "ubuntu-arm-01",
+    "platform": "Linux aarch64",
+    "uid": 1002,
+    "branch": "docs/axm-12-mvp-final-e2e",
+    "entry_head": "b9f51bf0746a264457cc898f7a9a4633865bb634",
+    "main": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+    "tag": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+    "binary_sha256": "19eb8a14e452937c212d1940152128cf0b9342dd7c6a13ead6d3d3bb1f23c4c4",
+    "wip": "",
+    "claude_logged_in": false,
+    "codex_auth": "ChatGPT",
+    "executor_model": "gpt-6.1-sol",
+    "model_argv_observed": true,
+    "rate_limits_observed": {
+      "five_hour_used_percent": 10,
+      "weekly_used_percent": 12
+    },
+    "other_attempt02_processes_observed": false,
+    "previous_checksums_verified": 23,
+    "previous_summary_checksum_verified": true
+  },
+  "criterion_matrix": [
+    {
+      "criterion": "T01",
+      "contract_and_revision": "AXM-1 runbook 88f42a8d (2026-11-06)",
+      "previous_status": "UNVERIFIED",
+      "status": "UNVERIFIED",
+      "nature": "real installed + historical",
+      "baseline_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "measured_source_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "previous_evidence": {
+        "path": "evidence-axm-12-mvp-final-e2e-01.json",
+        "criterion": "T01"
+      },
+      "observation": "Current Project/bindings valid/ready; new bootstrap creation retained from 5cd783bd history, not rerun.",
+      "current_command": null,
+      "exit_code": null,
+      "evidence": "attempt 01 provenance retained; attempt 02 deterministic/read-only supplements only",
+      "limitations": "No new Runtime inference, remote product effect, human disposition or cross-host qualification; retained PASS binds only to unchanged source/artifact.",
+      "blocker": "Additional scoped real Runtime proof and/or human acceptance remains absent.",
+      "next_action": "Execute only under a specific grant; preserve original limits and independent review."
+    },
+    {
+      "criterion": "T02",
+      "contract_and_revision": "AXM-1 runbook 88f42a8d (2026-11-06)",
+      "previous_status": "BLOCKED",
+      "status": "BLOCKED",
+      "nature": "real diagnostic",
+      "baseline_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "measured_source_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "previous_evidence": {
+        "path": "evidence-axm-12-mvp-final-e2e-01.json",
+        "criterion": "T02"
+      },
+      "observation": "Codex subscription observed; Claude not_logged_in. New effective attempt tuple/inference absent.",
+      "current_command": null,
+      "exit_code": null,
+      "evidence": "attempt 01 provenance retained; attempt 02 deterministic/read-only supplements only",
+      "limitations": "No new Runtime inference, remote product effect, human disposition or cross-host qualification; retained PASS binds only to unchanged source/artifact.",
+      "blocker": "Claude subscription login absent; battery 03 preserved before launch.",
+      "next_action": "Rafael restores login; revalidate unconsumed grant and absence of concurrent Execution before a single launch."
+    },
+    {
+      "criterion": "T03",
+      "contract_and_revision": "AXM-1 runbook 88f42a8d (2026-11-06)",
+      "previous_status": "PASS",
+      "status": "PASS",
+      "nature": "real installed + Provider read",
+      "baseline_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "measured_source_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "previous_evidence": {
+        "path": "evidence-axm-12-mvp-final-e2e-01.json",
+        "criterion": "T03"
+      },
+      "observation": "Existing library#1 and cli#1 loaded through Axiom; GitHub read-back and hashes retained. No create-path claim.",
+      "current_command": null,
+      "exit_code": null,
+      "evidence": "attempt 01 provenance retained; attempt 02 deterministic/read-only supplements only",
+      "limitations": "No new Runtime inference, remote product effect, human disposition or cross-host qualification; retained PASS binds only to unchanged source/artifact.",
+      "blocker": "No remaining blocker in the bounded historical observation; no expanded acceptance claim.",
+      "next_action": "Retain at exact artifact/source only."
+    },
+    {
+      "criterion": "T04",
+      "contract_and_revision": "AXM-1 runbook 88f42a8d (2026-11-06)",
+      "previous_status": "NOT_RUN",
+      "status": "NOT_RUN",
+      "nature": "historical only",
+      "baseline_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "measured_source_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "previous_evidence": {
+        "path": "evidence-axm-12-mvp-final-e2e-01.json",
+        "criterion": "T04"
+      },
+      "observation": "Historical default-sdd results preserved; current default full outcome requires inference outside battery 03.",
+      "current_command": null,
+      "exit_code": null,
+      "evidence": "attempt 01 provenance retained; attempt 02 deterministic/read-only supplements only",
+      "limitations": "No new Runtime inference, remote product effect, human disposition or cross-host qualification; retained PASS binds only to unchanged source/artifact.",
+      "blocker": "Additional scoped real Runtime proof and/or human acceptance remains absent.",
+      "next_action": "Execute only under a specific grant; preserve original limits and independent review."
+    },
+    {
+      "criterion": "T05",
+      "contract_and_revision": "AXM-1 runbook 88f42a8d (2026-11-06)",
+      "previous_status": "BLOCKED",
+      "status": "BLOCKED",
+      "nature": "real configuration; no inference",
+      "baseline_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "measured_source_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "previous_evidence": {
+        "path": "evidence-axm-12-mvp-final-e2e-01.json",
+        "criterion": "T05"
+      },
+      "observation": "ubuntu-t12 r1 valid, DAG ceiling 2, library/cli roots then reviewer join. Real overlap/Q→A absent.",
+      "current_command": null,
+      "exit_code": null,
+      "evidence": "attempt 01 provenance retained; attempt 02 deterministic/read-only supplements only",
+      "limitations": "No new Runtime inference, remote product effect, human disposition or cross-host qualification; retained PASS binds only to unchanged source/artifact.",
+      "blocker": "Claude subscription login absent; battery 03 preserved before launch.",
+      "next_action": "Rafael restores login; revalidate unconsumed grant and absence of concurrent Execution before a single launch."
+    },
+    {
+      "criterion": "T06",
+      "contract_and_revision": "AXM-1 runbook 88f42a8d (2026-11-06)",
+      "previous_status": "BLOCKED",
+      "status": "BLOCKED",
+      "nature": "real configuration; no inference",
+      "baseline_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "measured_source_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "previous_evidence": {
+        "path": "evidence-axm-12-mvp-final-e2e-01.json",
+        "criterion": "T06"
+      },
+      "observation": "Two bound repositories; zero new Executions/outcomes, no inferred integration.",
+      "current_command": null,
+      "exit_code": null,
+      "evidence": "attempt 01 provenance retained; attempt 02 deterministic/read-only supplements only",
+      "limitations": "No new Runtime inference, remote product effect, human disposition or cross-host qualification; retained PASS binds only to unchanged source/artifact.",
+      "blocker": "Claude subscription login absent; battery 03 preserved before launch.",
+      "next_action": "Rafael restores login; revalidate unconsumed grant and absence of concurrent Execution before a single launch."
+    },
+    {
+      "criterion": "T07",
+      "contract_and_revision": "AXM-1 runbook 88f42a8d (2026-11-06)",
+      "previous_status": "UNVERIFIED",
+      "status": "UNVERIFIED",
+      "nature": "synthetic + historical",
+      "baseline_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "measured_source_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "previous_evidence": {
+        "path": "evidence-axm-12-mvp-final-e2e-01.json",
+        "criterion": "T07"
+      },
+      "observation": "Exact r1 unchanged; current r1/r2 pending-Execution/restart journey NOT_RUN.",
+      "current_command": null,
+      "exit_code": null,
+      "evidence": "attempt 01 provenance retained; attempt 02 deterministic/read-only supplements only",
+      "limitations": "No new Runtime inference, remote product effect, human disposition or cross-host qualification; retained PASS binds only to unchanged source/artifact.",
+      "blocker": "Additional scoped real Runtime proof and/or human acceptance remains absent.",
+      "next_action": "Execute only under a specific grant; preserve original limits and independent review."
+    },
+    {
+      "criterion": "T08",
+      "contract_and_revision": "AXM-1 runbook 88f42a8d (2026-11-06)",
+      "previous_status": "NOT_RUN",
+      "status": "NOT_RUN",
+      "nature": "historical only",
+      "baseline_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "measured_source_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "previous_evidence": {
+        "path": "evidence-axm-12-mvp-final-e2e-01.json",
+        "criterion": "T08"
+      },
+      "observation": "No fresh authenticated native Codex and Claude conversational initiations in this attempt.",
+      "current_command": null,
+      "exit_code": null,
+      "evidence": "attempt 01 provenance retained; attempt 02 deterministic/read-only supplements only",
+      "limitations": "No new Runtime inference, remote product effect, human disposition or cross-host qualification; retained PASS binds only to unchanged source/artifact.",
+      "blocker": "Additional scoped real Runtime proof and/or human acceptance remains absent.",
+      "next_action": "Execute only under a specific grant; preserve original limits and independent review."
+    },
+    {
+      "criterion": "T09",
+      "contract_and_revision": "AXM-1 runbook 88f42a8d (2026-11-06)",
+      "previous_status": "UNVERIFIED",
+      "status": "UNVERIFIED",
+      "nature": "real reads + synthetic checks",
+      "baseline_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "measured_source_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "previous_evidence": {
+        "path": "evidence-axm-12-mvp-final-e2e-01.json",
+        "criterion": "T09"
+      },
+      "observation": "Installed help/status/docs/man and source checks observed; no new attempt artifacts/diffs.",
+      "current_command": null,
+      "exit_code": null,
+      "evidence": "attempt 01 provenance retained; attempt 02 deterministic/read-only supplements only",
+      "limitations": "No new Runtime inference, remote product effect, human disposition or cross-host qualification; retained PASS binds only to unchanged source/artifact.",
+      "blocker": "Additional scoped real Runtime proof and/or human acceptance remains absent.",
+      "next_action": "Execute only under a specific grant; preserve original limits and independent review."
+    },
+    {
+      "criterion": "T10",
+      "contract_and_revision": "AXM-1 runbook 88f42a8d (2026-11-06)",
+      "previous_status": "UNVERIFIED",
+      "status": "UNVERIFIED",
+      "nature": "real refusal + synthetic checks",
+      "baseline_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "measured_source_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "previous_evidence": {
+        "path": "evidence-axm-12-mvp-final-e2e-01.json",
+        "criterion": "T10"
+      },
+      "observation": "Two authority_required refusals with empty Execution lists; real fault/cancel/retry/abandon suite not run.",
+      "current_command": null,
+      "exit_code": null,
+      "evidence": "attempt 01 provenance retained; attempt 02 deterministic/read-only supplements only",
+      "limitations": "No new Runtime inference, remote product effect, human disposition or cross-host qualification; retained PASS binds only to unchanged source/artifact.",
+      "blocker": "Additional scoped real Runtime proof and/or human acceptance remains absent.",
+      "next_action": "Execute only under a specific grant; preserve original limits and independent review."
+    },
+    {
+      "criterion": "T11",
+      "contract_and_revision": "AXM-1 runbook 88f42a8d (2026-11-06)",
+      "previous_status": "BLOCKED",
+      "status": "BLOCKED",
+      "nature": "historical human gate",
+      "baseline_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "measured_source_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "previous_evidence": {
+        "path": "evidence-axm-12-mvp-final-e2e-01.json",
+        "criterion": "T11"
+      },
+      "observation": "d96fa903-a44e-4dc2-a5a5-a956a6c7d80d still requires actual human result decision; no approval inferred.",
+      "current_command": null,
+      "exit_code": null,
+      "evidence": "attempt 01 provenance retained; attempt 02 deterministic/read-only supplements only",
+      "limitations": "No new Runtime inference, remote product effect, human disposition or cross-host qualification; retained PASS binds only to unchanged source/artifact.",
+      "blocker": "Actual human review of d96fa903-a44e-4dc2-a5a5-a956a6c7d80d pending.",
+      "next_action": "Human reviews exact retained result; executor cannot accept/reject for Rafael."
+    },
+    {
+      "criterion": "T12",
+      "contract_and_revision": "AXM-1 runbook 88f42a8d (2026-11-06)",
+      "previous_status": "BLOCKED",
+      "status": "BLOCKED",
+      "nature": "real snapshots; no delivery",
+      "baseline_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "measured_source_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "previous_evidence": {
+        "path": "evidence-axm-12-mvp-final-e2e-01.json",
+        "criterion": "T12"
+      },
+      "observation": "Battery 03 not launched; no new exact delivery request/authorization. Historical fixture PRs remain historical.",
+      "current_command": null,
+      "exit_code": null,
+      "evidence": "attempt 01 provenance retained; attempt 02 deterministic/read-only supplements only",
+      "limitations": "No new Runtime inference, remote product effect, human disposition or cross-host qualification; retained PASS binds only to unchanged source/artifact.",
+      "blocker": "No new result or exact external delivery authorization.",
+      "next_action": "Build digest-bound delivery envelope only from eventual new Execution; obtain exact effect grant."
+    },
+    {
+      "criterion": "T13",
+      "contract_and_revision": "AXM-1 runbook 88f42a8d (2026-11-06)",
+      "previous_status": "BLOCKED",
+      "status": "BLOCKED",
+      "nature": "synthetic + real negatives",
+      "baseline_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "measured_source_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "previous_evidence": {
+        "path": "evidence-axm-12-mvp-final-e2e-01.json",
+        "criterion": "T13"
+      },
+      "observation": "Current deterministic safety coverage/release CI below; no claim of subprocess confinement or full operational qualification. Reproduced scanner findings require private security triage; no public vulnerability details.",
+      "current_command": null,
+      "exit_code": null,
+      "evidence": "attempt 01 provenance retained; attempt 02 deterministic/read-only supplements only",
+      "limitations": "No new Runtime inference, remote product effect, human disposition or cross-host qualification; retained PASS binds only to unchanged source/artifact.",
+      "blocker": "Deterministic checks do not resolve the separately tracked private gate or prove all real negatives.",
+      "next_action": "Retain private gate; await private target authorization and required real proof."
+    },
+    {
+      "criterion": "T14",
+      "contract_and_revision": "AXM-1 runbook 88f42a8d (2026-11-06)",
+      "previous_status": "FAIL",
+      "status": "FAIL",
+      "nature": "deterministic source measurement",
+      "baseline_sha": "0a65d9a90e907fe1904241a82878e0196418e351",
+      "measured_source_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "previous_evidence": {
+        "path": "evidence-axm-12-mvp-final-e2e-01.json",
+        "criterion": "T14"
+      },
+      "observation": "334→328 production .go paths, net −6 versus required −15. Historical FAIL not waived.",
+      "current_command": [
+        "git ls-tree -r --name-only 0a65d9a90e907fe1904241a82878e0196418e351",
+        "git ls-tree -r --name-only 089f0f9159af9200d56a83d9eeab7ab42e188995"
+      ],
+      "exit_code": 0,
+      "evidence": "evidence-axm-12-mvp-final-e2e-02-simplification.json",
+      "limitations": "No new Runtime inference, remote product effect, human disposition or cross-host qualification; retained PASS binds only to unchanged source/artifact.",
+      "blocker": "334→328, net −6; nine further files required; no approved exception or scope decision.",
+      "next_action": "Rafael decides A/B/C after reviewing the incremental inventory; criterion remains FAIL."
+    },
+    {
+      "criterion": "T15",
+      "contract_and_revision": "AXM-1 runbook 88f42a8d (2026-11-06)",
+      "previous_status": "BLOCKED",
+      "status": "BLOCKED",
+      "nature": "Evidence/human gate",
+      "baseline_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "measured_source_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "previous_evidence": {
+        "path": "evidence-axm-12-mvp-final-e2e-01.json",
+        "criterion": "T15"
+      },
+      "observation": "This packet recommends NO-GO; independent review and explicit MVP acceptance absent.",
+      "current_command": null,
+      "exit_code": null,
+      "evidence": "attempt 01 provenance retained; attempt 02 deterministic/read-only supplements only",
+      "limitations": "No new Runtime inference, remote product effect, human disposition or cross-host qualification; retained PASS binds only to unchanged source/artifact.",
+      "blocker": "Real journey, security gate, T14 and separate human acceptance remain unresolved.",
+      "next_action": "Independent engineering review/reconciliation, then explicit human acceptance when eligible."
+    },
+    {
+      "criterion": "P-AC1",
+      "contract_and_revision": "Spec 015 correction-04, Plan 015; accepted through ADR-0037, amended ADR-0039",
+      "previous_status": "UNVERIFIED",
+      "status": "UNVERIFIED",
+      "nature": "real configuration + synthetic",
+      "baseline_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "measured_source_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "previous_evidence": {
+        "path": "evidence-axm-12-mvp-final-e2e-01.json",
+        "criterion": "P-AC1"
+      },
+      "observation": "Current configuration/one-run interface; default real dispatch and full removal acceptance not established.",
+      "current_command": null,
+      "exit_code": null,
+      "evidence": "attempt 01 provenance retained; attempt 02 deterministic/read-only supplements only",
+      "limitations": "No new Runtime inference, remote product effect, human disposition or cross-host qualification; retained PASS binds only to unchanged source/artifact.",
+      "blocker": "Additional scoped real Runtime proof and/or human acceptance remains absent.",
+      "next_action": "Execute only under a specific grant; preserve original limits and independent review."
+    },
+    {
+      "criterion": "P-AC2",
+      "contract_and_revision": "Spec 015 correction-04, Plan 015; accepted through ADR-0037, amended ADR-0039",
+      "previous_status": "NOT_RUN",
+      "status": "NOT_RUN",
+      "nature": "historical + synthetic",
+      "baseline_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "measured_source_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "previous_evidence": {
+        "path": "evidence-axm-12-mvp-final-e2e-01.json",
+        "criterion": "P-AC2"
+      },
+      "observation": "No new real single-agent outcome or recovery; unit/fault checks do not substitute.",
+      "current_command": null,
+      "exit_code": null,
+      "evidence": "attempt 01 provenance retained; attempt 02 deterministic/read-only supplements only",
+      "limitations": "No new Runtime inference, remote product effect, human disposition or cross-host qualification; retained PASS binds only to unchanged source/artifact.",
+      "blocker": "Additional scoped real Runtime proof and/or human acceptance remains absent.",
+      "next_action": "Execute only under a specific grant; preserve original limits and independent review."
+    },
+    {
+      "criterion": "P-AC3",
+      "contract_and_revision": "Spec 015 correction-04, Plan 015; accepted through ADR-0037, amended ADR-0039",
+      "previous_status": "BLOCKED",
+      "status": "BLOCKED",
+      "nature": "synthetic + historical",
+      "baseline_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "measured_source_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "previous_evidence": {
+        "path": "evidence-axm-12-mvp-final-e2e-01.json",
+        "criterion": "P-AC3"
+      },
+      "observation": "Current real cross-Runtime Q→A and same-repository integration not demonstrated; battery 03 alone would not prove same-repo integration.",
+      "current_command": null,
+      "exit_code": null,
+      "evidence": "attempt 01 provenance retained; attempt 02 deterministic/read-only supplements only",
+      "limitations": "No new Runtime inference, remote product effect, human disposition or cross-host qualification; retained PASS binds only to unchanged source/artifact.",
+      "blocker": "Additional scoped real Runtime proof and/or human acceptance remains absent.",
+      "next_action": "Execute only under a specific grant; preserve original limits and independent review."
+    },
+    {
+      "criterion": "P-AC4",
+      "contract_and_revision": "Spec 015 correction-04, Plan 015; accepted through ADR-0037, amended ADR-0039",
+      "previous_status": "BLOCKED",
+      "status": "BLOCKED",
+      "nature": "real configuration",
+      "baseline_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "measured_source_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "previous_evidence": {
+        "path": "evidence-axm-12-mvp-final-e2e-01.json",
+        "criterion": "P-AC4"
+      },
+      "observation": "Two available repositories, no new Execution-scoped outcomes.",
+      "current_command": null,
+      "exit_code": null,
+      "evidence": "attempt 01 provenance retained; attempt 02 deterministic/read-only supplements only",
+      "limitations": "No new Runtime inference, remote product effect, human disposition or cross-host qualification; retained PASS binds only to unchanged source/artifact.",
+      "blocker": "Additional scoped real Runtime proof and/or human acceptance remains absent.",
+      "next_action": "Execute only under a specific grant; preserve original limits and independent review."
+    },
+    {
+      "criterion": "P-AC5",
+      "contract_and_revision": "Spec 015 correction-04, Plan 015; accepted through ADR-0037, amended ADR-0039",
+      "previous_status": "BLOCKED",
+      "status": "BLOCKED",
+      "nature": "synthetic + real negatives",
+      "baseline_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "measured_source_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "previous_evidence": {
+        "path": "evidence-axm-12-mvp-final-e2e-01.json",
+        "criterion": "P-AC5"
+      },
+      "observation": "Current test/CI evidence is bounded; real cancellation/uncertain-effect and native gaps retained. Reproduced scanner findings require private security triage; no public vulnerability details.",
+      "current_command": null,
+      "exit_code": null,
+      "evidence": "attempt 01 provenance retained; attempt 02 deterministic/read-only supplements only",
+      "limitations": "No new Runtime inference, remote product effect, human disposition or cross-host qualification; retained PASS binds only to unchanged source/artifact.",
+      "blocker": "Deterministic checks do not resolve the separately tracked private gate or prove all real negatives.",
+      "next_action": "Retain private gate; await private target authorization and required real proof."
+    },
+    {
+      "criterion": "P-AC6",
+      "contract_and_revision": "Spec 015 correction-04, Plan 015; accepted through ADR-0037, amended ADR-0039",
+      "previous_status": "BLOCKED",
+      "status": "BLOCKED",
+      "nature": "historical + human/effect gates",
+      "baseline_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "measured_source_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "previous_evidence": {
+        "path": "evidence-axm-12-mvp-final-e2e-01.json",
+        "criterion": "P-AC6"
+      },
+      "observation": "T11 review/rework and exact new-Execution delivery remain pending.",
+      "current_command": null,
+      "exit_code": null,
+      "evidence": "attempt 01 provenance retained; attempt 02 deterministic/read-only supplements only",
+      "limitations": "No new Runtime inference, remote product effect, human disposition or cross-host qualification; retained PASS binds only to unchanged source/artifact.",
+      "blocker": "Additional scoped real Runtime proof and/or human acceptance remains absent.",
+      "next_action": "Execute only under a specific grant; preserve original limits and independent review."
+    },
+    {
+      "criterion": "P-AC7",
+      "contract_and_revision": "Spec 015 correction-04, Plan 015; accepted through ADR-0037, amended ADR-0039",
+      "previous_status": "FAIL",
+      "status": "FAIL",
+      "nature": "deterministic source measurement",
+      "baseline_sha": "0a65d9a90e907fe1904241a82878e0196418e351",
+      "measured_source_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "previous_evidence": {
+        "path": "evidence-axm-12-mvp-final-e2e-01.json",
+        "criterion": "P-AC7"
+      },
+      "observation": "Current production-file reduction misses approved Plan target; other historical deletion measures retained at own revisions.",
+      "current_command": [
+        "git ls-tree -r --name-only 0a65d9a90e907fe1904241a82878e0196418e351",
+        "git ls-tree -r --name-only 089f0f9159af9200d56a83d9eeab7ab42e188995"
+      ],
+      "exit_code": 0,
+      "evidence": "evidence-axm-12-mvp-final-e2e-02-simplification.json",
+      "limitations": "No new Runtime inference, remote product effect, human disposition or cross-host qualification; retained PASS binds only to unchanged source/artifact.",
+      "blocker": "334→328, net −6; nine further files required; no approved exception or scope decision.",
+      "next_action": "Rafael decides A/B/C after reviewing the incremental inventory; criterion remains FAIL."
+    },
+    {
+      "criterion": "R-1",
+      "contract_and_revision": "#278 HD-008 (2026-10-10)",
+      "previous_status": "UNVERIFIED",
+      "status": "UNVERIFIED",
+      "nature": "deterministic + CI",
+      "baseline_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "measured_source_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "previous_evidence": {
+        "path": "evidence-axm-12-mvp-final-e2e-01.json",
+        "criterion": "R-1"
+      },
+      "observation": "Technical coverage below; full install/upgrade/planner/skills surface not all requalified at current artifact.",
+      "current_command": null,
+      "exit_code": null,
+      "evidence": "attempt 01 provenance retained; attempt 02 deterministic/read-only supplements only",
+      "limitations": "No new Runtime inference, remote product effect, human disposition or cross-host qualification; retained PASS binds only to unchanged source/artifact.",
+      "blocker": "Additional scoped real Runtime proof and/or human acceptance remains absent.",
+      "next_action": "Execute only under a specific grant; preserve original limits and independent review."
+    },
+    {
+      "criterion": "R-2",
+      "contract_and_revision": "#278 HD-008 (2026-10-10)",
+      "previous_status": "BLOCKED",
+      "status": "BLOCKED",
+      "nature": "native conversational proof absent",
+      "baseline_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "measured_source_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "previous_evidence": {
+        "path": "evidence-axm-12-mvp-final-e2e-01.json",
+        "criterion": "R-2"
+      },
+      "observation": "No fresh subscription-authenticated Claude session; metadata/CLI alone insufficient.",
+      "current_command": null,
+      "exit_code": null,
+      "evidence": "attempt 01 provenance retained; attempt 02 deterministic/read-only supplements only",
+      "limitations": "No new Runtime inference, remote product effect, human disposition or cross-host qualification; retained PASS binds only to unchanged source/artifact.",
+      "blocker": "Additional scoped real Runtime proof and/or human acceptance remains absent.",
+      "next_action": "Execute only under a specific grant; preserve original limits and independent review."
+    },
+    {
+      "criterion": "R-3",
+      "contract_and_revision": "#278 HD-008 (2026-10-10)",
+      "previous_status": "BLOCKED",
+      "status": "BLOCKED",
+      "nature": "human acceptance absent",
+      "baseline_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "measured_source_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "previous_evidence": {
+        "path": "evidence-axm-12-mvp-final-e2e-01.json",
+        "criterion": "R-3"
+      },
+      "observation": "T11/T12/T14/Q6 and full real journey unresolved; release/CI not acceptance.",
+      "current_command": null,
+      "exit_code": null,
+      "evidence": "attempt 01 provenance retained; attempt 02 deterministic/read-only supplements only",
+      "limitations": "No new Runtime inference, remote product effect, human disposition or cross-host qualification; retained PASS binds only to unchanged source/artifact.",
+      "blocker": "Real journey, security gate, T14 and separate human acceptance remain unresolved.",
+      "next_action": "Independent engineering review/reconciliation, then explicit human acceptance when eligible."
+    },
+    {
+      "criterion": "K1",
+      "contract_and_revision": "#15 K1–K12 as retrieved 2026-12-15",
+      "previous_status": "UNVERIFIED",
+      "status": "UNVERIFIED",
+      "nature": "real installation + CI",
+      "baseline_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "measured_source_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "previous_evidence": {
+        "path": "evidence-axm-12-mvp-final-e2e-01.json",
+        "criterion": "K1"
+      },
+      "observation": "Private Ubuntu arm64 exact release install/reinstall/docs/man observed; complete first-run/upgrade/native matrix not proved.",
+      "current_command": null,
+      "exit_code": null,
+      "evidence": "attempt 01 provenance retained; attempt 02 deterministic/read-only supplements only",
+      "limitations": "No new Runtime inference, remote product effect, human disposition or cross-host qualification; retained PASS binds only to unchanged source/artifact.",
+      "blocker": "Additional scoped real Runtime proof and/or human acceptance remains absent.",
+      "next_action": "Execute only under a specific grant; preserve original limits and independent review."
+    },
+    {
+      "criterion": "K2",
+      "contract_and_revision": "#15 K1–K12 as retrieved 2026-12-15",
+      "previous_status": "UNVERIFIED",
+      "status": "UNVERIFIED",
+      "nature": "real installed reads",
+      "baseline_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "measured_source_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "previous_evidence": {
+        "path": "evidence-axm-12-mvp-final-e2e-01.json",
+        "criterion": "K2"
+      },
+      "observation": "Identity, repositories, Provider links, context readiness inspected; full maintainable Project-resource lifecycle not rerun.",
+      "current_command": null,
+      "exit_code": null,
+      "evidence": "attempt 01 provenance retained; attempt 02 deterministic/read-only supplements only",
+      "limitations": "No new Runtime inference, remote product effect, human disposition or cross-host qualification; retained PASS binds only to unchanged source/artifact.",
+      "blocker": "Additional scoped real Runtime proof and/or human acceptance remains absent.",
+      "next_action": "Execute only under a specific grant; preserve original limits and independent review."
+    },
+    {
+      "criterion": "K3",
+      "contract_and_revision": "#15 K1–K12 as retrieved 2026-12-15",
+      "previous_status": "UNVERIFIED",
+      "status": "UNVERIFIED",
+      "nature": "real installed configuration",
+      "baseline_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "measured_source_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "previous_evidence": {
+        "path": "evidence-axm-12-mvp-final-e2e-01.json",
+        "criterion": "K3"
+      },
+      "observation": "Selected immutable custom revision validated; default journey and current authoring/edit cycle not rerun.",
+      "current_command": null,
+      "exit_code": null,
+      "evidence": "attempt 01 provenance retained; attempt 02 deterministic/read-only supplements only",
+      "limitations": "No new Runtime inference, remote product effect, human disposition or cross-host qualification; retained PASS binds only to unchanged source/artifact.",
+      "blocker": "Additional scoped real Runtime proof and/or human acceptance remains absent.",
+      "next_action": "Execute only under a specific grant; preserve original limits and independent review."
+    },
+    {
+      "criterion": "K4",
+      "contract_and_revision": "#15 K1–K12 as retrieved 2026-12-15",
+      "previous_status": "UNVERIFIED",
+      "status": "UNVERIFIED",
+      "nature": "real definition + synthetic",
+      "baseline_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "measured_source_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "previous_evidence": {
+        "path": "evidence-axm-12-mvp-final-e2e-01.json",
+        "criterion": "K4"
+      },
+      "observation": "Stage/agent fields/topology/ceiling observed; not every configurable control exercised with real Runtimes.",
+      "current_command": null,
+      "exit_code": null,
+      "evidence": "attempt 01 provenance retained; attempt 02 deterministic/read-only supplements only",
+      "limitations": "No new Runtime inference, remote product effect, human disposition or cross-host qualification; retained PASS binds only to unchanged source/artifact.",
+      "blocker": "Additional scoped real Runtime proof and/or human acceptance remains absent.",
+      "next_action": "Execute only under a specific grant; preserve original limits and independent review."
+    },
+    {
+      "criterion": "K5",
+      "contract_and_revision": "#15 K1–K12 as retrieved 2026-12-15",
+      "previous_status": "UNVERIFIED",
+      "status": "UNVERIFIED",
+      "nature": "synthetic + historical",
+      "baseline_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "measured_source_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "previous_evidence": {
+        "path": "evidence-axm-12-mvp-final-e2e-01.json",
+        "criterion": "K5"
+      },
+      "observation": "Binding/codec/concurrency checks available; current real r1/r2 restart preservation absent. Legacy resumes excluded by ADR-0037 cutover.",
+      "current_command": null,
+      "exit_code": null,
+      "evidence": "attempt 01 provenance retained; attempt 02 deterministic/read-only supplements only",
+      "limitations": "No new Runtime inference, remote product effect, human disposition or cross-host qualification; retained PASS binds only to unchanged source/artifact.",
+      "blocker": "Additional scoped real Runtime proof and/or human acceptance remains absent.",
+      "next_action": "Execute only under a specific grant; preserve original limits and independent review."
+    },
+    {
+      "criterion": "K6",
+      "contract_and_revision": "#15 K1–K12 as retrieved 2026-12-15",
+      "previous_status": "BLOCKED",
+      "status": "BLOCKED",
+      "nature": "real Work Item read",
+      "baseline_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "measured_source_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "previous_evidence": {
+        "path": "evidence-axm-12-mvp-final-e2e-01.json",
+        "criterion": "K6"
+      },
+      "observation": "Targets resolved; dual native Runtime initiation absent.",
+      "current_command": null,
+      "exit_code": null,
+      "evidence": "attempt 01 provenance retained; attempt 02 deterministic/read-only supplements only",
+      "limitations": "No new Runtime inference, remote product effect, human disposition or cross-host qualification; retained PASS binds only to unchanged source/artifact.",
+      "blocker": "Additional scoped real Runtime proof and/or human acceptance remains absent.",
+      "next_action": "Execute only under a specific grant; preserve original limits and independent review."
+    },
+    {
+      "criterion": "K7",
+      "contract_and_revision": "#15 K1–K12 as retrieved 2026-12-15",
+      "previous_status": "BLOCKED",
+      "status": "BLOCKED",
+      "nature": "real auth diagnostic",
+      "baseline_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "measured_source_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "previous_evidence": {
+        "path": "evidence-axm-12-mvp-final-e2e-01.json",
+        "criterion": "K7"
+      },
+      "observation": "Claude not_logged_in, Codex inference unproven; no hidden API prerequisite or fallback used.",
+      "current_command": null,
+      "exit_code": null,
+      "evidence": "attempt 01 provenance retained; attempt 02 deterministic/read-only supplements only",
+      "limitations": "No new Runtime inference, remote product effect, human disposition or cross-host qualification; retained PASS binds only to unchanged source/artifact.",
+      "blocker": "Claude subscription login absent; battery 03 preserved before launch.",
+      "next_action": "Rafael restores login; revalidate unconsumed grant and absence of concurrent Execution before a single launch."
+    },
+    {
+      "criterion": "K8",
+      "contract_and_revision": "#15 K1–K12 as retrieved 2026-12-15",
+      "previous_status": "BLOCKED",
+      "status": "BLOCKED",
+      "nature": "synthetic + historical",
+      "baseline_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "measured_source_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "previous_evidence": {
+        "path": "evidence-axm-12-mvp-final-e2e-01.json",
+        "criterion": "K8"
+      },
+      "observation": "New dependency-safe real collaboration, messages/artifacts/progress not observed.",
+      "current_command": null,
+      "exit_code": null,
+      "evidence": "attempt 01 provenance retained; attempt 02 deterministic/read-only supplements only",
+      "limitations": "No new Runtime inference, remote product effect, human disposition or cross-host qualification; retained PASS binds only to unchanged source/artifact.",
+      "blocker": "Claude subscription login absent; battery 03 preserved before launch.",
+      "next_action": "Rafael restores login; revalidate unconsumed grant and absence of concurrent Execution before a single launch."
+    },
+    {
+      "criterion": "K9",
+      "contract_and_revision": "#15 K1–K12 as retrieved 2026-12-15",
+      "previous_status": "UNVERIFIED",
+      "status": "UNVERIFIED",
+      "nature": "real help/JSON/man",
+      "baseline_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "measured_source_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "previous_evidence": {
+        "path": "evidence-axm-12-mvp-final-e2e-01.json",
+        "criterion": "K9"
+      },
+      "observation": "Current inspection surfaces verified in bounded reads; no new Execution frontier/attempt trace.",
+      "current_command": null,
+      "exit_code": null,
+      "evidence": "attempt 01 provenance retained; attempt 02 deterministic/read-only supplements only",
+      "limitations": "No new Runtime inference, remote product effect, human disposition or cross-host qualification; retained PASS binds only to unchanged source/artifact.",
+      "blocker": "Additional scoped real Runtime proof and/or human acceptance remains absent.",
+      "next_action": "Execute only under a specific grant; preserve original limits and independent review."
+    },
+    {
+      "criterion": "K10",
+      "contract_and_revision": "#15 K1–K12 as retrieved 2026-12-15",
+      "previous_status": "BLOCKED",
+      "status": "BLOCKED",
+      "nature": "no new delivery",
+      "baseline_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "measured_source_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "previous_evidence": {
+        "path": "evidence-axm-12-mvp-final-e2e-01.json",
+        "criterion": "K10"
+      },
+      "observation": "No new integrated outcome or exact delivery grant; old PRs not attributed.",
+      "current_command": null,
+      "exit_code": null,
+      "evidence": "attempt 01 provenance retained; attempt 02 deterministic/read-only supplements only",
+      "limitations": "No new Runtime inference, remote product effect, human disposition or cross-host qualification; retained PASS binds only to unchanged source/artifact.",
+      "blocker": "No new result or exact external delivery authorization.",
+      "next_action": "Build digest-bound delivery envelope only from eventual new Execution; obtain exact effect grant."
+    },
+    {
+      "criterion": "K11",
+      "contract_and_revision": "#15 K1–K12 as retrieved 2026-12-15",
+      "previous_status": "BLOCKED",
+      "status": "BLOCKED",
+      "nature": "human gate",
+      "baseline_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "measured_source_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "previous_evidence": {
+        "path": "evidence-axm-12-mvp-final-e2e-01.json",
+        "criterion": "K11"
+      },
+      "observation": "Historical rejection/rework Evidence preserved; pending T11 decision is not supplied by executor.",
+      "current_command": null,
+      "exit_code": null,
+      "evidence": "attempt 01 provenance retained; attempt 02 deterministic/read-only supplements only",
+      "limitations": "No new Runtime inference, remote product effect, human disposition or cross-host qualification; retained PASS binds only to unchanged source/artifact.",
+      "blocker": "Actual human review of d96fa903-a44e-4dc2-a5a5-a956a6c7d80d pending.",
+      "next_action": "Human reviews exact retained result; executor cannot accept/reject for Rafael."
+    },
+    {
+      "criterion": "K12",
+      "contract_and_revision": "#15 K1–K12 as retrieved 2026-12-15",
+      "previous_status": "BLOCKED",
+      "status": "BLOCKED",
+      "nature": "aggregate",
+      "baseline_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "measured_source_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "previous_evidence": {
+        "path": "evidence-axm-12-mvp-final-e2e-01.json",
+        "criterion": "K12"
+      },
+      "observation": "Current-head functional journey incomplete and acceptance gaps remain.",
+      "current_command": null,
+      "exit_code": null,
+      "evidence": "attempt 01 provenance retained; attempt 02 deterministic/read-only supplements only",
+      "limitations": "No new Runtime inference, remote product effect, human disposition or cross-host qualification; retained PASS binds only to unchanged source/artifact.",
+      "blocker": "Real journey, security gate, T14 and separate human acceptance remain unresolved.",
+      "next_action": "Independent engineering review/reconciliation, then explicit human acceptance when eligible."
+    },
+    {
+      "criterion": "Q6",
+      "contract_and_revision": "Spec 010 Q6 clarify.md and Plan 010 V1–V9, accepted protocol retained",
+      "previous_status": "BLOCKED",
+      "status": "BLOCKED",
+      "nature": "real OS controls; no native Runtime proof",
+      "baseline_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "measured_source_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "previous_evidence": {
+        "path": "evidence-axm-12-mvp-final-e2e-01.json",
+        "criterion": "Q6"
+      },
+      "observation": "V8 succeeds in bounded Linux namespace; separate fresh Codex/Claude V9, A/B and independent review absent.",
+      "current_command": null,
+      "exit_code": null,
+      "evidence": "attempt 01 provenance retained; attempt 02 deterministic/read-only supplements only",
+      "limitations": "No new Runtime inference, remote product effect, human disposition or cross-host qualification; retained PASS binds only to unchanged source/artifact.",
+      "blocker": "Fresh native sessions and transport-aware OS controls unqualified; V8 is not V9.",
+      "next_action": "Prepare effective auth/inference-only transport and observers before requesting/running fresh native matrix."
+    },
+    {
+      "criterion": "V1",
+      "contract_and_revision": "Spec 010 Q6 clarify.md and Plan 010 V1–V9, accepted protocol retained",
+      "previous_status": "UNVERIFIED",
+      "status": "UNVERIFIED",
+      "nature": "synthetic + installed reads",
+      "baseline_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "measured_source_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "previous_evidence": {
+        "path": "evidence-axm-12-mvp-final-e2e-01.json",
+        "criterion": "V1"
+      },
+      "observation": "Offline corpus/link/hash checks and exact-release installed inventory; complete native parity/exclusions matrix not proved.",
+      "current_command": null,
+      "exit_code": null,
+      "evidence": "attempt 01 provenance retained; attempt 02 deterministic/read-only supplements only",
+      "limitations": "No new Runtime inference, remote product effect, human disposition or cross-host qualification; retained PASS binds only to unchanged source/artifact.",
+      "blocker": "Additional scoped real Runtime proof and/or human acceptance remains absent.",
+      "next_action": "Execute only under a specific grant; preserve original limits and independent review."
+    },
+    {
+      "criterion": "V2",
+      "contract_and_revision": "Spec 010 Q6 clarify.md and Plan 010 V1–V9, accepted protocol retained",
+      "previous_status": "UNVERIFIED",
+      "status": "UNVERIFIED",
+      "nature": "synthetic + installed reads",
+      "baseline_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "measured_source_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "previous_evidence": {
+        "path": "evidence-axm-12-mvp-final-e2e-01.json",
+        "criterion": "V2"
+      },
+      "observation": "Mismatch reported truthfully for global skills; all A/B/PATH/surviving-process native cases not repeated.",
+      "current_command": null,
+      "exit_code": null,
+      "evidence": "attempt 01 provenance retained; attempt 02 deterministic/read-only supplements only",
+      "limitations": "No new Runtime inference, remote product effect, human disposition or cross-host qualification; retained PASS binds only to unchanged source/artifact.",
+      "blocker": "Additional scoped real Runtime proof and/or human acceptance remains absent.",
+      "next_action": "Execute only under a specific grant; preserve original limits and independent review."
+    },
+    {
+      "criterion": "V3",
+      "contract_and_revision": "Spec 010 Q6 clarify.md and Plan 010 V1–V9, accepted protocol retained",
+      "previous_status": "UNVERIFIED",
+      "status": "UNVERIFIED",
+      "nature": "real install/reinstall + synthetic",
+      "baseline_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "measured_source_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "previous_evidence": {
+        "path": "evidence-axm-12-mvp-final-e2e-01.json",
+        "criterion": "V3"
+      },
+      "observation": "Exact release clean install and unchanged reinstall; pinned v1 installer unavailable, historical variants not all qualified.",
+      "current_command": null,
+      "exit_code": null,
+      "evidence": "attempt 01 provenance retained; attempt 02 deterministic/read-only supplements only",
+      "limitations": "No new Runtime inference, remote product effect, human disposition or cross-host qualification; retained PASS binds only to unchanged source/artifact.",
+      "blocker": "Additional scoped real Runtime proof and/or human acceptance remains absent.",
+      "next_action": "Execute only under a specific grant; preserve original limits and independent review."
+    },
+    {
+      "criterion": "V4",
+      "contract_and_revision": "Spec 010 Q6 clarify.md and Plan 010 V1–V9, accepted protocol retained",
+      "previous_status": "UNVERIFIED",
+      "status": "UNVERIFIED",
+      "nature": "synthetic",
+      "baseline_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "measured_source_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "previous_evidence": {
+        "path": "evidence-axm-12-mvp-final-e2e-01.json",
+        "criterion": "V4"
+      },
+      "observation": "Repository installer fault/concurrency coverage; full native process-interruption matrix not separately demonstrated.",
+      "current_command": null,
+      "exit_code": null,
+      "evidence": "attempt 01 provenance retained; attempt 02 deterministic/read-only supplements only",
+      "limitations": "No new Runtime inference, remote product effect, human disposition or cross-host qualification; retained PASS binds only to unchanged source/artifact.",
+      "blocker": "Additional scoped real Runtime proof and/or human acceptance remains absent.",
+      "next_action": "Execute only under a specific grant; preserve original limits and independent review."
+    },
+    {
+      "criterion": "V5",
+      "contract_and_revision": "Spec 010 Q6 clarify.md and Plan 010 V1–V9, accepted protocol retained",
+      "previous_status": "UNVERIFIED",
+      "status": "UNVERIFIED",
+      "nature": "synthetic + CI",
+      "baseline_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "measured_source_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "previous_evidence": {
+        "path": "evidence-axm-12-mvp-final-e2e-01.json",
+        "criterion": "V5"
+      },
+      "observation": "Exact-source CI upgrade journeys successful; complete independent A-return shared-state/docs/skills/man criteria not established here.",
+      "current_command": null,
+      "exit_code": null,
+      "evidence": "attempt 01 provenance retained; attempt 02 deterministic/read-only supplements only",
+      "limitations": "No new Runtime inference, remote product effect, human disposition or cross-host qualification; retained PASS binds only to unchanged source/artifact.",
+      "blocker": "Additional scoped real Runtime proof and/or human acceptance remains absent.",
+      "next_action": "Execute only under a specific grant; preserve original limits and independent review."
+    },
+    {
+      "criterion": "V6",
+      "contract_and_revision": "Spec 010 Q6 clarify.md and Plan 010 V1–V9, accepted protocol retained",
+      "previous_status": "UNVERIFIED",
+      "status": "UNVERIFIED",
+      "nature": "synthetic + artifact validation",
+      "baseline_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "measured_source_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "previous_evidence": {
+        "path": "evidence-axm-12-mvp-final-e2e-01.json",
+        "criterion": "V6"
+      },
+      "observation": "Archive integrity and documentary tamper refusals; full native ACL/swap/sentinel matrix not performed.",
+      "current_command": null,
+      "exit_code": null,
+      "evidence": "attempt 01 provenance retained; attempt 02 deterministic/read-only supplements only",
+      "limitations": "No new Runtime inference, remote product effect, human disposition or cross-host qualification; retained PASS binds only to unchanged source/artifact.",
+      "blocker": "Additional scoped real Runtime proof and/or human acceptance remains absent.",
+      "next_action": "Execute only under a specific grant; preserve original limits and independent review."
+    },
+    {
+      "criterion": "V7",
+      "contract_and_revision": "Spec 010 Q6 clarify.md and Plan 010 V1–V9, accepted protocol retained",
+      "previous_status": "UNVERIFIED",
+      "status": "UNVERIFIED",
+      "nature": "real man reader",
+      "baseline_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "measured_source_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "previous_evidence": {
+        "path": "evidence-axm-12-mvp-final-e2e-01.json",
+        "criterion": "V7"
+      },
+      "observation": "man -w selected exact installed page and man axiom rendered version/source; crossed A/B and every mapped reader case absent.",
+      "current_command": null,
+      "exit_code": null,
+      "evidence": "attempt 01 provenance retained; attempt 02 deterministic/read-only supplements only",
+      "limitations": "No new Runtime inference, remote product effect, human disposition or cross-host qualification; retained PASS binds only to unchanged source/artifact.",
+      "blocker": "Additional scoped real Runtime proof and/or human acceptance remains absent.",
+      "next_action": "Execute only under a specific grant; preserve original limits and independent review."
+    },
+    {
+      "criterion": "V8",
+      "contract_and_revision": "Spec 010 Q6 clarify.md and Plan 010 V1–V9, accepted protocol retained",
+      "previous_status": "PASS",
+      "status": "PASS",
+      "nature": "real OS-observed, no Runtime",
+      "baseline_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "measured_source_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "previous_evidence": {
+        "path": "evidence-axm-12-mvp-final-e2e-01.json",
+        "criterion": "V8"
+      },
+      "observation": "Linux arm64 release install in network namespace, clean HOME/CWD with spaces, no checkout/home mount; all 26 content files read/hashed and links closed. External strace positive/negative/descendant controls observed.",
+      "current_command": null,
+      "exit_code": null,
+      "evidence": "attempt 01 provenance retained; attempt 02 deterministic/read-only supplements only",
+      "limitations": "No new Runtime inference, remote product effect, human disposition or cross-host qualification; retained PASS binds only to unchanged source/artifact.",
+      "blocker": "No remaining blocker in the bounded historical observation; no expanded acceptance claim.",
+      "next_action": "Retain at exact artifact/source only."
+    },
+    {
+      "criterion": "V9",
+      "contract_and_revision": "Spec 010 Q6 clarify.md and Plan 010 V1–V9, accepted protocol retained",
+      "previous_status": "BLOCKED",
+      "status": "BLOCKED",
+      "nature": "native Runtime proof absent",
+      "baseline_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "measured_source_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "previous_evidence": {
+        "path": "evidence-axm-12-mvp-final-e2e-01.json",
+        "criterion": "V9"
+      },
+      "observation": "No fresh native sessions, retrieval controls or A/B mismatch matrix under a separately granted inference envelope.",
+      "current_command": null,
+      "exit_code": null,
+      "evidence": "attempt 01 provenance retained; attempt 02 deterministic/read-only supplements only",
+      "limitations": "No new Runtime inference, remote product effect, human disposition or cross-host qualification; retained PASS binds only to unchanged source/artifact.",
+      "blocker": "Fresh native sessions and transport-aware OS controls unqualified; V8 is not V9.",
+      "next_action": "Prepare effective auth/inference-only transport and observers before requesting/running fresh native matrix."
+    }
+  ],
+  "checks": {
+    "mod-verify": {
+      "command": [
+        "go",
+        "mod",
+        "verify"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 6.188,
+      "started_unix": 1797306300.3795197,
+      "source_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "go": "1.26.0",
+      "CGO_ENABLED": "0",
+      "log": "mod-verify.log"
+    },
+    "format": {
+      "command": [
+        "./scripts/check-go-quality.sh",
+        "format"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 2.175,
+      "started_unix": 1797306306.5679555,
+      "source_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "go": "1.26.0",
+      "CGO_ENABLED": "0",
+      "log": "format.log"
+    },
+    "validate-repository": {
+      "command": [
+        "./scripts/validate-repository.sh",
+        "."
+      ],
+      "exit_code": 0,
+      "duration_seconds": 343.731,
+      "duration_method": "log creation to final output; approximate",
+      "go": "1.26.0",
+      "source_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995"
+    },
+    "gitleaks": {
+      "command": [
+        "/home/grokbot/axiom-e2e/axm-12/ubuntu-20261121-t12/evidence/MVP-FINAL-E2E-02/gitleaks/gitleaks",
+        "detect",
+        "--source",
+        ".",
+        "--no-git",
+        "--redact",
+        "--report-format",
+        "json",
+        "--report-path",
+        "/home/grokbot/axiom-e2e/axm-12/ubuntu-20261121-t12/evidence/MVP-FINAL-E2E-02/gitleaks/report.json"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 41.709,
+      "version": "8.30.0",
+      "archive_sha256": "b4cbbb6ddf7d1b2a603088cd03a4e3f7ce48ee7fd449b51f7de6ee2906f5fa2f"
+    },
+    "workflow": {
+      "command": [
+        "/home/grokbot/axiom-e2e/axm-12/ubuntu-20261121-t12/install-v0250/bin/axiom",
+        "--json",
+        "project",
+        "workflow",
+        "show",
+        "--project",
+        "470991da-081b-467d-ad97-ad32f9a3a463",
+        "--workflow",
+        "ubuntu-t12",
+        "--revision",
+        "1",
+        "--digest",
+        "80b733ae0281f99c4b5f6714db078952580242dbd7fd6b05e623adb86f550df8"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.4
+    },
+    "quality-contracts": {
+      "command": [
+        "python3",
+        "scripts/test-go-quality.py"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 2.949,
+      "started_unix": 1797306309.992481,
+      "source_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "go": "1.26.0",
+      "CGO_ENABLED": "0",
+      "log": "quality-contracts.log"
+    },
+    "executions-final": {
+      "command": [
+        "/home/grokbot/axiom-e2e/axm-12/ubuntu-20261121-t12/install-v0250/bin/axiom",
+        "--json",
+        "workflow",
+        "list",
+        "--project",
+        "470991da-081b-467d-ad97-ad32f9a3a463"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.193
+    },
+    "docs-offline": {
+      "command": [
+        "./scripts/test-docs-offline.sh"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 220.558,
+      "duration_method": "log creation to final output; approximate",
+      "go": "1.26.0",
+      "source_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "qualification": "PARTIAL: native Runtime/source denial NOT_RUN; pinned v1 installer UNVERIFIED"
+    },
+    "staticcheck": {
+      "command": [
+        "./scripts/check-go-quality.sh",
+        "staticcheck"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 293.44,
+      "duration_method": "log creation to final PASS write; approximate sub-second start",
+      "go": "1.26.0",
+      "analyzer": "2026.2.1 (0.8.1)",
+      "source_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "environment": {
+        "unset": [
+          "GOROOT"
+        ],
+        "PATH_prefix": "/home/grokbot/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.26.0.linux-arm64/bin:/home/grokbot/go/bin",
+        "GOTOOLCHAIN": "local",
+        "GOWORK": "off",
+        "GOFLAGS": ""
+      }
+    },
+    "race": {
+      "command": [
+        "go",
+        "test",
+        "-race",
+        "-count=1",
+        "./..."
+      ],
+      "exit_code": 1,
+      "duration_seconds": 1402.302,
+      "started_unix": 1797305337.6500714,
+      "go": "1.26.0",
+      "CGO_ENABLED": "1",
+      "CC": "/home/grokbot/axiom-e2e/axm-12/ubuntu-20261121-t12/evidence/MVP-FINAL-E2E-02/compiler/cc-private",
+      "compiler": "Ubuntu GCC 13.3.0-6ubuntu2~24.04.2",
+      "source_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "log": "race.log",
+      "architecture": "linux/arm64"
+    },
+    "build": {
+      "command": [
+        "go",
+        "build",
+        "./..."
+      ],
+      "exit_code": 0,
+      "duration_seconds": 7.323,
+      "started_unix": 1797306293.055971,
+      "source_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "go": "1.26.0",
+      "CGO_ENABLED": "0",
+      "log": "build.log"
+    },
+    "test": {
+      "command": [
+        "go",
+        "test",
+        "-count=1",
+        "./..."
+      ],
+      "exit_code": 1,
+      "duration_seconds": 973.776,
+      "started_unix": 1797305282.7742364,
+      "source_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "go": "1.26.0",
+      "CGO_ENABLED": "0",
+      "log": "test.log"
+    },
+    "race-cli-recheck": {
+      "command": [
+        "go",
+        "test",
+        "-race",
+        "-count=1",
+        "-timeout=20m",
+        "./cmd/lingo"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 402.694,
+      "started_unix": 1797306519.8680534,
+      "go": "1.26.0",
+      "CGO_ENABLED": "1",
+      "CC": "/home/grokbot/axiom-e2e/axm-12/ubuntu-20261121-t12/evidence/MVP-FINAL-E2E-02/compiler/cc-private",
+      "compiler": "Ubuntu GCC 13.3.0-6ubuntu2~24.04.2",
+      "source_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "log": "race-cli-recheck.log",
+      "architecture": "linux/arm64"
+    },
+    "tidy": {
+      "command": [
+        "./scripts/check-go-quality.sh",
+        "tidy"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 1.249,
+      "started_unix": 1797306308.7432857,
+      "source_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "go": "1.26.0",
+      "CGO_ENABLED": "0",
+      "log": "tidy.log"
+    },
+    "version": {
+      "command": [
+        "/home/grokbot/axiom-e2e/axm-12/ubuntu-20261121-t12/install-v0250/bin/axiom",
+        "version"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.271
+    },
+    "claude-auth-final": {
+      "command": [
+        "claude",
+        "auth",
+        "status"
+      ],
+      "exit_code": 1,
+      "duration_seconds": 1.059,
+      "loggedIn": false,
+      "authMethod": "none",
+      "apiProvider": "firstParty",
+      "api_override_names_present": []
+    },
+    "project": {
+      "command": [
+        "/home/grokbot/axiom-e2e/axm-12/ubuntu-20261121-t12/install-v0250/bin/axiom",
+        "--json",
+        "project",
+        "show",
+        "--selector",
+        "470991da-081b-467d-ad97-ad32f9a3a463"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.525
+    },
+    "test-cli-recheck": {
+      "command": [
+        "go",
+        "test",
+        "-count=1",
+        "-timeout=20m",
+        "./cmd/lingo"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 514.03,
+      "started_unix": 1797305972.4483387,
+      "go": "1.26.0",
+      "CGO_ENABLED": "0",
+      "source_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "reason": "only package that hit whole-package default 10m timeout; native Linux qualification uses 20m"
+    },
+    "docs": {
+      "command": [
+        "/home/grokbot/axiom-e2e/axm-12/ubuntu-20261121-t12/install-v0250/bin/axiom",
+        "--json",
+        "docs",
+        "inspect"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.495
+    },
+    "vet": {
+      "command": [
+        "go",
+        "vet",
+        "./..."
+      ],
+      "exit_code": 0,
+      "duration_seconds": 36.505,
+      "started_unix": 1797306256.5506096,
+      "source_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "go": "1.26.0",
+      "CGO_ENABLED": "0",
+      "log": "vet.log"
+    }
+  },
+  "simplification": {
+    "inventory": "evidence-axm-12-mvp-final-e2e-02-simplification.json",
+    "baseline": "0a65d9a90e907fe1904241a82878e0196418e351",
+    "current": {
+      "production_files": 328,
+      "production_lines": 66064,
+      "exported_types": 730,
+      "exported_functions": 929
+    },
+    "delta": {
+      "production_files": -6,
+      "production_lines": -7643,
+      "exported_types": -128,
+      "exported_functions": -165
+    },
+    "gap_files": 9,
+    "status": "FAIL"
+  },
+  "inference": {
+    "execution_ids": [],
+    "processes": 0,
+    "process_seconds": 0,
+    "status": "BLOCKED_BEFORE_LAUNCH",
+    "remaining_battery_03_processes": 3,
+    "retry": false,
+    "fallback": false,
+    "subagents": false
+  },
+  "technical_decisions": [
+    {
+      "classification": "TECHNICAL_LOCAL",
+      "decision": "Use existing Go 1.26.0 with process-local GOROOT unset, exact Staticcheck pin/checks unchanged."
+    },
+    {
+      "classification": "TECHNICAL_LOCAL",
+      "decision": "Extract Ubuntu compiler packages privately; no privileged/global installation or host changes."
+    },
+    {
+      "classification": "EVIDENCE_GAP",
+      "decision": "Keep matrix statuses and exact-source historical PASS provenance; synthetic checks do not substitute for real acceptance."
+    },
+    {
+      "classification": "REQUIRED_SCOPE_CHANGE",
+      "decision": "Do not refactor nine files to meet the count without demonstrated benefit; present A/B/C to Rafael."
+    }
+  ],
+  "fixed_defects": [],
+  "deferred_findings": [],
+  "execution_adjustments": [
+    {
+      "classification": "TECHNICAL_LOCAL",
+      "decision": "Preserve original full-suite CLI timeout; recheck only cmd/lingo with the native Linux 20m timeout, no skipped tests or policy change."
+    }
+  ],
+  "cycles": {
+    "previous_recorded": 1,
+    "this_qualification": 1,
+    "total_recorded": 2,
+    "ceiling": 5,
+    "product_corrective_cycles_this_attempt": 0
+  },
+  "grant_proposal": {
+    "status": "NOT_AUTHORIZED",
+    "next_phase_processes": 5,
+    "aggregate_process_seconds": 1500,
+    "per_process_seconds": 300,
+    "concurrency": 2,
+    "maximumAttempts": 1,
+    "effort": "low",
+    "models": [
+      "claude-haiku-5-5",
+      "gpt-6.1-sol"
+    ],
+    "allocation": {
+      "native_operator_sessions": 2,
+      "same_repository_managed_agents": 3
+    },
+    "retry": false,
+    "fallback": false,
+    "subagents": false,
+    "api_keys": false,
+    "remote_product_writes": false,
+    "conditional_later_planning_only": {
+      "Q6_scenarios": 16,
+      "human_rework_processes_max": 2
+    },
+    "note": "No broad combined acceptance grant requested; revisit later phases only after controls/results/human disposition. Existing battery-03 allowance is separate and unconsumed."
+  },
+  "exact_source_ci_observed": {
+    "sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+    "release_artifacts_run": 47232110240,
+    "release_artifacts_conclusion": "success",
+    "publish_run": 49313043870,
+    "publish_conclusion": "success",
+    "new_evidence_head_ci": "recorded in final post-push receipt, not inferred here"
+  },
+  "linear_published": false,
+  "tracker_write_authorization": "NOT_PRESENT in effective user dispatch; no publication attempted",
+  "next_gate": "Independent engineering review and reconciliation; AWAITING_EXECUTION_REPORT",
+  "local_package_coverage": {
+    "test": {
+      "original_command_status": "FAIL",
+      "original_failed_packages": [
+        "github.com/rgomids/axiom/cmd/lingo"
+      ],
+      "successful_original_packages": [
+        "github.com/rgomids/axiom/cmd/axiom-archive-verify",
+        "github.com/rgomids/axiom/internal/capabilityproof",
+        "github.com/rgomids/axiom/internal/cli",
+        "github.com/rgomids/axiom/internal/codexruntime",
+        "github.com/rgomids/axiom/internal/compatibility",
+        "github.com/rgomids/axiom/internal/completion",
+        "github.com/rgomids/axiom/internal/coordination",
+        "github.com/rgomids/axiom/internal/detailartifact",
+        "github.com/rgomids/axiom/internal/executiongraph",
+        "github.com/rgomids/axiom/internal/githubissues",
+        "github.com/rgomids/axiom/internal/gitworkspace",
+        "github.com/rgomids/axiom/internal/install",
+        "github.com/rgomids/axiom/internal/local",
+        "github.com/rgomids/axiom/internal/manifest",
+        "github.com/rgomids/axiom/internal/operationaldocs",
+        "github.com/rgomids/axiom/internal/portableconfig",
+        "github.com/rgomids/axiom/internal/project",
+        "github.com/rgomids/axiom/internal/projectapp",
+        "github.com/rgomids/axiom/internal/projectdiscovery",
+        "github.com/rgomids/axiom/internal/provenance",
+        "github.com/rgomids/axiom/internal/runtimeadapter",
+        "github.com/rgomids/axiom/internal/runtimeapplication",
+        "github.com/rgomids/axiom/internal/runtimebootstrap",
+        "github.com/rgomids/axiom/internal/runtimeprofile",
+        "github.com/rgomids/axiom/internal/stageexecution",
+        "github.com/rgomids/axiom/internal/strictjson",
+        "github.com/rgomids/axiom/internal/validatorpolicy",
+        "github.com/rgomids/axiom/internal/workflow",
+        "github.com/rgomids/axiom/internal/workflowdefinition",
+        "github.com/rgomids/axiom/internal/workitem",
+        "github.com/rgomids/axiom/scripts/codehealth"
+      ],
+      "no_test_packages": [
+        "github.com/rgomids/axiom/cmd/axiom-docs-build",
+        "github.com/rgomids/axiom/internal/darwinacl",
+        "github.com/rgomids/axiom/internal/runtimeprofile/runtimeprofiletest",
+        "github.com/rgomids/axiom/internal/testfs",
+        "github.com/rgomids/axiom/scripts/dogfoodfixture"
+      ],
+      "scoped_recheck_receipt": "test-cli-recheck.receipt.json",
+      "complete_package_coverage_after_scoped_recheck": "PASS",
+      "total_packages": 37,
+      "scope": "local deterministic/synthetic; original command never relabeled PASS"
+    },
+    "race": {
+      "original_command_status": "FAIL",
+      "original_failed_packages": [
+        "github.com/rgomids/axiom/cmd/lingo"
+      ],
+      "successful_original_packages": [
+        "github.com/rgomids/axiom/cmd/axiom-archive-verify",
+        "github.com/rgomids/axiom/internal/capabilityproof",
+        "github.com/rgomids/axiom/internal/cli",
+        "github.com/rgomids/axiom/internal/codexruntime",
+        "github.com/rgomids/axiom/internal/compatibility",
+        "github.com/rgomids/axiom/internal/completion",
+        "github.com/rgomids/axiom/internal/coordination",
+        "github.com/rgomids/axiom/internal/detailartifact",
+        "github.com/rgomids/axiom/internal/executiongraph",
+        "github.com/rgomids/axiom/internal/githubissues",
+        "github.com/rgomids/axiom/internal/gitworkspace",
+        "github.com/rgomids/axiom/internal/install",
+        "github.com/rgomids/axiom/internal/local",
+        "github.com/rgomids/axiom/internal/manifest",
+        "github.com/rgomids/axiom/internal/operationaldocs",
+        "github.com/rgomids/axiom/internal/portableconfig",
+        "github.com/rgomids/axiom/internal/project",
+        "github.com/rgomids/axiom/internal/projectapp",
+        "github.com/rgomids/axiom/internal/projectdiscovery",
+        "github.com/rgomids/axiom/internal/provenance",
+        "github.com/rgomids/axiom/internal/runtimeadapter",
+        "github.com/rgomids/axiom/internal/runtimeapplication",
+        "github.com/rgomids/axiom/internal/runtimebootstrap",
+        "github.com/rgomids/axiom/internal/runtimeprofile",
+        "github.com/rgomids/axiom/internal/stageexecution",
+        "github.com/rgomids/axiom/internal/strictjson",
+        "github.com/rgomids/axiom/internal/validatorpolicy",
+        "github.com/rgomids/axiom/internal/workflow",
+        "github.com/rgomids/axiom/internal/workflowdefinition",
+        "github.com/rgomids/axiom/internal/workitem",
+        "github.com/rgomids/axiom/scripts/codehealth"
+      ],
+      "no_test_packages": [
+        "github.com/rgomids/axiom/cmd/axiom-docs-build",
+        "github.com/rgomids/axiom/internal/darwinacl",
+        "github.com/rgomids/axiom/internal/runtimeprofile/runtimeprofiletest",
+        "github.com/rgomids/axiom/internal/testfs",
+        "github.com/rgomids/axiom/scripts/dogfoodfixture"
+      ],
+      "scoped_recheck_receipt": "race-cli-recheck.receipt.json",
+      "complete_package_coverage_after_scoped_recheck": "PASS",
+      "total_packages": 37,
+      "scope": "local deterministic/synthetic; original command never relabeled PASS"
+    }
+  }
+}

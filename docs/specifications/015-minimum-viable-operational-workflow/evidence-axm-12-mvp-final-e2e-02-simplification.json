@@ -1,0 +1,263 @@
+{
+  "baseline": "0a65d9a90e907fe1904241a82878e0196418e351",
+  "source": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+  "historical_s3_4": "cfa39d363fc6781c0ab3413653fd08781f02fab9",
+  "metrics": {
+    "0a65d9a90e907fe1904241a82878e0196418e351": {
+      "production_files": 334,
+      "production_lines": 73707,
+      "exported_types": 858,
+      "exported_functions": 1094
+    },
+    "cfa39d363fc6781c0ab3413653fd08781f02fab9": {
+      "production_files": 309,
+      "production_lines": 63053,
+      "exported_types": 721,
+      "exported_functions": 886
+    },
+    "089f0f9159af9200d56a83d9eeab7ab42e188995": {
+      "production_files": 328,
+      "production_lines": 66064,
+      "exported_types": 730,
+      "exported_functions": 929
+    }
+  },
+  "added": [
+    "cmd/lingo/ancestor_owner.go",
+    "cmd/lingo/execution_delivery.go",
+    "cmd/lingo/execution_diagnose.go",
+    "cmd/lingo/execution_outcomes.go",
+    "cmd/lingo/execution_run.go",
+    "internal/gitworkspace/integration.go",
+    "internal/local/ancestor_owner.go",
+    "internal/local/cutover.go",
+    "internal/local/execution_list.go",
+    "internal/local/execution_outputs.go",
+    "internal/local/execution_store.go",
+    "internal/local/historical_execution_formats.go",
+    "internal/local/identity_birth_darwin.go",
+    "internal/local/identity_birth_linux.go",
+    "internal/local/uid_map_linux.go",
+    "internal/local/uid_map_other.go",
+    "internal/runtimeadapter/frozen_invocation.go",
+    "internal/runtimeadapter/source_error.go",
+    "internal/runtimeapplication/invocation.go",
+    "internal/stageexecution/capture.go",
+    "internal/stageexecution/delivery.go",
+    "internal/stageexecution/engine.go",
+    "internal/stageexecution/exchange.go",
+    "internal/stageexecution/integration.go",
+    "internal/stageexecution/launch_failure.go",
+    "internal/stageexecution/run_start.go",
+    "internal/stageexecution/runtime_exchange.go",
+    "internal/stageexecution/runtime_launcher.go",
+    "internal/stageexecution/runtime_output_other.go",
+    "internal/stageexecution/runtime_output_posix.go",
+    "internal/stageexecution/scheduler.go",
+    "internal/stageexecution/workspace.go",
+    "internal/workflow/attempt_accounting.go",
+    "internal/workflow/execution.go",
+    "internal/workflow/execution_capture.go",
+    "internal/workflow/execution_default.go",
+    "internal/workflow/execution_delivery.go",
+    "internal/workflow/execution_integration.go",
+    "internal/workflow/execution_messages.go",
+    "internal/workflow/execution_outcomes.go",
+    "internal/workflow/execution_outputs.go",
+    "internal/workflow/execution_rework.go",
+    "internal/workflow/execution_transitions.go",
+    "internal/workflow/execution_workspace.go",
+    "internal/workflow/launch_failure.go",
+    "internal/workflow/testdata/i369/new_writer.go",
+    "internal/workflow/testdata/i369/old_reader.go",
+    "internal/workflow/testdata/i404/freeze.go",
+    "internal/workflow/testdata/i404/new_writer.go"
+  ],
+  "removed": [
+    "cmd/lingo/delivery.go",
+    "cmd/lingo/delivery_decision.go",
+    "cmd/lingo/delivery_publication.go",
+    "cmd/lingo/stage_dispatch.go",
+    "cmd/lingo/stage_effort.go",
+    "cmd/lingo/stage_single.go",
+    "cmd/lingo/stage_supervisor.go",
+    "cmd/lingo/supervisor_store.go",
+    "cmd/lingo/workflow_stage_plan.go",
+    "internal/cli/workflow_stage_plan.go",
+    "internal/coordination/inbox.go",
+    "internal/coordination/ingest.go",
+    "internal/coordination/read.go",
+    "internal/executiongraph/acceptance.go",
+    "internal/executiongraph/consumers.go",
+    "internal/executiongraph/reconciliation.go",
+    "internal/gitworkspace/delivery_commit.go",
+    "internal/gitworkspace/retry.go",
+    "internal/graphapplication/frozen_stage.go",
+    "internal/graphapplication/task_packet.go",
+    "internal/local/attempt_inbox.go",
+    "internal/local/coordination_ingest.go",
+    "internal/local/coordination_store.go",
+    "internal/local/dispatch_authority.go",
+    "internal/local/graph_store.go",
+    "internal/local/single_stage_store.go",
+    "internal/local/stage_cancel.go",
+    "internal/local/stage_receipts.go",
+    "internal/local/successor_graph_store.go",
+    "internal/local/validator_policy_store.go",
+    "internal/runtimeadapter/packet.go",
+    "internal/stageexecution/admission.go",
+    "internal/stageexecution/cancel.go",
+    "internal/stageexecution/detach.go",
+    "internal/stageexecution/detach_other.go",
+    "internal/stageexecution/detach_posix.go",
+    "internal/stageexecution/integrate.go",
+    "internal/stageexecution/preview.go",
+    "internal/stageexecution/reconcile.go",
+    "internal/stageexecution/resume.go",
+    "internal/stageexecution/retry.go",
+    "internal/stageexecution/run.go",
+    "internal/stageexecution/single.go",
+    "internal/stageexecution/single_lifecycle.go",
+    "internal/stageexecution/start.go",
+    "internal/stageexecution/status.go",
+    "internal/stageexecution/supervisor.go",
+    "internal/stageexecution/supervisor_preparation.go",
+    "internal/stageexecution/validator_policy.go",
+    "internal/stagepublication/lifecycle.go",
+    "internal/stagepublication/publisher.go",
+    "internal/workflow/stage_planning.go",
+    "internal/workflowcompiler/compiler.go",
+    "internal/workflowcompiler/stage_plan.go",
+    "scripts/acceptance/s9-graph-runner.go"
+  ],
+  "post_s3_added": [
+    "cmd/lingo/ancestor_owner.go",
+    "cmd/lingo/execution_diagnose.go",
+    "internal/local/ancestor_owner.go",
+    "internal/local/identity_birth_darwin.go",
+    "internal/local/identity_birth_linux.go",
+    "internal/local/uid_map_linux.go",
+    "internal/local/uid_map_other.go",
+    "internal/runtimeadapter/source_error.go",
+    "internal/stageexecution/capture.go",
+    "internal/stageexecution/launch_failure.go",
+    "internal/stageexecution/workspace.go",
+    "internal/workflow/attempt_accounting.go",
+    "internal/workflow/execution_capture.go",
+    "internal/workflow/execution_workspace.go",
+    "internal/workflow/launch_failure.go",
+    "internal/workflow/testdata/i369/new_writer.go",
+    "internal/workflow/testdata/i369/old_reader.go",
+    "internal/workflow/testdata/i404/freeze.go",
+    "internal/workflow/testdata/i404/new_writer.go"
+  ],
+  "post_s3_removed": [],
+  "renames": [],
+  "methodology": "git ls-tree -r --name-only SHA; all paths ending .go except *_test.go, including build-tag sources and testdata, unchanged for both revisions. Physical lines via splitlines; exported declarations via Plan 015 lexical regex, not reachable API.",
+  "delta": {
+    "production_files": -6,
+    "production_lines": -7643,
+    "exported_types": -128,
+    "exported_functions": -165
+  },
+  "status": "FAIL",
+  "required_production_files_delta": -15,
+  "gap_files": 9,
+  "post_s3_additions_detail": [
+    {
+      "path": "cmd/lingo/ancestor_owner.go",
+      "physical_lines": 32,
+      "first_commit": "eb02102979888d2e632daeb7522ee36e59f0a8da fix(local): report untrusted ancestor ownership (#392)"
+    },
+    {
+      "path": "cmd/lingo/execution_diagnose.go",
+      "physical_lines": 101,
+      "first_commit": "2aa9209a6fbae708b8b1fb44055789410dc3aaf3 docs(execution): specify and plan bounded pre-spawn launch corrections (#370)"
+    },
+    {
+      "path": "internal/local/ancestor_owner.go",
+      "physical_lines": 54,
+      "first_commit": "eb02102979888d2e632daeb7522ee36e59f0a8da fix(local): report untrusted ancestor ownership (#392)"
+    },
+    {
+      "path": "internal/local/identity_birth_darwin.go",
+      "physical_lines": 11,
+      "first_commit": "8daeef7ff4c2cc041d7639f942c4c002fdf99f80 fix(workflow): unblock AXM-12 real execution validation (#376)"
+    },
+    {
+      "path": "internal/local/identity_birth_linux.go",
+      "physical_lines": 26,
+      "first_commit": "8daeef7ff4c2cc041d7639f942c4c002fdf99f80 fix(workflow): unblock AXM-12 real execution validation (#376)"
+    },
+    {
+      "path": "internal/local/uid_map_linux.go",
+      "physical_lines": 56,
+      "first_commit": "eb02102979888d2e632daeb7522ee36e59f0a8da fix(local): report untrusted ancestor ownership (#392)"
+    },
+    {
+      "path": "internal/local/uid_map_other.go",
+      "physical_lines": 5,
+      "first_commit": "eb02102979888d2e632daeb7522ee36e59f0a8da fix(local): report untrusted ancestor ownership (#392)"
+    },
+    {
+      "path": "internal/runtimeadapter/source_error.go",
+      "physical_lines": 11,
+      "first_commit": "2aa9209a6fbae708b8b1fb44055789410dc3aaf3 docs(execution): specify and plan bounded pre-spawn launch corrections (#370)"
+    },
+    {
+      "path": "internal/stageexecution/capture.go",
+      "physical_lines": 60,
+      "first_commit": "8e50e7690ae456537361f84daef54a1a406c3bea fix(workflow): make sandboxed writer capture recoverable (AXM-12) (#399)"
+    },
+    {
+      "path": "internal/stageexecution/launch_failure.go",
+      "physical_lines": 71,
+      "first_commit": "2aa9209a6fbae708b8b1fb44055789410dc3aaf3 docs(execution): specify and plan bounded pre-spawn launch corrections (#370)"
+    },
+    {
+      "path": "internal/stageexecution/workspace.go",
+      "physical_lines": 241,
+      "first_commit": "456cbaec86e0c9918e7d593afc1e5ea88a184849 feat(workflow): integrate same-repository writers from workflow run (#396)"
+    },
+    {
+      "path": "internal/workflow/attempt_accounting.go",
+      "physical_lines": 103,
+      "first_commit": "2aa9209a6fbae708b8b1fb44055789410dc3aaf3 docs(execution): specify and plan bounded pre-spawn launch corrections (#370)"
+    },
+    {
+      "path": "internal/workflow/execution_capture.go",
+      "physical_lines": 197,
+      "first_commit": "8e50e7690ae456537361f84daef54a1a406c3bea fix(workflow): make sandboxed writer capture recoverable (AXM-12) (#399)"
+    },
+    {
+      "path": "internal/workflow/execution_workspace.go",
+      "physical_lines": 232,
+      "first_commit": "456cbaec86e0c9918e7d593afc1e5ea88a184849 feat(workflow): integrate same-repository writers from workflow run (#396)"
+    },
+    {
+      "path": "internal/workflow/launch_failure.go",
+      "physical_lines": 46,
+      "first_commit": "2aa9209a6fbae708b8b1fb44055789410dc3aaf3 docs(execution): specify and plan bounded pre-spawn launch corrections (#370)"
+    },
+    {
+      "path": "internal/workflow/testdata/i369/new_writer.go",
+      "physical_lines": 39,
+      "first_commit": "2aa9209a6fbae708b8b1fb44055789410dc3aaf3 docs(execution): specify and plan bounded pre-spawn launch corrections (#370)"
+    },
+    {
+      "path": "internal/workflow/testdata/i369/old_reader.go",
+      "physical_lines": 134,
+      "first_commit": "2aa9209a6fbae708b8b1fb44055789410dc3aaf3 docs(execution): specify and plan bounded pre-spawn launch corrections (#370)"
+    },
+    {
+      "path": "internal/workflow/testdata/i404/freeze.go",
+      "physical_lines": 67,
+      "first_commit": "4270d5eabcca09430c382a0488562e31f7d07934 fix(workflow): preserve and enforce canonical stage concurrency (#405)"
+    },
+    {
+      "path": "internal/workflow/testdata/i404/new_writer.go",
+      "physical_lines": 26,
+      "first_commit": "4270d5eabcca09430c382a0488562e31f7d07934 fix(workflow): preserve and enforce canonical stage concurrency (#405)"
+    }
+  ]
+}
