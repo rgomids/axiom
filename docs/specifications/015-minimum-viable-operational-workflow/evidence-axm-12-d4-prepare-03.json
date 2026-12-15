@@ -1,0 +1,209 @@
+{
+  "schema_version": 1,
+  "attempt": "D4-PREPARE-03",
+  "baseline_sha": "f569c070da899e83d09f7ff25892c864fa50b69d",
+  "host": "ubuntu-arm-01",
+  "architecture": "Linux arm64",
+  "authority_refs": [
+    "https://linear.app/rgomids/issue/AXM-12#comment-eccfae8c",
+    "https://linear.app/rgomids/issue/AXM-12#comment-2294501f"
+  ],
+  "prior_receipts": [
+    "https://linear.app/rgomids/issue/AXM-12#comment-6fb076d5",
+    "https://linear.app/rgomids/issue/AXM-12#comment-45bf33ff"
+  ],
+  "release": "v0.25.0",
+  "source_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+  "binary_sha256": "19eb8a14e452937c212d1940152128cf0b9342dd7c6a13ead6d3d3bb1f23c4c4",
+  "gate_a": "PASS",
+  "gate_b": "PASS_SYNTHETIC_ONLY",
+  "readiness_result": "READY_FOR_D4_EXECUTION",
+  "issue": {
+    "classification": "private identity retained only in laboratory",
+    "created": 1,
+    "reused": 0,
+    "exact_readback": true,
+    "identity_sha256": "2f176b45ca400b204970a57f2645a209d9d2345d60e8d0cd3ea434b220f4c893",
+    "title_sha256": "87fa6eca4e09b3889b5b3115af1b3c398749884efbef6e9b7c578fdbe4ce15ac",
+    "body_sha256": "131ce5d93d7aef19041d37c15e470e56a55bf7f00348fcb1755494d54ed2f961"
+  },
+  "link": {
+    "repository_key": "d4-same-repository",
+    "provider": "github",
+    "identity_mapping_verified": true,
+    "preview_digest": "ea517b665f5f3e32e6ad286b3eab4f625c454f1ab1cd56f08c30805f66c9796a",
+    "expected_revisions": {
+      "local": "missing"
+    },
+    "effects": [
+      "publish_local_work_item_link"
+    ],
+    "exact_readback": true,
+    "historical_links_unchanged": true
+  },
+  "selection_before": {
+    "workflowId": "ubuntu-t12",
+    "revision": 1,
+    "digest": "80b733ae0281f99c4b5f6714db078952580242dbd7fd6b05e623adb86f550df8",
+    "source": "project"
+  },
+  "selection_after": {
+    "workflowId": "ubuntu-t12-d4-same-repository",
+    "revision": 1,
+    "digest": "43f77fdcb64390d590f13cf556ba8b4bc78604e448dea52408eea06ac969b003",
+    "source": "project"
+  },
+  "selection_preview": {
+    "projectRevision": "1b2020524580ab8a715e9a1b1135371b6cfad95fbfc5dd1bbcf5f5cef54261c1",
+    "previewDigest": "55d725093196ca1c7114e272e238eeb90d6495feac8efbac525d8d895ec4fcd9",
+    "effects": [
+      "publish_project_schema4_selection",
+      "refresh_local_portable_observation"
+    ],
+    "reference": {
+      "workflowId": "ubuntu-t12-d4-same-repository",
+      "revision": 1,
+      "digest": "43f77fdcb64390d590f13cf556ba8b4bc78604e448dea52408eea06ac969b003",
+      "source": "project"
+    }
+  },
+  "selection_readback_exact": true,
+  "fixture": {
+    "head": "d42a34097e3bb8f019441d2d66ecf317ed962c54",
+    "clean": true,
+    "remote": "none"
+  },
+  "private_manifest_sha256": "67e139fe33036ce4c151f74036c166445dc1a4cf001e5350a94eaebd2ddc4793",
+  "prior_manifest_sha256": "3c7b47768683f88bfc2f08f1590b9b1f8b9f0de2c283032fc6bd70ce2e36e422",
+  "runner_config_payload_sha256": "dccf2ac2519f4ed35df1709588af1cf6f021587ac3e91b1de2f1c0671553e688",
+  "runner_config_sha256": "262d270129a9a15372aa2359780bcf752de1af166a84cb45d09530c6bcc165fd",
+  "scheduler_sha256": "a6ddf5287035a4bd84a1943ccd57c3596b7bc70ade3e76ec559637334dede52f",
+  "operators": [
+    {
+      "role": "initiator",
+      "argv_sha256": "6bfd80e60db10ae065222b2007710d725c9e6a7c3dde7d0117e9b7a28ae37c08",
+      "executable_sha256": "dc4af28917455e009d26704b82a438353a06149e825b6cdf782908b2d28661f5",
+      "permissions": "dontAsk; no bypass; explicit tool/command allowlist; local settings only; MCP disabled"
+    },
+    {
+      "role": "inspector",
+      "argv_sha256": "cac095c7b5f46437d8743faccaf9f4ebf21c7129327e9947116b3225af04429d",
+      "executable_sha256": "b32ece31af06440da980b733fb8fefdd1f193439595fda84096f1caaceec543f",
+      "permissions": "read-only; approval never; user config ignored; multi_agent disabled"
+    }
+  ],
+  "deadline_policy": {
+    "per_inference_process_seconds": 300,
+    "maximum_inference_processes": 5,
+    "aggregate_inference_seconds": 1500,
+    "managed_serial_inference_seconds": 900,
+    "validator_invocations": 10,
+    "validator_seconds_each": 30,
+    "validator_allowance_seconds": 300,
+    "process_stop_and_terminal_reserve_seconds": 42,
+    "filesystem_git_observation_reserve_seconds": 198,
+    "supervisor_cancel_trigger_seconds": 1440,
+    "observation_overrun_bound_seconds": 10,
+    "runner_stop_grace_seconds": 30,
+    "cleanup": "retain ownership if not confirmed; UNKNOWN, no retry",
+    "claim": "operational fail-stop policy; not a proven product completion wall ceiling",
+    "operator_kill": "GNU timeout --signal=KILL 300s; no grace or retry"
+  },
+  "grant_before": {
+    "consumed_processes": 0,
+    "consumed_seconds": 0,
+    "remaining_processes": 5,
+    "remaining_seconds": 1500
+  },
+  "grant_after": {
+    "consumed_processes": 0,
+    "consumed_seconds": 0,
+    "remaining_processes": 5,
+    "remaining_seconds": 1500
+  },
+  "execution_dispatch_ref": null,
+  "execution_started": false,
+  "native_tool_lifecycle": "UNVERIFIED",
+  "native_conversational_initiation": "NOT_RUN",
+  "multi_repository_source_scope": "NOT_RUN",
+  "verification": {
+    "prepare02_artifact_integrity": "PASS: 798 files",
+    "prepare01_integrity": "PASS: 2205 files including release source",
+    "fixture_and_historical_clones": "PASS",
+    "historical_execution_and_links": "PASS",
+    "runtime_binding_revision_2": "PASS unchanged",
+    "private_skill_bytes_and_receipts": "PASS unchanged; native discovery unverified",
+    "global_skill_status": "owned_older preserved; not private skill status",
+    "public_project_validation": "effective ready; structural only, inference not evaluated",
+    "immutable_definition": "PASS exact semantic read-back",
+    "DAG_validators_limits": "PASS deterministic checks",
+    "no_execution_dispatch_guard": "PASS refused before claim/spawn",
+    "synthetic_battery": "NOT_RERUN; prior S1-S10 and 14 release tests retained by hash",
+    "full_suite": "NOT_RUN",
+    "gitleaks": "NOT_AVAILABLE"
+  },
+  "technical_decisions": [
+    {
+      "category": "TECHNICAL_LOCAL",
+      "question": "How to preserve the exact frozen Issue title/body?",
+      "option": "one direct GitHub CLI creation using the frozen body file, then full read-back",
+      "alternatives": [
+        "Axiom synthesized create draft, which cannot preserve the frozen title/body inputs"
+      ],
+      "rationale": "The dispatch explicitly authorizes this exact Provider Issue; public Axiom select is used for local linkage. No additional Provider effect.",
+      "evidence_refs": [
+        "evidence-axm-12-d4-prepare-03.md#gate-a"
+      ],
+      "owner": "executor-ai",
+      "verification": "one creation; exact title/body hashes and unique identity read-back",
+      "scope_impact": "none"
+    },
+    {
+      "category": "TECHNICAL_LOCAL",
+      "question": "How to freeze runner input without changing operator permissions or authorizing execution?",
+      "option": "freeze exact config privately; retain the existing permitted input directory and unchanged scheduler; execution_dispatch_ref remains null",
+      "alternatives": [
+        "expand operator Write permission",
+        "start a runner as a readiness check"
+      ],
+      "rationale": "Existing scheduler and argv suffice; absent separate dispatch must refuse before claim/spawn. Future execution binds a separate authorized manifest to the same payload.",
+      "evidence_refs": [
+        "evidence-axm-12-d4-prepare-03.md#runner-and-readiness"
+      ],
+      "owner": "executor-ai",
+      "verification": "config hashes, unchanged operator/scheduler digests and negative qualification_guard check",
+      "scope_impact": "none"
+    }
+  ],
+  "deferred_findings": [
+    {
+      "summary": "Native lifecycle and conversational discovery remain future proof; no native PASS",
+      "evidence_refs": [
+        "evidence-axm-12-d4-prepare-03.md"
+      ]
+    },
+    {
+      "summary": "Multi-repository source scope remains without real proof",
+      "evidence_refs": [
+        "evidence-axm-12-d4-prepare-03.md"
+      ]
+    }
+  ],
+  "historical_disposition": {
+    "T14/P-AC7": "FAIL unchanged",
+    "matrix_47": "2 PASS, 2 FAIL, 21 BLOCKED, 3 NOT_RUN, 19 UNVERIFIED",
+    "backend": "NO-GO",
+    "design": "NOT_APPLICABLE",
+    "human_acceptance": "NOT_GRANTED"
+  },
+  "remaining_work": [
+    "Maestro reconcile/publish completion receipt once",
+    "separate D4 execution dispatch after READY; revalidate exact frozen payload, grant, identities and current state before launch"
+  ],
+  "next_gate": "SEPARATE_D4_EXECUTION_DISPATCH",
+  "handoff": "Maestro; no automatic D4 dispatch",
+  "linear_published": false,
+  "pr_url": "https://github.com/rgomids/axiom/pull/407",
+  "branch": "docs/axm-12-mvp-final-e2e",
+  "publication": "Commit, verified remote SHA and observed CI are recorded in the post-push completion receipt."
+}
