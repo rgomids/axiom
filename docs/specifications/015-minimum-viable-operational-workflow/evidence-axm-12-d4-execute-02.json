@@ -1,0 +1,201 @@
+{
+  "schema_version": 1,
+  "work_item": "AXM-12",
+  "stage": "implement",
+  "attempt": "D4-EXECUTE-02-PREPARE",
+  "publisher": "executor",
+  "event_id": "AXM-12:implement:D4-EXECUTE-02-PREPARE:completion",
+  "event_type": "stage.completed",
+  "phase": "A",
+  "readiness_result": "READY_FOR_HUMAN_AUTHORIZATION",
+  "authority_refs": [
+    "User D4-EXECUTE-02 Phase A-only instruction; no Phase B authority",
+    "https://linear.app/rgomids/issue/AXM-12#comment-2294501f"
+  ],
+  "prior_receipt": "https://linear.app/rgomids/issue/AXM-12#comment-95369a9c",
+  "prior_manifest_sha256": "68cd64c57efe01ab1242c7fedf9c0fe43da4f5dc6b5d12e6ecb89d8712c5f416",
+  "new_manifest_sha256": "d70a75bf68c026e9e447bb12d5af0c70308246309efc3365d8e589a8da93b393",
+  "prior_prompt_sha256": "cf10ddf8077a1953db681de7b965cdee5d655a91eeb3952f0a14999434fcb4bc",
+  "new_prompt_sha256": "b036b514477e16197369b16c36e419bb31caa6fd1b33cc164e206a6bd1e5f38d",
+  "prompt_diff": {
+    "private_artifact": "prompt.diff",
+    "sha256": "c75eb6072dd4ed3e9cde459e3e2ee2c3d884d5f58f33cc836bc7566f718a5b46",
+    "changes": [
+      "Canonical direct command protocol and stop-on-denial instructions",
+      "Project example corrected to --selector",
+      "Work Item example includes --repository d4-same-repository",
+      "Obsolete executed-dispatch appendix replaced with inert candidate gate",
+      "Historical consumption explicit; frozen scheduler and write scope preserved"
+    ]
+  },
+  "permission_configuration_diff": [],
+  "matcher_diagnosis": "MATCHER_ROOT_CAUSE_UNCONFIRMED",
+  "NATIVE_PERMISSION_MATCHING": "UNVERIFIED",
+  "matcher_documentation": {
+    "url": "https://code.claude.com/docs/en/permissions",
+    "scope": "Current official documentation, not exact-version matcher proof",
+    "finding": "Command form, compound subcommands and wrapper normalization affect matching. No supported offline matcher entrypoint identified in installed 2.1.312 help."
+  },
+  "deterministic_validation_results": {
+    "project-canonical": "PASS",
+    "item-canonical": "PASS",
+    "workflow": "PASS",
+    "executions-before": "PASS",
+    "bindings-canonical": "PASS",
+    "binary": "PASS",
+    "scheduler": "PASS",
+    "claude_binary": "PASS",
+    "fixture": "PASS",
+    "historical_receipt_artifacts": "PASS",
+    "concurrent_scoped_process_or_real_claim": "NONE_OBSERVED",
+    "prompt_canonical_examples": "PASS_STATIC_INSPECTION_NOT_VENDOR_MATCHER",
+    "permission_configuration_diff": [],
+    "scheduler_synthetic_separate_state": "PASS_SUCCESS_FAILURE_TIMEOUT_DEDUP_IDENTITY_CLEANUP",
+    "historical_preparation_integrity": {
+      "d4-prepare-01": {
+        "files": 57,
+        "mismatches": []
+      },
+      "d4-prepare-02": {
+        "files": 798,
+        "mismatches": []
+      },
+      "d4-prepare-03": {
+        "files": 34,
+        "mismatches": []
+      }
+    },
+    "runtime_subscription": "PASS local Claude auth status claude.ai/pro; Codex login status ChatGPT; no inference probe",
+    "release_source": "PASS tag v0.25.0 points to 089f0f9159af9200d56a83d9eeab7ab42e188995",
+    "work_item_remote_readback": "PASS exact prior issue equality; no Provider writes",
+    "guard_negative": "PASS before claim",
+    "guard_reference_binding": "PASS synthetic in-process positive with mocked public selection; changed payload rejected",
+    "execution_inventory_after": "UNCHANGED"
+  },
+  "human_authorization_verified": false,
+  "corrective_envelope_authorized": null,
+  "corrective_envelope_proposed": {
+    "new_processes": 5,
+    "new_claude": 2,
+    "new_codex": 3,
+    "additional_seconds": 1500,
+    "per_process_seconds": 300,
+    "cumulative_processes": 6,
+    "cumulative_claude": 3,
+    "cumulative_codex": 3,
+    "cumulative_seconds": 1543.0957684516907,
+    "effort": "low",
+    "retry_exception": "one initiator corrective retry; no subsequent retry, fallback or subagent"
+  },
+  "workflow_id": "ubuntu-t12-d4-same-repository",
+  "workflow_revision": 1,
+  "workflow_digest": "43f77fdcb64390d590f13cf556ba8b4bc78604e448dea52408eea06ac969b003",
+  "work_item_link": "github:rgomids/axiom-e2e-library#4",
+  "fixture_identity": {
+    "head": "d42a34097e3bb8f019441d2d66ecf317ed962c54",
+    "remote": "none",
+    "status": "clean",
+    "repository_key": "d4-same-repository"
+  },
+  "execution_id": null,
+  "runtime_processes": [],
+  "attempts": [],
+  "proof_results": {
+    "corrective_native_initiation": "NOT_RUN",
+    "writer_claude": "NOT_RUN",
+    "writer_codex": "NOT_RUN",
+    "reviewer": "NOT_RUN",
+    "inspector": "NOT_RUN",
+    "authenticated_messages": "NOT_RUN",
+    "commits": "NOT_RUN",
+    "integration": "NOT_RUN",
+    "same_repository_source_scope": "NOT_RUN"
+  },
+  "permission_denials": [],
+  "authenticated_messages": [],
+  "local_commits": [],
+  "integration_result": "NOT_RUN",
+  "historical_consumption": {
+    "processes": 1,
+    "claude": 1,
+    "codex": 0,
+    "seconds": 43.095768451690674
+  },
+  "current_attempt_consumption": {
+    "processes": 0,
+    "claude": 0,
+    "codex": 0,
+    "seconds": 0
+  },
+  "cumulative_consumption": {
+    "processes": 1,
+    "claude": 1,
+    "codex": 0,
+    "seconds": 43.095768451690674
+  },
+  "remaining_numeric_budget": {
+    "original_processes": 4,
+    "original_claude": 1,
+    "original_codex": 3,
+    "original_seconds": 1456.9042315483093
+  },
+  "remaining_execution_authority": "NONE for corrective retry; numerical balance is not dispatch authority",
+  "snapshots_before": {
+    "execution_inventory_sha256": "4a9a740302adc4609b823966a8ee27fa2b82044c641498da74bfd5b3dd7db2ca",
+    "historical_execution_inventory": "exact unchanged public response",
+    "fixture": "clean frozen HEAD, no remote",
+    "real_claim": "absent",
+    "lab_scoped_qualification_process": "none observed"
+  },
+  "snapshots_after": {
+    "execution_inventory_sha256": "4a9a740302adc4609b823966a8ee27fa2b82044c641498da74bfd5b3dd7db2ca",
+    "public_execution_inventory": "exact equal before/after",
+    "real_claim": "absent",
+    "fixture": "unchanged; verified at final pre-commit snapshot"
+  },
+  "cleanup": "Synthetic runners and supervisors reaped by sealed tests; real runner/operator never started; private artifacts retained",
+  "technical_decisions": [
+    {
+      "decision": "Preserve frozen runner payload and its historical internal attempt label; only orchestration manifest is D4-EXECUTE-02.",
+      "reason": "Guard and user permit only readiness-reference changes to runner config."
+    },
+    {
+      "decision": "Candidate has no dispatch receipt and remains guarded against launch.",
+      "reason": "Phase B authority expressly absent."
+    }
+  ],
+  "deferred_findings": [
+    "Exact vendor matcher behavior remains unverified."
+  ],
+  "remaining_work": [
+    "Maestro obtains and verifies human corrective authority with actor, time, scope and permalink; original authority is insufficient.",
+    "Reconcile exact envelope, bind authorized dispatch and readiness manifest without changing frozen runner payload.",
+    "End engineering session before separate Maestro dispatch of the five-process battery.",
+    "D4 functional qualification, D5 human T11 review, D6 delivery/acceptance remain pending."
+  ],
+  "commits": [],
+  "remote_sha": null,
+  "remote_sha_verified": false,
+  "git_push_status": "PENDING publication recorded in private final receipt",
+  "pr_url": "https://github.com/rgomids/axiom/pull/407",
+  "ci_status": "Baseline checks PASS; new commit checks pending",
+  "backend_recommendation": "NO_GO unchanged",
+  "human_acceptance": "NOT_GRANTED",
+  "next_gate": "READY_FOR_HUMAN_AUTHORIZATION",
+  "linear_published": false,
+  "validation": {
+    "json_checksums": "PASS",
+    "repository": "PASS ./scripts/validate-repository.sh",
+    "sensitive_staged": "PASS ./scripts/check-sensitive-files.sh --staged .",
+    "gitleaks": "NOT_AVAILABLE",
+    "full_product_tests": "NOT_RUN Evidence-only change",
+    "diff_check": "PASS"
+  },
+  "matrix_47": "UNCHANGED; no criterion promoted",
+  "D3_C": "T14/P-AC7 historical FAIL and deferral preserved",
+  "D5": "Human T11 review pending",
+  "D6": "Delivery and acceptance not granted",
+  "design": "NOT_APPLICABLE",
+  "historical_evidence": "evidence-axm-12-d4-execute-01.md",
+  "security_review": "Executor proportional self-review with axiom-review and ponytail-review; no independent review or human acceptance claimed. Raw prompts, transcripts, identities and lab manifests remain private. No blocking finding identified for this Phase A Evidence change; expected load is one bounded lab preparation."
+}
