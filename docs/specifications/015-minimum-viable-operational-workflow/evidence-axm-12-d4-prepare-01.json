@@ -1,0 +1,137 @@
+{
+  "schema_version": 1,
+  "readiness_result": "BLOCKED_PREPARATION",
+  "authority_ref": "https://linear.app/rgomids/issue/AXM-12#comment-2294501f",
+  "authority_id": "2294501f-2936-4954-b68d-f62cfd859bfc",
+  "baseline_sha": "9493d48ae307093f6afc9b6fb594e85a30cadcfe",
+  "release": "v0.25.0",
+  "source_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+  "binary_sha256": "19eb8a14e452937c212d1940152128cf0b9342dd7c6a13ead6d3d3bb1f23c4c4",
+  "host": "ubuntu-arm-01",
+  "architecture": "Linux aarch64",
+  "project_id": "470991da-081b-467d-ad97-ad32f9a3a463",
+  "workflow_id": "ubuntu-t12-d4-same-repository",
+  "workflow_revision": 1,
+  "workflow_digest": "43f77fdcb64390d590f13cf556ba8b4bc78604e448dea52408eea06ac969b003",
+  "workflow_selected": false,
+  "qualification_processes_consumed": 0,
+  "qualification_seconds_consumed": 0,
+  "source_scope_validation": {
+    "status": "PASS_LINK_INVENTORY_ONLY",
+    "actual_multi_repo": "NOT_RUN",
+    "integration_work_item": "MISSING",
+    "observation": "observations/source-scope-check.json"
+  },
+  "message_contract_validation": {
+    "status": "PASS_SOURCE_AND_SYNTHETIC_ONLY",
+    "protocol": "launcher packet @send/@recv; engine authenticates attempt/runtime/generation",
+    "recipient_before_start": "supported; delivery on recipient start",
+    "late_answer": "refused; use result acknowledgement with content reference, no replyTo",
+    "reply_observed_by": "reviewer via canonical read; no A wait or new inference",
+    "synthetic_tests": "go test -count=1 ./internal/stageexecution -run 'TestExchange|TestRuntimeExchange|TestMessagePump'; exit 0, 12.119s"
+  },
+  "integration_contract_validation": {
+    "status": "PASS_SOURCE_AND_SYNTHETIC_ONLY",
+    "tests": "go test -count=1 ./cmd/lingo -run 'TestPublicWorkflowRunSameRepository|TestPublicCompositionSameRepository|TestFreezeCommands'; exit 0, 27.216s",
+    "commit_owner": "writer commits assigned branch; principal may source-capture uncommitted succeeded writer at frozen base; principal merges serially and checks before unblocking dependents",
+    "real_result": "NOT_RUN"
+  },
+  "scheduler_validation": {
+    "public_run": "synchronous",
+    "detached_native_lifecycle": "NOT_VALIDATED",
+    "status": "BLOCKED",
+    "proposal": "operators/recipe.md"
+  },
+  "limits": {
+    "claude_processes": 2,
+    "codex_processes": 3,
+    "aggregate_seconds": 1500,
+    "per_process_seconds": 300,
+    "maximumAttempts": 1,
+    "effort": "low",
+    "retry": false,
+    "fallback": false,
+    "subagents": false,
+    "stage_concurrency": 2
+  },
+  "technical_decisions": [
+    "new immutable unselected Workflow, historical selection unchanged",
+    "fresh private clone with no remotes; preserve all R1 source trees",
+    "one integration Work Item per Execution; never insert synthetic fixture IDs into stores",
+    "result acknowledgements avoid late-answer rejection and DAG deadlock",
+    "Go checks are schema-2 command validators, not invented commands properties",
+    "block readiness on unavailable Work Item and unvalidated native detachment rather than consuming grant"
+  ],
+  "deferred_findings": [
+    "real multi-repository source-scope proof requires separate authorized execution budget",
+    "global owned_older retained; private compatible skill bytes do not prove native loading",
+    "same-UID unrestricted Runtime labels do not impose OS read-only isolation per ADR-0039",
+    "R1 exit zero does not prove collaboration/commits; source mapping is consistent with shared WorkItem contract, no blanket correctness claim"
+  ],
+  "remaining_work": [
+    "resolve a coherent linked integration Work Item within authority; no local/offline Work Item exists in v0.25.0",
+    "freeze and validate native operator launch argv, permissions, local-skill discovery and OS detached-runner lifecycle without inference",
+    "select new Workflow only after readiness, with exact preview/apply/read-back",
+    "real qualification remains entirely NOT_RUN; request separate D4 execution dispatch after READY"
+  ],
+  "pass_criteria": [
+    "all preparation gates resolved before inference",
+    "exact immutable Workflow binding and coherent linked integration Work Item",
+    "exactly five authorized correlated processes, each <=300s and aggregate <=1500s",
+    "three managed Attempts succeed once with required artifacts",
+    "A message consumed by B with authenticated response visible to reviewer",
+    "two source contributions and accepted serial integrations, real commits and clean target",
+    "go test/vet pass and exact allowed diff; consumer calls A function",
+    "both native operators use installed compatible skills and same Execution identity",
+    "no remote fixture effects; historical state preserved"
+  ],
+  "fail_criteria": [
+    "missing/changed identity or digest",
+    "unlinked/incoherent Work Item",
+    "extra process, timeout, retry, fallback or subagent",
+    "missing/authentication-failed message or wrong provenance",
+    "missing commit/capture/integration or dirty/unknown outcome",
+    "out-of-scope diff, failed tests/vet or reviewer writes",
+    "new Execution from second operator",
+    "any remote fixture mutation"
+  ],
+  "fixture_identity": {
+    "repository_key": "d4-same-repository",
+    "path": "/home/grokbot/axiom-e2e/axm-12/ubuntu-20261121-t12/d4-prepare-01/fixtures/integration",
+    "head": "d42a34097e3bb8f019441d2d66ecf317ed962c54",
+    "remote": "none"
+  },
+  "integration_work_item": {
+    "canonical_link": null,
+    "private_contract_only": true,
+    "dispatchable": false
+  },
+  "private_manifest": {
+    "path": "/home/grokbot/axiom-e2e/axm-12/ubuntu-20261121-t12/d4-prepare-01/manifest.json",
+    "sha256": "e082ad5908e63c8f488a7ed36e51d30563efe978d0e8d0bf03eaf0a401832f05",
+    "classification": "private; not published"
+  },
+  "private_artifacts": {
+    "verify-final.py": "2f537dc4ef6b6953a9f8f9aab7b8aac8336e6f216cca97f805996dc3d7555ed2",
+    "workflow.json": "2b73598053d4364d39cb6fa6e0f6375a439ada4119a0ffb1e29902dfe32d5dc9",
+    "fixture.json": "36603e54d3364eb1b2a3743a6ed404610de54702c4eac0adb08ab6fa3e7c5be6",
+    "operators/recipe.md": "fea40824d90122680c7acc33fe5517bfb296087a5a18d372e862c6de7b11e859",
+    "observations/execution-status.json": "6f5fe89e3c5acc054830ed08bf4419f799f5d2fe45939200c92e0c70bce8fe29",
+    "observations/history-readback.json": "0d7c9b074e1cc8a8daceb1888e428490c4c6678ac7df484ba9daace4a87f8908",
+    "observations/workflow-apply.json": "882cdc8c5aa17018a88a1e6799ba1a27e757ccacf30960de96cc43b2c6571d5a",
+    "observations/source-scope-check.json": "30e479165dedf414f28209383024e93b22bab78d4807559bfaf7f246cef3df18",
+    "observations/preservation-check.json": "8a5e5f77184de4ea5eab1e65613e6875ece221c0915f3a72665ceb9ddd8d1135",
+    "observations/initial.json": "6573b22e31b4d1572abf1eb858b8c5a1c130003b60b2821f04338ef39e5e6f89",
+    "observations/private-codex-status.json": "740f05beb3b3bff695eee8f5cf20f50f0c2a94ae4bafa797fb3e45bc89224fef",
+    "observations/workflow-readback.json": "90d5cd58d059ae6f5622369f12f0c136a1b4d3926209fc0e2a580f193ec0cd9f",
+    "observations/private-claude-status.json": "3779929b89c4da2d2f0a08655bceace24c3ef2a292dd553f79db92986f0be9c4"
+  },
+  "matrix_47": "unchanged: 2 PASS, 2 FAIL, 21 BLOCKED, 3 NOT_RUN, 19 UNVERIFIED",
+  "pr_url": "https://github.com/rgomids/axiom/pull/407",
+  "linear_published": false,
+  "validation_executable": {
+    "path": "/usr/local/go/bin/go",
+    "realpath": "/usr/local/go/bin/go",
+    "sha256": "d487fddb6939f3e78f7293fcbdeae610ba8ceae966d3faa4b2094a5688559230"
+  }
+}
