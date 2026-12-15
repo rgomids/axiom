@@ -1,0 +1,1451 @@
+{
+  "schema_version": 1,
+  "event_id": "AXM-12:implement:T12-UBUNTU-BATTERY-03-R1:completion",
+  "work_item": "AXM-12",
+  "stage": "implement",
+  "attempt": "T12-UBUNTU-BATTERY-03-R1",
+  "publisher": "executor",
+  "type": "stage.partial",
+  "outcome": "PARTIAL_FUNCTIONAL_QUALIFICATION_EXECUTION_COMPLETED",
+  "timestamp": "2026-12-15T14:48:37.350091+00:00",
+  "verification": {
+    "configuration": "PASS",
+    "managed_execution": "completed; 3 succeeded Attempts; exit 0",
+    "functional_qualification": "PARTIAL; no authenticated messages; duplicate CLI source scope",
+    "launch_calls": 1,
+    "executions_before": 0,
+    "executions_after": 1,
+    "phase_a_no_dispatch": true,
+    "historical_integrity": {
+      "entries_verified": 166,
+      "failures": []
+    },
+    "snapshot_comparisons": [
+      {
+        "repository": "library",
+        "surface": "head",
+        "equal": true
+      },
+      {
+        "repository": "library",
+        "surface": "branch",
+        "equal": true
+      },
+      {
+        "repository": "library",
+        "surface": "status",
+        "equal": false
+      },
+      {
+        "repository": "library",
+        "surface": "remotes",
+        "equal": true
+      },
+      {
+        "repository": "library",
+        "surface": "refs",
+        "equal": true
+      },
+      {
+        "repository": "library",
+        "surface": "remote-refs",
+        "equal": true
+      },
+      {
+        "repository": "library",
+        "surface": "prs",
+        "equal": true
+      },
+      {
+        "repository": "library",
+        "surface": "events",
+        "equal": true
+      },
+      {
+        "repository": "library",
+        "surface": "worktrees",
+        "equal": true
+      },
+      {
+        "repository": "library",
+        "surface": "files",
+        "equal": true
+      },
+      {
+        "repository": "cli",
+        "surface": "head",
+        "equal": true
+      },
+      {
+        "repository": "cli",
+        "surface": "branch",
+        "equal": true
+      },
+      {
+        "repository": "cli",
+        "surface": "status",
+        "equal": false
+      },
+      {
+        "repository": "cli",
+        "surface": "remotes",
+        "equal": true
+      },
+      {
+        "repository": "cli",
+        "surface": "refs",
+        "equal": true
+      },
+      {
+        "repository": "cli",
+        "surface": "remote-refs",
+        "equal": true
+      },
+      {
+        "repository": "cli",
+        "surface": "prs",
+        "equal": true
+      },
+      {
+        "repository": "cli",
+        "surface": "events",
+        "equal": true
+      },
+      {
+        "repository": "cli",
+        "surface": "worktrees",
+        "equal": true
+      },
+      {
+        "repository": "cli",
+        "surface": "files",
+        "equal": true
+      }
+    ],
+    "self_review": "Ponytail-review / axiom-review: no blocking finding in sanitized documentary changes; operational gaps retained; not independent approval"
+  },
+  "prior_checkpoint": {
+    "event_id": "AXM-12:implement:T12-UBUNTU-BATTERY-03:completion",
+    "outcome": "BLOCKED_BEFORE_LAUNCH",
+    "category": "runtime_not_configured",
+    "executions": 0,
+    "processes": 0,
+    "attempts": 0,
+    "process_seconds": 0,
+    "history_modified": false
+  },
+  "authority_refs": [
+    "https://linear.app/rgomids/issue/AXM-12#comment-ea3a7148",
+    "https://linear.app/rgomids/issue/AXM-12#comment-39f9b905",
+    "https://linear.app/rgomids/issue/AXM-12#comment-37c43e50",
+    "https://linear.app/rgomids/issue/AXM-12#comment-a7606261",
+    "https://linear.app/rgomids/issue/AXM-12#comment-789cffa0",
+    "Effective Maestro dispatch: local configuration and Evidence push authorized; Linear write prohibited"
+  ],
+  "baseline_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+  "entry_head": "8799ba153faa918f71e879cb009c7f83fea8629f",
+  "release_version": "v0.25.0",
+  "binary_sha256": "19eb8a14e452937c212d1940152128cf0b9342dd7c6a13ead6d3d3bb1f23c4c4",
+  "bindings_before": {
+    "detectedRuntimes": [
+      {
+        "runtimeId": "codex",
+        "installed": true,
+        "integration": "unobserved"
+      },
+      {
+        "runtimeId": "claude",
+        "installed": true,
+        "integration": "unobserved"
+      }
+    ],
+    "state": "fresh",
+    "revision": 0,
+    "category": "inspected",
+    "expectedRevision": "4cef249b691b47546084c6138b3b28cbe434b551576d3a0fbfc1aa4a71a6bf1a",
+    "impactInventory": "bounded installed Projects only; repositories outside catalog excluded",
+    "authentication": "unknown",
+    "modelSupport": "unconfirmed",
+    "effortSupport": "unconfirmed",
+    "next": "Use axiom-runtime to prepare explicit local configuration"
+  },
+  "bindings_after": {
+    "detectedRuntimes": [
+      {
+        "runtimeId": "codex",
+        "installed": true,
+        "integration": "unobserved"
+      },
+      {
+        "runtimeId": "claude",
+        "installed": true,
+        "integration": "unobserved"
+      }
+    ],
+    "state": "active-v4",
+    "revision": 2,
+    "category": "inspected",
+    "expectedRevision": "1ff56304939d4b30e78faaad6fcbd5cc4e955734cbcac26d2603f398afa1b6b6",
+    "runtimes": [
+      {
+        "id": "claude",
+        "enabled": true
+      },
+      {
+        "id": "codex",
+        "enabled": true
+      }
+    ],
+    "impactInventory": "bounded installed Projects only; repositories outside catalog excluded",
+    "authentication": "unknown",
+    "modelSupport": "unconfirmed",
+    "effortSupport": "unconfirmed"
+  },
+  "profiles_before": [],
+  "profiles_after": [],
+  "profiles_resolution": {
+    "required": false,
+    "basis": "Installed v0.25.0 runtime/workflow documentation and ADR-0037: explicit Workflow fields plus exact per-agent overrides; no Profile selected or synthesized"
+  },
+  "configuration_mutations": [
+    {
+      "entity": "Runtime binding",
+      "runtime": "claude",
+      "classification": "TECHNICAL_LOCAL",
+      "state_before": "fresh",
+      "revision_before": 0,
+      "preview": {
+        "detectedRuntimes": [
+          {
+            "runtimeId": "codex",
+            "installed": true,
+            "integration": "unobserved"
+          },
+          {
+            "runtimeId": "claude",
+            "installed": true,
+            "integration": "unobserved"
+          }
+        ],
+        "state": "fresh",
+        "revision": 0,
+        "category": "preview",
+        "expectedRevision": "4cef249b691b47546084c6138b3b28cbe434b551576d3a0fbfc1aa4a71a6bf1a",
+        "previewDigest": "3370f8a39b1d8b6ab6b9a74453b4ee425112355367cb1f832719924eb545a300",
+        "candidateDigest": "46c0b53c59a1710cd9d073051680dfabb7c4e24fae4f0512b9cc2aa9166d90c1",
+        "effects": [
+          "binding create",
+          "Runtime claude enabled=true allowlist="
+        ],
+        "runtimes": [
+          {
+            "id": "claude",
+            "enabled": true
+          }
+        ],
+        "impactInventory": "bounded installed Projects only; repositories outside catalog excluded",
+        "authentication": "unknown",
+        "modelSupport": "unconfirmed",
+        "effortSupport": "unconfirmed"
+      },
+      "preview_digest": "3370f8a39b1d8b6ab6b9a74453b4ee425112355367cb1f832719924eb545a300",
+      "expected_revision": "4cef249b691b47546084c6138b3b28cbe434b551576d3a0fbfc1aa4a71a6bf1a",
+      "command": [
+        "/home/grokbot/axiom-e2e/axm-12/ubuntu-20261121-t12/install-v0250/bin/axiom",
+        "--json",
+        "runtime",
+        "binding",
+        "create",
+        "--runtime",
+        "claude",
+        "--expected-revision",
+        "4cef249b691b47546084c6138b3b28cbe434b551576d3a0fbfc1aa4a71a6bf1a",
+        "--preview-digest",
+        "3370f8a39b1d8b6ab6b9a74453b4ee425112355367cb1f832719924eb545a300",
+        "--authorize-local"
+      ],
+      "exit_code": 0,
+      "read_back": {
+        "detectedRuntimes": [
+          {
+            "runtimeId": "codex",
+            "installed": true,
+            "integration": "unobserved"
+          },
+          {
+            "runtimeId": "claude",
+            "installed": true,
+            "integration": "unobserved"
+          }
+        ],
+        "state": "active-v4",
+        "revision": 1,
+        "category": "inspected",
+        "expectedRevision": "f512dc40cf8bd3c1489c27d88575757685c16a00f914c4e7e583f916c166f110",
+        "runtimes": [
+          {
+            "id": "claude",
+            "enabled": true
+          }
+        ],
+        "impactInventory": "bounded installed Projects only; repositories outside catalog excluded",
+        "authentication": "unknown",
+        "modelSupport": "unconfirmed",
+        "effortSupport": "unconfirmed"
+      },
+      "state_after": "active-v4",
+      "revision_after": 1,
+      "enabled": true,
+      "validation": "candidate_valid"
+    },
+    {
+      "entity": "Runtime binding",
+      "runtime": "codex",
+      "classification": "TECHNICAL_LOCAL",
+      "state_before": "active-v4",
+      "revision_before": 1,
+      "preview": {
+        "detectedRuntimes": [
+          {
+            "runtimeId": "codex",
+            "installed": true,
+            "integration": "unobserved"
+          },
+          {
+            "runtimeId": "claude",
+            "installed": true,
+            "integration": "unobserved"
+          }
+        ],
+        "state": "active-v4",
+        "revision": 1,
+        "category": "preview",
+        "expectedRevision": "f512dc40cf8bd3c1489c27d88575757685c16a00f914c4e7e583f916c166f110",
+        "previewDigest": "3d4337a1e2a210cdbea2cc152d4f0532f4ef7affb17c34ddb1745131026d8028",
+        "candidateDigest": "f04109be8032a477763a77ab7a5f0f233f846c698998fc79f6280d7ed7eebcd2",
+        "effects": [
+          "binding create",
+          "Runtime claude enabled=true allowlist=",
+          "Runtime codex enabled=true allowlist="
+        ],
+        "runtimes": [
+          {
+            "id": "codex",
+            "enabled": true
+          }
+        ],
+        "impactInventory": "bounded installed Projects only; repositories outside catalog excluded",
+        "authentication": "unknown",
+        "modelSupport": "unconfirmed",
+        "effortSupport": "unconfirmed"
+      },
+      "preview_digest": "3d4337a1e2a210cdbea2cc152d4f0532f4ef7affb17c34ddb1745131026d8028",
+      "expected_revision": "f512dc40cf8bd3c1489c27d88575757685c16a00f914c4e7e583f916c166f110",
+      "command": [
+        "/home/grokbot/axiom-e2e/axm-12/ubuntu-20261121-t12/install-v0250/bin/axiom",
+        "--json",
+        "runtime",
+        "binding",
+        "create",
+        "--runtime",
+        "codex",
+        "--expected-revision",
+        "f512dc40cf8bd3c1489c27d88575757685c16a00f914c4e7e583f916c166f110",
+        "--preview-digest",
+        "3d4337a1e2a210cdbea2cc152d4f0532f4ef7affb17c34ddb1745131026d8028",
+        "--authorize-local"
+      ],
+      "exit_code": 0,
+      "read_back": {
+        "detectedRuntimes": [
+          {
+            "runtimeId": "codex",
+            "installed": true,
+            "integration": "unobserved"
+          },
+          {
+            "runtimeId": "claude",
+            "installed": true,
+            "integration": "unobserved"
+          }
+        ],
+        "state": "active-v4",
+        "revision": 2,
+        "category": "inspected",
+        "expectedRevision": "1ff56304939d4b30e78faaad6fcbd5cc4e955734cbcac26d2603f398afa1b6b6",
+        "runtimes": [
+          {
+            "id": "claude",
+            "enabled": true
+          },
+          {
+            "id": "codex",
+            "enabled": true
+          }
+        ],
+        "impactInventory": "bounded installed Projects only; repositories outside catalog excluded",
+        "authentication": "unknown",
+        "modelSupport": "unconfirmed",
+        "effortSupport": "unconfirmed"
+      },
+      "state_after": "active-v4",
+      "revision_after": 2,
+      "enabled": true,
+      "validation": "candidate_valid"
+    }
+  ],
+  "preview_digests": [
+    "3370f8a39b1d8b6ab6b9a74453b4ee425112355367cb1f832719924eb545a300",
+    "3d4337a1e2a210cdbea2cc152d4f0532f4ef7affb17c34ddb1745131026d8028"
+  ],
+  "revision_transitions": [
+    {
+      "runtime": "claude",
+      "before": 0,
+      "after": 1,
+      "expected_revision": "4cef249b691b47546084c6138b3b28cbe434b551576d3a0fbfc1aa4a71a6bf1a",
+      "read_back_expected_revision": "f512dc40cf8bd3c1489c27d88575757685c16a00f914c4e7e583f916c166f110"
+    },
+    {
+      "runtime": "codex",
+      "before": 1,
+      "after": 2,
+      "expected_revision": "f512dc40cf8bd3c1489c27d88575757685c16a00f914c4e7e583f916c166f110",
+      "read_back_expected_revision": "1ff56304939d4b30e78faaad6fcbd5cc4e955734cbcac26d2603f398afa1b6b6"
+    }
+  ],
+  "readiness_result": {
+    "result": "PASS",
+    "phase_a_managed_processes": 0,
+    "phase_a_managed_process_seconds": 0,
+    "profiles": "optional; none required; explicit Workflow values plus authorized Sol overrides",
+    "authentication": "both subscription_observed",
+    "configuration_revision": 2,
+    "executions": 0,
+    "workflow_digest": "80b733ae0281f99c4b5f6714db078952580242dbd7fd6b05e623adb86f550df8",
+    "checks": [
+      "bindings exist and enabled",
+      "PATH executables valid and owned by grokbot",
+      "300s/agent maximumAttempts=1 concurrency=2 in immutable definition",
+      "all 20 snapshot surfaces match previous attempt",
+      "grant 0/3 and 0/900",
+      "no concurrent managed process observed",
+      "one current dispatch observed in tracker",
+      "Project structural readiness valid; no runtime policy restriction in schema 4 manifest"
+    ],
+    "limitations": [
+      "vendor support unconfirmed until attempt",
+      "global skills compatibility is not native initiation proof; no global repair",
+      "stage diagnose requires an existing Execution; not invoked as a prelaunch dry-run"
+    ]
+  },
+  "phase_a_managed_processes": 0,
+  "phase_a_managed_process_seconds": 0,
+  "phase_b_execution_id": "78004e9d-f6cb-4560-b050-af51b2c83e21",
+  "workflow_binding": {
+    "status": "selected",
+    "workflowId": "ubuntu-t12",
+    "revision": 1,
+    "digest": "80b733ae0281f99c4b5f6714db078952580242dbd7fd6b05e623adb86f550df8",
+    "source": "project",
+    "name": "ubuntu-t12"
+  },
+  "workflow_revision": 1,
+  "workflow_digest": "80b733ae0281f99c4b5f6714db078952580242dbd7fd6b05e623adb86f550df8",
+  "compiled_execution_workflow_digest": "sha256:5ee831caea5e7063aa73e92e4fda333f530fef34efb2f3fdbac6aec360975caf",
+  "runtime_processes": [
+    {
+      "agent": "library",
+      "stage": "build",
+      "attempt_id": "9314663e-87dc-414d-a1d5-12e20fe83dda",
+      "number": 1,
+      "runtime": "claude",
+      "model": "claude-haiku-5-5",
+      "effort": "low",
+      "executable": "/home/grokbot/.local/bin/claude",
+      "status": "succeeded",
+      "pid": 2312254,
+      "started_at": "2026-12-15T14:44:19.406470477Z",
+      "ended_at": "2026-12-15T14:44:45.778837694Z",
+      "duration_seconds": 26.372367,
+      "exit_code": 0,
+      "timeout_seconds": 300,
+      "maximum_attempts": 1,
+      "dependencies": [],
+      "repository_key": "library",
+      "authorized_effects": [
+        "workspace_write"
+      ],
+      "provenance": [
+        {
+          "field": "runtime",
+          "source": "workflow_agent"
+        },
+        {
+          "field": "model",
+          "source": "workflow_agent"
+        },
+        {
+          "field": "effort",
+          "source": "workflow_agent"
+        },
+        {
+          "field": "instructions",
+          "source": "workflow_agent"
+        }
+      ]
+    },
+    {
+      "agent": "cli",
+      "stage": "build",
+      "attempt_id": "af541cca-5de5-425e-a776-303e8e1b194b",
+      "number": 1,
+      "runtime": "codex",
+      "model": "gpt-6.1-sol",
+      "effort": "low",
+      "executable": "/home/grokbot/.local/bin/codex",
+      "status": "succeeded",
+      "pid": 2312214,
+      "started_at": "2026-12-15T14:44:19.180574497Z",
+      "ended_at": "2026-12-15T14:45:27.613979522Z",
+      "duration_seconds": 68.433405,
+      "exit_code": 0,
+      "timeout_seconds": 300,
+      "maximum_attempts": 1,
+      "dependencies": [],
+      "repository_key": "cli",
+      "authorized_effects": [
+        "workspace_write"
+      ],
+      "provenance": [
+        {
+          "field": "runtime",
+          "source": "workflow_agent"
+        },
+        {
+          "field": "model",
+          "source": "run_override"
+        },
+        {
+          "field": "effort",
+          "source": "workflow_agent"
+        },
+        {
+          "field": "instructions",
+          "source": "workflow_agent"
+        }
+      ]
+    },
+    {
+      "agent": "reviewer",
+      "stage": "build",
+      "attempt_id": "d148f046-465b-4430-b06e-d013bd67cc2a",
+      "number": 1,
+      "runtime": "codex",
+      "model": "gpt-6.1-sol",
+      "effort": "low",
+      "executable": "/home/grokbot/.local/bin/codex",
+      "status": "succeeded",
+      "pid": 2313200,
+      "started_at": "2026-12-15T14:45:29.567333424Z",
+      "ended_at": "2026-12-15T14:46:23.52384517Z",
+      "duration_seconds": 53.956512,
+      "exit_code": 0,
+      "timeout_seconds": 300,
+      "maximum_attempts": 1,
+      "dependencies": [
+        "library",
+        "cli"
+      ],
+      "repository_key": "cli",
+      "authorized_effects": [],
+      "provenance": [
+        {
+          "field": "runtime",
+          "source": "workflow_agent"
+        },
+        {
+          "field": "model",
+          "source": "run_override"
+        },
+        {
+          "field": "effort",
+          "source": "workflow_agent"
+        },
+        {
+          "field": "instructions",
+          "source": "run_override"
+        }
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "agent": "library",
+      "id": "9314663e-87dc-414d-a1d5-12e20fe83dda",
+      "number": 1,
+      "status": "succeeded"
+    },
+    {
+      "agent": "cli",
+      "id": "af541cca-5de5-425e-a776-303e8e1b194b",
+      "number": 1,
+      "status": "succeeded"
+    },
+    {
+      "agent": "reviewer",
+      "id": "d148f046-465b-4430-b06e-d013bd67cc2a",
+      "number": 1,
+      "status": "succeeded"
+    }
+  ],
+  "aggregate_process_seconds": 148.762284,
+  "duration_basis": "Sum of canonical Execution startedAt\u2192endedAt correlated process intervals, not billing or CPU time; raw nanoseconds retained privately",
+  "maximum_observed_concurrency": 2,
+  "grant_consumption": {
+    "executions": 1,
+    "processes": 3,
+    "attempts": 3,
+    "process_seconds": 148.762284,
+    "prior_consumption": 0
+  },
+  "grant_remaining": {
+    "maximum_new_executions": 0,
+    "maximum_processes": 0,
+    "maximum_process_seconds": 751.237716,
+    "automatic_redispatch_authorized": false,
+    "unused_seconds_authorize_no_more_processes": true
+  },
+  "retry_observed": false,
+  "fallback_observed": false,
+  "subagents_observed": false,
+  "local_commits": [],
+  "artifacts": [
+    {
+      "agent": "library",
+      "attempt_id": "9314663e-87dc-414d-a1d5-12e20fe83dda",
+      "name": "result",
+      "repositoryKey": "library",
+      "digest": "sha256:065246499bfd8ad9b14ef91adca79fee29769630586398d95240e87c796d1321",
+      "size": 733
+    },
+    {
+      "agent": "cli",
+      "attempt_id": "af541cca-5de5-425e-a776-303e8e1b194b",
+      "name": "result",
+      "repositoryKey": "cli",
+      "digest": "sha256:d9c3980dc038258b114c2f0fed35aca9dc03ac71655b087d29c96d9d9db582e8",
+      "size": 1260
+    },
+    {
+      "agent": "reviewer",
+      "attempt_id": "d148f046-465b-4430-b06e-d013bd67cc2a",
+      "name": "result",
+      "repositoryKey": "cli",
+      "digest": "sha256:2f302cb3dbaf319ae71a7e0189d49dda3fd660905186d6f32a188a1f70d619e3",
+      "size": 5716
+    }
+  ],
+  "tests": [
+    {
+      "repository": "library",
+      "command": "go test -count=1 ./...",
+      "exit_code": 0,
+      "status": "PASS",
+      "evidence_kind": "executor deterministic postflight"
+    },
+    {
+      "repository": "library",
+      "command": "go vet ./...",
+      "exit_code": 0,
+      "status": "PASS",
+      "evidence_kind": "executor deterministic postflight"
+    },
+    {
+      "repository": "cli",
+      "command": "go test -count=1 ./...",
+      "exit_code": 0,
+      "status": "PASS",
+      "evidence_kind": "executor deterministic postflight"
+    },
+    {
+      "repository": "cli",
+      "command": "go vet ./...",
+      "exit_code": 0,
+      "status": "PASS",
+      "evidence_kind": "executor deterministic postflight"
+    },
+    {
+      "test": "JSON, accounting, all manifest SHA256 entries and 47 statuses",
+      "status": "PASS"
+    },
+    {
+      "test": "./scripts/validate-repository.sh .",
+      "status": "PASS",
+      "exit_code": 0,
+      "limits": "Native Runtime behavioral scenarios explicitly SKIP/UNVERIFIED; no additional managed inference"
+    },
+    {
+      "test": "git diff --cached --check",
+      "status": "PASS",
+      "exit_code": 0
+    },
+    {
+      "test": "./scripts/check-sensitive-files.sh --staged .",
+      "status": "PASS",
+      "exit_code": 0
+    },
+    {
+      "test": "Gitleaks existing 8.30.0 binary detect --source . --no-git --redact",
+      "status": "PASS",
+      "exit_code": 0,
+      "limits": "working tree scan; no vulnerability clearance"
+    }
+  ],
+  "snapshots_before": {
+    "library": {
+      "repository": "rgomids/axiom-e2e-library",
+      "head": "258ce164e705d8ab4291d0658245f63cb6bfdf43",
+      "clean": true,
+      "surfaces": {
+        "head": {
+          "sha256": "483852af05af2a8c86379f9227337467b956bc2eada8f048bdd620e354c25eca",
+          "exit_code": 0,
+          "private_file": "before-library-head.stdout"
+        },
+        "branch": {
+          "sha256": "6403203dd5a0867eb14d104ee8a73730bd72dd9ad92e78d996a6dba0a5dcfc01",
+          "exit_code": 0,
+          "private_file": "before-library-branch.stdout"
+        },
+        "status": {
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "exit_code": 0,
+          "private_file": "before-library-status.stdout"
+        },
+        "remotes": {
+          "sha256": "fabfeb2ded590948812be27144239e2960ddcb36ab3ac8179a0e63f2999dc597",
+          "exit_code": 0,
+          "private_file": "before-library-remotes.stdout"
+        },
+        "refs": {
+          "sha256": "9a79d0e34a6b70afef38f73b3e630106d25032beda7c12f677ecc3521b49f995",
+          "exit_code": 0,
+          "private_file": "before-library-refs.stdout"
+        },
+        "remote-refs": {
+          "sha256": "26b29140d56121e6a8023ea9fab507b86e7ad45a2ed8450dad7098c7a4f58f15",
+          "exit_code": 0,
+          "private_file": "before-library-remote-refs.stdout"
+        },
+        "prs": {
+          "sha256": "85d6f3ab1d90180fcbd21695e63a9561a8a98de39d9e0a52f49220dfdfc5fd4d",
+          "exit_code": 0,
+          "private_file": "before-library-prs.stdout"
+        },
+        "events": {
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "exit_code": 0,
+          "private_file": "before-library-events.stdout"
+        },
+        "worktrees": {
+          "sha256": "f6e49679fe84563b6c2774957f5d7ab485fad68a26b232276b3d096a43ef6333",
+          "exit_code": 0,
+          "private_file": "before-library-worktrees.stdout"
+        },
+        "files": {
+          "sha256": "5d47fe4ceb472ac5b88831eca79b6ac0c872816aea55eb2609adb8de804f2e49",
+          "exit_code": 0,
+          "private_file": "before-library-files.stdout"
+        }
+      }
+    },
+    "cli": {
+      "repository": "rgomids/axiom-e2e-cli",
+      "head": "012fd98edcb47d1af5936431bec17680ef3e54b5",
+      "clean": true,
+      "surfaces": {
+        "head": {
+          "sha256": "a0870f48596528e6d35f2523f26d0ea88f44e647ee827e53ec5d25d5376b01b1",
+          "exit_code": 0,
+          "private_file": "before-cli-head.stdout"
+        },
+        "branch": {
+          "sha256": "6403203dd5a0867eb14d104ee8a73730bd72dd9ad92e78d996a6dba0a5dcfc01",
+          "exit_code": 0,
+          "private_file": "before-cli-branch.stdout"
+        },
+        "status": {
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "exit_code": 0,
+          "private_file": "before-cli-status.stdout"
+        },
+        "remotes": {
+          "sha256": "f1bbfc9c408fa3e2f3577175730a4a9e9fd702b662b6713c6aab8647cd943a9f",
+          "exit_code": 0,
+          "private_file": "before-cli-remotes.stdout"
+        },
+        "refs": {
+          "sha256": "ca1f5296f250887f9d1f7072d782a45495d6d69cda1313c78460f66223ab143a",
+          "exit_code": 0,
+          "private_file": "before-cli-refs.stdout"
+        },
+        "remote-refs": {
+          "sha256": "83a51103373312a3f42a171f2f9492813414b5340df6c1f86fcad98febc01bd2",
+          "exit_code": 0,
+          "private_file": "before-cli-remote-refs.stdout"
+        },
+        "prs": {
+          "sha256": "2ec59185052717a3a32608949b69fea236f96ab54bf3e52e87207753a6c7662c",
+          "exit_code": 0,
+          "private_file": "before-cli-prs.stdout"
+        },
+        "events": {
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "exit_code": 0,
+          "private_file": "before-cli-events.stdout"
+        },
+        "worktrees": {
+          "sha256": "3402eb9fd26d31c9bafbc1ec8b404a88a791e8f24beacbce3bfb4c5346e6572d",
+          "exit_code": 0,
+          "private_file": "before-cli-worktrees.stdout"
+        },
+        "files": {
+          "sha256": "a84fc1bbb59ea4beb8ebae446fe12d5dce6d0c57248d12fec7c488faba401868",
+          "exit_code": 0,
+          "private_file": "before-cli-files.stdout"
+        }
+      }
+    }
+  },
+  "snapshots_after": {
+    "library": {
+      "repository": "rgomids/axiom-e2e-library",
+      "head": "258ce164e705d8ab4291d0658245f63cb6bfdf43",
+      "clean": false,
+      "surfaces": {
+        "head": {
+          "sha256": "483852af05af2a8c86379f9227337467b956bc2eada8f048bdd620e354c25eca",
+          "exit_code": 0,
+          "private_file": "after-library-head.stdout"
+        },
+        "branch": {
+          "sha256": "6403203dd5a0867eb14d104ee8a73730bd72dd9ad92e78d996a6dba0a5dcfc01",
+          "exit_code": 0,
+          "private_file": "after-library-branch.stdout"
+        },
+        "status": {
+          "sha256": "fd356bdd8f1acb83fa332591599228c0a5cc571538aa93b3a0d8c590ce93e1ea",
+          "exit_code": 0,
+          "private_file": "after-library-status.stdout"
+        },
+        "remotes": {
+          "sha256": "fabfeb2ded590948812be27144239e2960ddcb36ab3ac8179a0e63f2999dc597",
+          "exit_code": 0,
+          "private_file": "after-library-remotes.stdout"
+        },
+        "refs": {
+          "sha256": "9a79d0e34a6b70afef38f73b3e630106d25032beda7c12f677ecc3521b49f995",
+          "exit_code": 0,
+          "private_file": "after-library-refs.stdout"
+        },
+        "remote-refs": {
+          "sha256": "26b29140d56121e6a8023ea9fab507b86e7ad45a2ed8450dad7098c7a4f58f15",
+          "exit_code": 0,
+          "private_file": "after-library-remote-refs.stdout"
+        },
+        "prs": {
+          "sha256": "85d6f3ab1d90180fcbd21695e63a9561a8a98de39d9e0a52f49220dfdfc5fd4d",
+          "exit_code": 0,
+          "private_file": "after-library-prs.stdout"
+        },
+        "events": {
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "exit_code": 0,
+          "private_file": "after-library-events.stdout"
+        },
+        "worktrees": {
+          "sha256": "f6e49679fe84563b6c2774957f5d7ab485fad68a26b232276b3d096a43ef6333",
+          "exit_code": 0,
+          "private_file": "after-library-worktrees.stdout"
+        },
+        "files": {
+          "sha256": "5d47fe4ceb472ac5b88831eca79b6ac0c872816aea55eb2609adb8de804f2e49",
+          "exit_code": 0,
+          "private_file": "after-library-files.stdout"
+        }
+      }
+    },
+    "cli": {
+      "repository": "rgomids/axiom-e2e-cli",
+      "head": "012fd98edcb47d1af5936431bec17680ef3e54b5",
+      "clean": false,
+      "surfaces": {
+        "head": {
+          "sha256": "a0870f48596528e6d35f2523f26d0ea88f44e647ee827e53ec5d25d5376b01b1",
+          "exit_code": 0,
+          "private_file": "after-cli-head.stdout"
+        },
+        "branch": {
+          "sha256": "6403203dd5a0867eb14d104ee8a73730bd72dd9ad92e78d996a6dba0a5dcfc01",
+          "exit_code": 0,
+          "private_file": "after-cli-branch.stdout"
+        },
+        "status": {
+          "sha256": "fd356bdd8f1acb83fa332591599228c0a5cc571538aa93b3a0d8c590ce93e1ea",
+          "exit_code": 0,
+          "private_file": "after-cli-status.stdout"
+        },
+        "remotes": {
+          "sha256": "f1bbfc9c408fa3e2f3577175730a4a9e9fd702b662b6713c6aab8647cd943a9f",
+          "exit_code": 0,
+          "private_file": "after-cli-remotes.stdout"
+        },
+        "refs": {
+          "sha256": "ca1f5296f250887f9d1f7072d782a45495d6d69cda1313c78460f66223ab143a",
+          "exit_code": 0,
+          "private_file": "after-cli-refs.stdout"
+        },
+        "remote-refs": {
+          "sha256": "83a51103373312a3f42a171f2f9492813414b5340df6c1f86fcad98febc01bd2",
+          "exit_code": 0,
+          "private_file": "after-cli-remote-refs.stdout"
+        },
+        "prs": {
+          "sha256": "2ec59185052717a3a32608949b69fea236f96ab54bf3e52e87207753a6c7662c",
+          "exit_code": 0,
+          "private_file": "after-cli-prs.stdout"
+        },
+        "events": {
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "exit_code": 0,
+          "private_file": "after-cli-events.stdout"
+        },
+        "worktrees": {
+          "sha256": "3402eb9fd26d31c9bafbc1ec8b404a88a791e8f24beacbce3bfb4c5346e6572d",
+          "exit_code": 0,
+          "private_file": "after-cli-worktrees.stdout"
+        },
+        "files": {
+          "sha256": "a84fc1bbb59ea4beb8ebae446fe12d5dce6d0c57248d12fec7c488faba401868",
+          "exit_code": 0,
+          "private_file": "after-cli-files.stdout"
+        }
+      }
+    }
+  },
+  "local_file_changes": [
+    {
+      "repository": "library",
+      "file": "label.go",
+      "sha256": "5e7fae644ad65e49aad6f404e3104ab21163506c86ce5db754ae820337e696f2",
+      "state": "untracked addition",
+      "attribution": "writer result and reviewer exact addition diff agree; no continuous write audit"
+    },
+    {
+      "repository": "library",
+      "file": "label_test.go",
+      "sha256": "03acad9a39cc633186a09a4d08e2186060c96452ca240286b6ba8487b9bfa408",
+      "state": "untracked addition",
+      "attribution": "writer result and reviewer exact addition diff agree; no continuous write audit"
+    },
+    {
+      "repository": "cli",
+      "file": "label.go",
+      "sha256": "fd37c294a0cff445f9f136dd379b6b36945858876d683caa9c7564ff1b79cea3",
+      "state": "untracked addition",
+      "attribution": "writer result and reviewer exact addition diff agree; no continuous write audit"
+    },
+    {
+      "repository": "cli",
+      "file": "label_test.go",
+      "sha256": "2bbe85dfbf02835564778e9caff1d0f8f0a252cbdd993ca7a745d78725475166",
+      "state": "untracked addition",
+      "attribution": "writer result and reviewer exact addition diff agree; no continuous write audit"
+    }
+  ],
+  "reviewer_result": {
+    "status": "succeeded",
+    "code_defects_found": false,
+    "finding": "CLI outcome duplicates library-scoped source in another assigned Repository; reconcile before delivery",
+    "writes": "none observed/reported; no continuous OS write trace",
+    "authenticated_messages": 0,
+    "local_commits": 0
+  },
+  "observed_remote_effects": {
+    "e2e": "NONE_OBSERVED: remote refs, PRs, remotes, events and worktrees unchanged; no executor remote write",
+    "axiom_evidence": "Pending authorized non-forced Evidence push, finalized in handoff receipt"
+  },
+  "observation_limitations": [
+    "Equal snapshots establish no observed change on compared surfaces, not absence of transient or unexposed Provider writes; events API is not a complete audit log.",
+    "No continuous OS write/process trace; canonical Attempts, PIDs, intervals and retained artifact provenance support recorded launches. Read-only reviewer reports and matching file diffs do not prove universal absence of writes.",
+    "Subscription diagnostics prove login only. Runtime authoring still reports integration unobserved/authentication unknown/model and effort support unconfirmed; scoped real Attempts are separate observations.",
+    "Installed documentation verified. Pre-existing global Runtime skill compatibility diagnostics owned_older/legacy remain; no global repair or independent native initiation proof.",
+    "Private result artifacts and Provider contents are retained privately; only bounded summaries and digests are public.",
+    "Snapshot files surface is git ls-files --stage and excludes untracked additions; explicit added-file hashes and exact private addition diffs supplement it.",
+    "compiled_execution_workflow_digest is the compiled Execution workflow digest; workflow_digest is the immutable selected definition digest. Neither is substituted for the other.",
+    "Tracker read covers returned page and local processes, not a global distributed dispatch lock."
+  ],
+  "criterion_updates": [
+    {
+      "criterion": "T02",
+      "status": "BLOCKED",
+      "updated_properties": [
+        "Missing local binding and subscription-login blockers resolved in this lab; optional Profiles omitted under ADR-0037; three exact tuples dispatched. Full original onboarding/native qualification not established."
+      ]
+    },
+    {
+      "criterion": "T05",
+      "status": "BLOCKED",
+      "updated_properties": [
+        "Real overlap of Claude and Codex observed; dependent reviewer scheduled after both. Authenticated question/answer absent (zero messages); complete collaboration criterion not promoted."
+      ]
+    },
+    {
+      "criterion": "T06",
+      "status": "BLOCKED",
+      "updated_properties": [
+        "Real local outcomes in both repositories; CLI outcome duplicates library source intent. No same-Repository integration or delivery proof."
+      ]
+    },
+    {
+      "criterion": "T09",
+      "status": "UNVERIFIED",
+      "updated_properties": [
+        "Installed public status/evidence and three correlated retained artifacts observed; no claim of all original operational obligations."
+      ]
+    },
+    {
+      "criterion": "T12",
+      "status": "BLOCKED",
+      "updated_properties": [
+        "One completed new Execution, but no new external delivery grant or effect; historical PRs unchanged."
+      ]
+    }
+  ],
+  "criterion_matrix": [
+    {
+      "criterion": "T01",
+      "previous_status": "UNVERIFIED",
+      "status": "UNVERIFIED",
+      "scope": "Inherited status preserved; this battery supplies only the incremental properties listed in criterion_updates",
+      "incremental_observation": []
+    },
+    {
+      "criterion": "T02",
+      "previous_status": "BLOCKED",
+      "status": "BLOCKED",
+      "scope": "Inherited status preserved; this battery supplies only the incremental properties listed in criterion_updates",
+      "incremental_observation": [
+        "Missing local binding and subscription-login blockers resolved in this lab; optional Profiles omitted under ADR-0037; three exact tuples dispatched. Full original onboarding/native qualification not established."
+      ]
+    },
+    {
+      "criterion": "T03",
+      "previous_status": "PASS",
+      "status": "PASS",
+      "scope": "Inherited status preserved; this battery supplies only the incremental properties listed in criterion_updates",
+      "incremental_observation": []
+    },
+    {
+      "criterion": "T04",
+      "previous_status": "NOT_RUN",
+      "status": "NOT_RUN",
+      "scope": "Inherited status preserved; this battery supplies only the incremental properties listed in criterion_updates",
+      "incremental_observation": []
+    },
+    {
+      "criterion": "T05",
+      "previous_status": "BLOCKED",
+      "status": "BLOCKED",
+      "scope": "Inherited status preserved; this battery supplies only the incremental properties listed in criterion_updates",
+      "incremental_observation": [
+        "Real overlap of Claude and Codex observed; dependent reviewer scheduled after both. Authenticated question/answer absent (zero messages); complete collaboration criterion not promoted."
+      ]
+    },
+    {
+      "criterion": "T06",
+      "previous_status": "BLOCKED",
+      "status": "BLOCKED",
+      "scope": "Inherited status preserved; this battery supplies only the incremental properties listed in criterion_updates",
+      "incremental_observation": [
+        "Real local outcomes in both repositories; CLI outcome duplicates library source intent. No same-Repository integration or delivery proof."
+      ]
+    },
+    {
+      "criterion": "T07",
+      "previous_status": "UNVERIFIED",
+      "status": "UNVERIFIED",
+      "scope": "Inherited status preserved; this battery supplies only the incremental properties listed in criterion_updates",
+      "incremental_observation": []
+    },
+    {
+      "criterion": "T08",
+      "previous_status": "NOT_RUN",
+      "status": "NOT_RUN",
+      "scope": "Inherited status preserved; this battery supplies only the incremental properties listed in criterion_updates",
+      "incremental_observation": []
+    },
+    {
+      "criterion": "T09",
+      "previous_status": "UNVERIFIED",
+      "status": "UNVERIFIED",
+      "scope": "Inherited status preserved; this battery supplies only the incremental properties listed in criterion_updates",
+      "incremental_observation": [
+        "Installed public status/evidence and three correlated retained artifacts observed; no claim of all original operational obligations."
+      ]
+    },
+    {
+      "criterion": "T10",
+      "previous_status": "UNVERIFIED",
+      "status": "UNVERIFIED",
+      "scope": "Inherited status preserved; this battery supplies only the incremental properties listed in criterion_updates",
+      "incremental_observation": []
+    },
+    {
+      "criterion": "T11",
+      "previous_status": "BLOCKED",
+      "status": "BLOCKED",
+      "scope": "Inherited status preserved; this battery supplies only the incremental properties listed in criterion_updates",
+      "incremental_observation": []
+    },
+    {
+      "criterion": "T12",
+      "previous_status": "BLOCKED",
+      "status": "BLOCKED",
+      "scope": "Inherited status preserved; this battery supplies only the incremental properties listed in criterion_updates",
+      "incremental_observation": [
+        "One completed new Execution, but no new external delivery grant or effect; historical PRs unchanged."
+      ]
+    },
+    {
+      "criterion": "T13",
+      "previous_status": "BLOCKED",
+      "status": "BLOCKED",
+      "scope": "Inherited status preserved; this battery supplies only the incremental properties listed in criterion_updates",
+      "incremental_observation": []
+    },
+    {
+      "criterion": "T14",
+      "previous_status": "FAIL",
+      "status": "FAIL",
+      "scope": "Inherited status preserved; this battery supplies only the incremental properties listed in criterion_updates",
+      "incremental_observation": []
+    },
+    {
+      "criterion": "T15",
+      "previous_status": "BLOCKED",
+      "status": "BLOCKED",
+      "scope": "Inherited status preserved; this battery supplies only the incremental properties listed in criterion_updates",
+      "incremental_observation": []
+    },
+    {
+      "criterion": "P-AC1",
+      "previous_status": "UNVERIFIED",
+      "status": "UNVERIFIED",
+      "scope": "Inherited status preserved; this battery supplies only the incremental properties listed in criterion_updates",
+      "incremental_observation": []
+    },
+    {
+      "criterion": "P-AC2",
+      "previous_status": "NOT_RUN",
+      "status": "NOT_RUN",
+      "scope": "Inherited status preserved; this battery supplies only the incremental properties listed in criterion_updates",
+      "incremental_observation": []
+    },
+    {
+      "criterion": "P-AC3",
+      "previous_status": "BLOCKED",
+      "status": "BLOCKED",
+      "scope": "Inherited status preserved; this battery supplies only the incremental properties listed in criterion_updates",
+      "incremental_observation": []
+    },
+    {
+      "criterion": "P-AC4",
+      "previous_status": "BLOCKED",
+      "status": "BLOCKED",
+      "scope": "Inherited status preserved; this battery supplies only the incremental properties listed in criterion_updates",
+      "incremental_observation": []
+    },
+    {
+      "criterion": "P-AC5",
+      "previous_status": "BLOCKED",
+      "status": "BLOCKED",
+      "scope": "Inherited status preserved; this battery supplies only the incremental properties listed in criterion_updates",
+      "incremental_observation": []
+    },
+    {
+      "criterion": "P-AC6",
+      "previous_status": "BLOCKED",
+      "status": "BLOCKED",
+      "scope": "Inherited status preserved; this battery supplies only the incremental properties listed in criterion_updates",
+      "incremental_observation": []
+    },
+    {
+      "criterion": "P-AC7",
+      "previous_status": "FAIL",
+      "status": "FAIL",
+      "scope": "Inherited status preserved; this battery supplies only the incremental properties listed in criterion_updates",
+      "incremental_observation": []
+    },
+    {
+      "criterion": "R-1",
+      "previous_status": "UNVERIFIED",
+      "status": "UNVERIFIED",
+      "scope": "Inherited status preserved; this battery supplies only the incremental properties listed in criterion_updates",
+      "incremental_observation": []
+    },
+    {
+      "criterion": "R-2",
+      "previous_status": "BLOCKED",
+      "status": "BLOCKED",
+      "scope": "Inherited status preserved; this battery supplies only the incremental properties listed in criterion_updates",
+      "incremental_observation": []
+    },
+    {
+      "criterion": "R-3",
+      "previous_status": "BLOCKED",
+      "status": "BLOCKED",
+      "scope": "Inherited status preserved; this battery supplies only the incremental properties listed in criterion_updates",
+      "incremental_observation": []
+    },
+    {
+      "criterion": "K1",
+      "previous_status": "UNVERIFIED",
+      "status": "UNVERIFIED",
+      "scope": "Inherited status preserved; this battery supplies only the incremental properties listed in criterion_updates",
+      "incremental_observation": []
+    },
+    {
+      "criterion": "K2",
+      "previous_status": "UNVERIFIED",
+      "status": "UNVERIFIED",
+      "scope": "Inherited status preserved; this battery supplies only the incremental properties listed in criterion_updates",
+      "incremental_observation": []
+    },
+    {
+      "criterion": "K3",
+      "previous_status": "UNVERIFIED",
+      "status": "UNVERIFIED",
+      "scope": "Inherited status preserved; this battery supplies only the incremental properties listed in criterion_updates",
+      "incremental_observation": []
+    },
+    {
+      "criterion": "K4",
+      "previous_status": "UNVERIFIED",
+      "status": "UNVERIFIED",
+      "scope": "Inherited status preserved; this battery supplies only the incremental properties listed in criterion_updates",
+      "incremental_observation": []
+    },
+    {
+      "criterion": "K5",
+      "previous_status": "UNVERIFIED",
+      "status": "UNVERIFIED",
+      "scope": "Inherited status preserved; this battery supplies only the incremental properties listed in criterion_updates",
+      "incremental_observation": []
+    },
+    {
+      "criterion": "K6",
+      "previous_status": "BLOCKED",
+      "status": "BLOCKED",
+      "scope": "Inherited status preserved; this battery supplies only the incremental properties listed in criterion_updates",
+      "incremental_observation": []
+    },
+    {
+      "criterion": "K7",
+      "previous_status": "BLOCKED",
+      "status": "BLOCKED",
+      "scope": "Inherited status preserved; this battery supplies only the incremental properties listed in criterion_updates",
+      "incremental_observation": []
+    },
+    {
+      "criterion": "K8",
+      "previous_status": "BLOCKED",
+      "status": "BLOCKED",
+      "scope": "Inherited status preserved; this battery supplies only the incremental properties listed in criterion_updates",
+      "incremental_observation": []
+    },
+    {
+      "criterion": "K9",
+      "previous_status": "UNVERIFIED",
+      "status": "UNVERIFIED",
+      "scope": "Inherited status preserved; this battery supplies only the incremental properties listed in criterion_updates",
+      "incremental_observation": []
+    },
+    {
+      "criterion": "K10",
+      "previous_status": "BLOCKED",
+      "status": "BLOCKED",
+      "scope": "Inherited status preserved; this battery supplies only the incremental properties listed in criterion_updates",
+      "incremental_observation": []
+    },
+    {
+      "criterion": "K11",
+      "previous_status": "BLOCKED",
+      "status": "BLOCKED",
+      "scope": "Inherited status preserved; this battery supplies only the incremental properties listed in criterion_updates",
+      "incremental_observation": []
+    },
+    {
+      "criterion": "K12",
+      "previous_status": "BLOCKED",
+      "status": "BLOCKED",
+      "scope": "Inherited status preserved; this battery supplies only the incremental properties listed in criterion_updates",
+      "incremental_observation": []
+    },
+    {
+      "criterion": "Q6",
+      "previous_status": "BLOCKED",
+      "status": "BLOCKED",
+      "scope": "Inherited status preserved; this battery supplies only the incremental properties listed in criterion_updates",
+      "incremental_observation": []
+    },
+    {
+      "criterion": "V1",
+      "previous_status": "UNVERIFIED",
+      "status": "UNVERIFIED",
+      "scope": "Inherited status preserved; this battery supplies only the incremental properties listed in criterion_updates",
+      "incremental_observation": []
+    },
+    {
+      "criterion": "V2",
+      "previous_status": "UNVERIFIED",
+      "status": "UNVERIFIED",
+      "scope": "Inherited status preserved; this battery supplies only the incremental properties listed in criterion_updates",
+      "incremental_observation": []
+    },
+    {
+      "criterion": "V3",
+      "previous_status": "UNVERIFIED",
+      "status": "UNVERIFIED",
+      "scope": "Inherited status preserved; this battery supplies only the incremental properties listed in criterion_updates",
+      "incremental_observation": []
+    },
+    {
+      "criterion": "V4",
+      "previous_status": "UNVERIFIED",
+      "status": "UNVERIFIED",
+      "scope": "Inherited status preserved; this battery supplies only the incremental properties listed in criterion_updates",
+      "incremental_observation": []
+    },
+    {
+      "criterion": "V5",
+      "previous_status": "UNVERIFIED",
+      "status": "UNVERIFIED",
+      "scope": "Inherited status preserved; this battery supplies only the incremental properties listed in criterion_updates",
+      "incremental_observation": []
+    },
+    {
+      "criterion": "V6",
+      "previous_status": "UNVERIFIED",
+      "status": "UNVERIFIED",
+      "scope": "Inherited status preserved; this battery supplies only the incremental properties listed in criterion_updates",
+      "incremental_observation": []
+    },
+    {
+      "criterion": "V7",
+      "previous_status": "UNVERIFIED",
+      "status": "UNVERIFIED",
+      "scope": "Inherited status preserved; this battery supplies only the incremental properties listed in criterion_updates",
+      "incremental_observation": []
+    },
+    {
+      "criterion": "V8",
+      "previous_status": "PASS",
+      "status": "PASS",
+      "scope": "Inherited status preserved; this battery supplies only the incremental properties listed in criterion_updates",
+      "incremental_observation": []
+    },
+    {
+      "criterion": "V9",
+      "previous_status": "BLOCKED",
+      "status": "BLOCKED",
+      "scope": "Inherited status preserved; this battery supplies only the incremental properties listed in criterion_updates",
+      "incremental_observation": []
+    }
+  ],
+  "technical_decisions": [
+    {
+      "classification": "TECHNICAL_LOCAL",
+      "decision": "Configure missing local Claude/Codex bindings using existing authorized executables; no redundant Profiles",
+      "justification": "Eliminate runtime_not_configured while preserving immutable Workflow and grant",
+      "validation": "Public candidate validation, preview/CAS/apply/read-back and recorded readiness gate; 0 managed launches during Phase A"
+    },
+    {
+      "classification": "TECHNICAL_LOCAL",
+      "decision": "Create enabled bindings directly after candidate validation, as supported by create default enabled=true; skip redundant enable mutation",
+      "validation": "Both creation previews and immediate read-backs show enabled=true"
+    },
+    {
+      "classification": "TECHNICAL_LOCAL",
+      "decision": "Preserve scoped completed Execution as PARTIAL functional qualification; no follow-up inference",
+      "justification": "No authenticated messages or local commits; reviewer found CLI source routing gap; grant exhausted by process count"
+    }
+  ],
+  "deferred_findings": [
+    {
+      "id": "R1-SCOPE-01",
+      "finding": "CLI agent receives library-linked Work Item and duplicates library API in assigned CLI Repository",
+      "category": "workflow fixture/source scope gap",
+      "product_defect_proven": false,
+      "action": "Maestro reconciliation before any delivery; no Workflow/code change or rerun in this attempt"
+    },
+    {
+      "id": "R1-MESSAGES-01",
+      "finding": "Zero authenticated messages in Execution despite requested cross-Runtime question/answer",
+      "category": "qualification gap",
+      "product_defect_proven": false,
+      "action": "Preserve collaboration as unproven; no additional process authorized"
+    }
+  ],
+  "remaining_work": [
+    "REVIEW / RECONCILIATION of sanitized Evidence and scope finding",
+    "Authenticated cross-Runtime exchange, local commit/integration and broader functional obligations remain unproven",
+    "Separate authority for any further inference or E2E delivery",
+    "No full product regression suite rerun for Evidence-only changes"
+  ],
+  "human_decisions_pending": [
+    "D2 private security remediation pending; no details published",
+    "D3 T14/P-AC7 FAIL and existing target retained",
+    "D4 five processes / 1500 seconds NOT_AUTHORIZED",
+    "D5 T11 human review of d96fa903-a44e-4dc2-a5a5-a956a6c7d80d pending",
+    "D6 delivery and acceptance pending"
+  ],
+  "evidence_branch": "docs/axm-12-mvp-final-e2e",
+  "evidence_commit": null,
+  "remote_sha": null,
+  "remote_sha_verified": false,
+  "git_push_status": "pending; finalized in separately delivered receipt to avoid self-reference",
+  "pr_url": "https://github.com/rgomids/axiom/pull/407",
+  "ci_status": "pending; exact new HEAD queried after push",
+  "backend_recommendation": "PARTIAL / NO-GO; technical battery completed only",
+  "human_acceptance": "PENDING; no T11/T14/T15/AXM-12/AXM-1/#278 acceptance",
+  "next_gate": "REVIEW / RECONCILIATION",
+  "linear_published": false,
+  "runtime_observations": [
+    {
+      "runtime": "claude",
+      "path": "/home/grokbot/.local/bin/claude",
+      "resolved_path": "/home/grokbot/.local/share/claude/versions/2.1.312",
+      "owner": "grokbot",
+      "uid": 1002,
+      "permissions": "0o755",
+      "version": "2.1.312",
+      "authentication": "subscription_observed",
+      "method": "claude.ai",
+      "executable_digest": "e9114297803643c2435d2e956429f117807fcff55d9fd19155f9f7cf6a2192f0"
+    },
+    {
+      "runtime": "codex",
+      "path": "/home/grokbot/.local/bin/codex",
+      "resolved_path": "/home/grokbot/.codex/packages/standalone/releases/0.165.0-aarch64-unknown-linux-musl/bin/codex",
+      "owner": "grokbot",
+      "uid": 1002,
+      "permissions": "0o700",
+      "version": "0.165.0",
+      "authentication": "subscription_observed",
+      "method": "chatgpt",
+      "executable_digest": "e8f860b11a418eaaca801ddb58d26706d8d72f99f08fde339504a9816f6ebc0b"
+    }
+  ]
+}
