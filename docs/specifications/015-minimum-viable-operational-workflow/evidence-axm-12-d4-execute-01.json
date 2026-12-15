@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "work_item": "AXM-12",
+  "stage": "implement",
+  "attempt": "D4-EXECUTE-01",
+  "result": "BLOCKED",
+  "baseline_sha": "9a7042adfa5e6f86145700ec6f003e86cfd3c14d",
+  "authority_refs": [
+    "https://linear.app/rgomids/issue/AXM-12#comment-2294501f",
+    "https://linear.app/rgomids/issue/AXM-12#comment-de84adc7",
+    "https://linear.app/rgomids/issue/AXM-12#comment-6f971916"
+  ],
+  "preparation_manifest_sha256": "67e139fe33036ce4c151f74036c166445dc1a4cf001e5350a94eaebd2ddc4793",
+  "execution_manifest_sha256": "68cd64c57efe01ab1242c7fedf9c0fe43da4f5dc6b5d12e6ecb89d8712c5f416",
+  "release": {
+    "version": "v0.25.0",
+    "source_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+    "binary_sha256": "19eb8a14e452937c212d1940152128cf0b9342dd7c6a13ead6d3d3bb1f23c4c4"
+  },
+  "preflight": {
+    "branch_remote_and_draft_pr": "PASS",
+    "linear_receipts_and_single_dispatch": "PASS",
+    "prepare03_artifact_hashes": "PASS 34 files",
+    "prepare02_artifact_hashes": "PASS 798 files",
+    "prepare01_and_historical_clones": "PASS 2205 preparation files plus historical clone snapshots",
+    "workflow_definition_and_selection": "PASS exact read-back",
+    "links_and_execution_inventory": "PASS exact read-back",
+    "runtime_bindings": "PASS exact revision 2",
+    "fixture": "PASS clean, frozen HEAD, no remote",
+    "binary_operator_scheduler_hashes": "PASS",
+    "prior_claim_or_concurrent_scoped_runner": "NONE_OBSERVED",
+    "readiness_manifest_dispatch_binding": "PASS; new manifest, frozen payload preserved"
+  },
+  "processes": [
+    {
+      "role": "native_initiator",
+      "runtime": "claude",
+      "model": "claude-haiku-5-5",
+      "effort": "low",
+      "timeout_seconds": 300,
+      "timeout_pid": 2630908,
+      "runtime_pid": 2630909,
+      "pgid": 2630908,
+      "sid": 2630908,
+      "started_unix": 1797371585.7258978,
+      "ended_unix": 1797371628.8216662,
+      "bounded_invocation_elapsed_seconds": 43.095768451690674,
+      "vendor_duration_ms": 41764,
+      "exit_code": 0,
+      "functional_result": "BLOCKED_PERMISSION_DENIAL",
+      "permission_denials": 3,
+      "subagents_spawned": 0,
+      "cleanup": "PASS timeout and runtime PIDs absent"
+    }
+  ],
+  "grant": {
+    "maximum_processes": 5,
+    "maximum_seconds": 1500,
+    "per_process_seconds": 300,
+    "consumed_processes": 1,
+    "consumed_seconds": 43.095768451690674,
+    "unconsumed_processes": 4,
+    "unconsumed_seconds": 1456.9042315483093,
+    "reusable_without_new_authority": false,
+    "accounting": "Conservative bounded CLI invocation wall time, including launcher overhead; vendor duration recorded separately."
+  },
+  "not_started": [
+    "managed_writer_A_claude",
+    "managed_writer_B_codex",
+    "managed_reviewer_codex",
+    "native_inspector_codex"
+  ],
+  "blocker": {
+    "category": "NATIVE_OPERATOR_PERMISSION_DENIAL",
+    "observed": "Three Bash public-read calls were denied in dontAsk mode. Operator stopped before config authoring or scheduler launch.",
+    "cause": "Root cause of permission matching not established; frozen permissions unchanged.",
+    "disposition": "No retry, workaround, fallback, permission expansion or substitute launch."
+  },
+  "execution_id": null,
+  "execution_started": false,
+  "atomic_claim_created": false,
+  "runner_started": false,
+  "postflight": {
+    "execution_inventory": "UNCHANGED exact public read-back",
+    "fixture": "UNCHANGED clean, no remote",
+    "operator_cleanup": "CONFIRMED recorded PIDs absent",
+    "preparation_artifacts": "UNCHANGED",
+    "provider_or_fixture_delivery_effects": "NONE"
+  },
+  "qualification": {
+    "native_conversational_initiation": "BLOCKED",
+    "native_tool_lifecycle": "BLOCKED public reads; full lifecycle UNVERIFIED",
+    "managed_DAG_messages_artifacts_integration": "NOT_RUN",
+    "native_inspector": "NOT_RUN",
+    "go_test": "NOT_RUN",
+    "go_vet": "NOT_RUN",
+    "two_native_interfaces_same_execution": "NOT_RUN"
+  },
+  "validation": {
+    "json_checksums": "PASS",
+    "repository_validator": "recorded in completion receipt",
+    "sensitive_staged_scan": "recorded in completion receipt",
+    "gitleaks": "NOT_AVAILABLE",
+    "full_product_suite": "NOT_RUN evidence-only change"
+  },
+  "operator_report_correction": "Operator claimed the grant was untouched; this is false. Its own qualification invocation consumes one process and its measured elapsed time. No managed process started.",
+  "private_artifact_sha256": {
+    "initiator-end.json": "234d91c345e90d9f4f249f60bb06a77e64e391627e2e454a99b93c6cac36e48f",
+    "initiator-pid.json": "d1004332fef4429ef9e521bcbadcfbdfb6873ebef147bcd8b79284d1ed41ef98",
+    "authorized-config.json": "85ea206b3b6e44445ed3081751facc13f13ac568ad2179cc44466e21a78c1b45",
+    "preservation.json": "62bd9e4459133daa12a0ac1f6eacc5d01545fc6fa97aa858c9a90f1e33850a46",
+    "initiator-start.json": "b5fab416df2e8ba9fafb868dfcff3609127a248a00d8c678b533b3bc3992465c",
+    "links.json": "9c0a468298757d093d1389fb1451a8e0c08030af34503fded5288bb16c5936fa",
+    "project.json": "69f4e5a215ab4772c344f69621028e42e217025ce5566fb83eef457942984a3d",
+    "executions.json": "4a9a740302adc4609b823966a8ee27fa2b82044c641498da74bfd5b3dd7db2ca",
+    "executions-after.json": "4a9a740302adc4609b823966a8ee27fa2b82044c641498da74bfd5b3dd7db2ca",
+    "initiator-stdin.txt": "cf10ddf8077a1953db681de7b965cdee5d655a91eeb3952f0a14999434fcb4bc",
+    "initiator.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "profiles.json": "b161fc55615674419bf158d6786d94ecf1fd2879e5873f1c80469694a32dfb86",
+    "initiator.stdout": "650d29b2152369888f6f4bf705761bf53b737e6403a01a42ac0033a238b56f48",
+    "bindings.json": "b161fc55615674419bf158d6786d94ecf1fd2879e5873f1c80469694a32dfb86",
+    "dispatch-readback.json": "6e57d33695cfa4aabf7b551216fcea0dec86027296a22a2c1116752ebc896763",
+    "execution-manifest.json": "68cd64c57efe01ab1242c7fedf9c0fe43da4f5dc6b5d12e6ecb89d8712c5f416",
+    "workflow.json": "2a2c8755a3b4338723741f34fc9a70bd55acd2866b791f4acd7c5d7d0ef24979",
+    "validate.json": "2200c1ad227d61193d628dc55541d29e803b376564afaa34a6f913dd3c6c0cfa"
+  },
+  "technical_decisions": [
+    {
+      "category": "TECHNICAL_LOCAL",
+      "decision": "Stop after native permission denial and count the initiating operator against the grant.",
+      "rationale": "The five-process grant includes both native operators; frozen protocol prohibits permission changes and retry."
+    }
+  ],
+  "deferred_findings": [],
+  "remaining_work": [
+    "Review blocked D4 and decide separately whether any revised permission protocol and new execution grant are authorized.",
+    "D4 functional qualification remains unproven; D2/D3/D5/D6 and acceptance unchanged."
+  ],
+  "next_gate": "REVIEW_AND_RECONCILIATION",
+  "checkpoint": "AXM-12 AWAITING_EXECUTION_REPORT",
+  "mvp": "NO_GO",
+  "human_acceptance": "NOT_GRANTED",
+  "design": "NOT_APPLICABLE",
+  "pr_url": "https://github.com/rgomids/axiom/pull/407",
+  "branch": "docs/axm-12-mvp-final-e2e"
+}
