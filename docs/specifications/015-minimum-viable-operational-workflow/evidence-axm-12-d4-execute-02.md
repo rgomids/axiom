@@ -1,5 +1,8 @@
 # AXM-12 — D4-EXECUTE-02 preparation
 
+Current result: **BLOCKED**, Phase B corrective invocation completed without launch.
+See the dated Phase B section below; the preparation record remains historical.
+
 **READY_FOR_HUMAN_AUTHORIZATION**, Phase A only, 2026-12-15, ubuntu-arm-01
 Linux arm64. No corrective qualification process, managed Attempt, Execution,
 claim or real runner was started. Phase B is **NOT_RUN**. The original
@@ -101,3 +104,84 @@ Preparation receipt identity:
 only). The private final receipt includes observed commit/push/remote SHA and
 check outcomes. It is handed to Maestro for authorized publication; it is not a
 completion of the unexecuted battery.
+
+
+## Phase B — D4-EXECUTE-02-B, 2026-12-15
+
+**BLOCKED_NATIVE_WRITE_DENIAL**. The [specific human authorization](https://linear.app/rgomids/issue/AXM-12#comment-af22b0bc)
+was read back: Rafael Gomides, 2026-12-15 19:54 BRT, five new processes,
+1500 new seconds, six cumulative processes and 1543.0957684516907 cumulative
+seconds, with exactly one corrective initiator retry. The prior
+[preparation receipt](https://linear.app/rgomids/issue/AXM-12#comment-5e91f817)
+and expected entry HEAD `f8716a1582ea040bb2ad9df9fb588490f243bafa` were confirmed.
+
+The section-14 revalidation recorded READY_FOR_D4_EXECUTION before inference.
+All sealed preparation artifacts, candidate hashes, configuration-source hash,
+native binaries and scheduler matched. Project, Work Item, immutable Workflow,
+bindings revision 2 and Execution inventory matched the sealed Phase A domain
+snapshots. The fixture was clean at the frozen HEAD without a remote. Local and
+remote Evidence HEAD matched, PR #407 was open/Draft, and entry PR Checks and
+delivery-metadata were successful. No model probe or extra AI supervisor ran.
+
+The frozen candidate received only a dispatch-binding appendix naming the
+verified authority and concrete new manifest files. Candidate and Phase A files
+remain unchanged. New effective prompt SHA256: `44ef7b808bb9ebb08444adf51ee2ec981e23f063bd20914bc90d2dc476e7c38b`.
+Authorized manifest SHA256: `57fd54b5cb567536dd7d6917219fc7cd4447bb120d87baaed0fd406be27ebaa4`.
+Permissions, allowedTools, permission-mode, argv, models, runner payload,
+scheduler and guards were preserved.
+
+**Validation timing limitation:** the final authorized manifest-reference binding
+was exercised against the unchanged guard only after the invocation. The positive
+read-only check and changed-payload rejection passed, but this is not pre-dispatch
+proof. Historical synthetic checks were used at the gate; they do not replace the
+required check of the final references. The readiness record therefore has an
+incomplete pre-dispatch verification step. This procedural gap is explicitly
+retained for Maestro review and cannot be repaired retroactively.
+
+Exactly one Claude `claude-haiku-5-5`, effort low, 300-second bounded invocation
+ran from 2026-12-15T23:00:46.548136+00:00 to 2026-12-15T23:01:11.682523+00:00. Timeout-owner PID was 2668783;
+observed native child PID was 2668784. Elapsed process-owner
+time was **25.134379320777953 seconds**, exit 0. Vendor-reported
+23819 ms is a different clock, not the grant ledger duration.
+The native structured response lists **one Write permission denial** targeting
+`d4-prepare-02/operator-inputs/D4-EXECUTE-01/config.json`. Exact attempted content
+and target remain private. No alternative write, permission expansion or retry
+was performed. Exit 0 does not qualify initiation. The matcher cause remains
+unconfirmed; NATIVE_PERMISSION_MATCHING remains UNVERIFIED.
+
+Postflight confirms no config, claim, runner record, Execution identity or new
+public Execution. Workflow, Work Item and bindings are unchanged. Fixture HEAD,
+refs, status, remotes and worktrees remain unchanged. Timeout owner and native
+child exited; no scoped qualification process remains. No integrated output
+exists, so `verify-final.py` was NOT_RUN. This observes the named state/Git/process
+surfaces, not every host or network effect.
+
+| Proof | Result |
+| --- | --- |
+| Corrective Claude initiation | BLOCKED |
+| Writer Claude / Writer Codex / Reviewer / Inspector | NOT_RUN |
+| Authenticated messages / commits / integration / same-repository source-scope | NOT_RUN |
+
+Current consumption: **1 Claude / 25.134379320777953 s**.
+Historical consumption: **1 Claude / 43.095768451690674 s**.
+Cumulative: **2 Claude / 68.23014777246863 s**, zero Codex processes.
+Numeric balance: four processes (one Claude, three Codex),
+1474.865620679222 s. **No further initiator retry or
+automatic continuation authority remains.** Managed peak concurrency was zero;
+qualification peak was one, or two AI processes including the conductor session.
+No additional AI process supervised the attempt.
+
+The 47-row matrix is unchanged. D3-C T14/P-AC7 retains historical FAIL/deferral;
+D5 human T11 review and D6 delivery/acceptance remain pending. NO-GO remains.
+No Provider write, Linear publication, fixture push, merge, release, deploy or
+acceptance occurred. Evidence publication uses only the canonical branch/PR.
+
+AWF-EVENT:v1
+<!-- axiom-workflow-event:v1 -->
+
+Event: `AXM-12:implement:D4-EXECUTE-02:completion`, `stage.blocked`.
+Operational attempt: `D4-EXECUTE-02-B`. Next gate: **REVIEW_AND_RECONCILIATION**.
+[Sanitized Phase B JSON](evidence-axm-12-d4-execute-02-b.json) is the pre-commit
+observation snapshot; the private final completion receipt records actual
+commit, push, remote SHA and CI readback after publication. The executor does
+not publish to Linear. Raw native output and private manifests remain in the lab.

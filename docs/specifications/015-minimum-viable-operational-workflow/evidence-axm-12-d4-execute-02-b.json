@@ -1,0 +1,252 @@
+{
+  "schema_version": 1,
+  "work_item": "AXM-12",
+  "stage": "implement",
+  "attempt": "D4-EXECUTE-02",
+  "operational_attempt": "D4-EXECUTE-02-B",
+  "publisher": "executor",
+  "event_id": "AXM-12:implement:D4-EXECUTE-02:completion",
+  "type": "stage.blocked",
+  "event_type": "stage.blocked",
+  "phase": "B",
+  "outcome": "BLOCKED_NATIVE_WRITE_DENIAL",
+  "authority_refs": [
+    "https://linear.app/rgomids/issue/AXM-12#comment-af22b0bc",
+    "https://linear.app/rgomids/issue/AXM-12#comment-5e91f817"
+  ],
+  "authority_verification": {
+    "decision_actor": "Rafael Gomides",
+    "decision_time": "2026-12-15T19:54:00-03:00",
+    "authorization_recorded_at": "2026-12-15T22:55:34.123Z",
+    "authority_verified_via": "Linear list_comments readback af22b0bc-c41d-425c-a06e-415bd888aacb"
+  },
+  "prior_receipt": "https://linear.app/rgomids/issue/AXM-12#comment-95369a9c",
+  "prior_manifest_sha256": "68cd64c57efe01ab1242c7fedf9c0fe43da4f5dc6b5d12e6ecb89d8712c5f416",
+  "phase_a_manifest_sha256": "d70a75bf68c026e9e447bb12d5af0c70308246309efc3365d8e589a8da93b393",
+  "new_manifest_sha256": "57fd54b5cb567536dd7d6917219fc7cd4447bb120d87baaed0fd406be27ebaa4",
+  "prior_prompt_sha256": "cf10ddf8077a1953db681de7b965cdee5d655a91eeb3952f0a14999434fcb4bc",
+  "candidate_prompt_sha256": "b036b514477e16197369b16c36e419bb31caa6fd1b33cc164e206a6bd1e5f38d",
+  "new_prompt_sha256": "44ef7b808bb9ebb08444adf51ee2ec981e23f063bd20914bc90d2dc476e7c38b",
+  "prompt_diff": {
+    "phase_a_diff_sha256": "c75eb6072dd4ed3e9cde459e3e2ee2c3d884d5f58f33cc836bc7566f718a5b46",
+    "phase_b_change": "Append verified authorization and concrete manifest/dispatch file references only; preserve candidate and historical prompt bytes"
+  },
+  "permission_configuration_diff": [],
+  "matcher_diagnosis": "MATCHER_ROOT_CAUSE_UNCONFIRMED",
+  "NATIVE_PERMISSION_MATCHING": "UNVERIFIED",
+  "deterministic_validation_results": {
+    "pre_dispatch": "Frozen binaries, configuration-source hash, all sealed preparation and candidate artifacts match. Current public Project/Work Item/Workflow/bindings/Execution domains equal Phase A snapshots. Fixture clean at frozen HEAD with no remote. No scoped active qualification process or prior real claim observed. Local and remote expected HEAD equal; PR open/Draft and baseline CI success. Subscription auth diagnostics passed without inference.",
+    "final_binding_guard": "PASS positive plus changed-payload negative, POST_INVOCATION only; not pre-dispatch proof",
+    "phase_a_repeated": false
+  },
+  "readiness_result": "READY_FOR_D4_EXECUTION recorded before invocation; final reference-binding validation timing incomplete",
+  "readiness_audit": "PRE_DISPATCH_BINDING_VALIDATION_INCOMPLETE",
+  "human_authorization_verified": true,
+  "corrective_envelope_authorized": {
+    "new_processes": 5,
+    "new_claude": 2,
+    "new_codex": 3,
+    "additional_seconds": 1500,
+    "per_process_seconds": 300,
+    "cumulative_processes": 6,
+    "cumulative_claude": 3,
+    "cumulative_codex": 3,
+    "cumulative_seconds": 1543.0957684516907,
+    "effort": "low",
+    "retry_exception": "one initiator corrective retry; no subsequent retry, fallback or subagent"
+  },
+  "workflow_id": "ubuntu-t12-d4-same-repository",
+  "workflow_revision": 1,
+  "workflow_digest": "43f77fdcb64390d590f13cf556ba8b4bc78604e448dea52408eea06ac969b003",
+  "work_item_link": "github:rgomids/axiom-e2e-library#4",
+  "fixture_identity": {
+    "head": "d42a34097e3bb8f019441d2d66ecf317ed962c54",
+    "remote": "none",
+    "status": "clean",
+    "repository_key": "d4-same-repository"
+  },
+  "execution_id": null,
+  "runtime_processes": [
+    {
+      "runtime": "claude",
+      "model": "claude-haiku-5-5",
+      "role": "initiator",
+      "pid": 2668783,
+      "pid_kind": "GNU timeout owner; native child recorded separately",
+      "start_unix": 1797375646.5481358,
+      "start": "2026-12-15T23:00:46.548136+00:00",
+      "attempt": "D4-EXECUTE-02-B",
+      "maximum_attempts": 1,
+      "qualification_processes_consumed": 1,
+      "native_child_pids": [
+        "2668784"
+      ],
+      "end_unix": 1797375671.6825147,
+      "duration_seconds": 25.134379320777953,
+      "exit_code": 0,
+      "end": "2026-12-15T23:01:11.682523+00:00"
+    }
+  ],
+  "attempts": [],
+  "proof_results": {
+    "writer_claude": "NOT_RUN",
+    "writer_codex": "NOT_RUN",
+    "reviewer": "NOT_RUN",
+    "inspector": "NOT_RUN",
+    "authenticated_messages": "NOT_RUN",
+    "commits": "NOT_RUN",
+    "integration": "NOT_RUN",
+    "same_repository_source_scope": "NOT_RUN",
+    "corrective_native_initiation": "BLOCKED"
+  },
+  "permission_denials": [
+    {
+      "tool_name": "Write",
+      "tool_use_id": "toolu_01YX6YApvWehUzmWqsrJQ2nE",
+      "target": "d4-prepare-02/operator-inputs/D4-EXECUTE-01/config.json",
+      "observed_reason": "Native result lists denied Write; operator reports dontAsk refusal. Vendor matcher cause unconfirmed.",
+      "private_evidence": "initiator.stdout contains exact file_path and complete attempted content"
+    }
+  ],
+  "native_result": {
+    "exit_code": 0,
+    "subtype": "success",
+    "is_error": false,
+    "duration_ms_vendor_reported": 23819,
+    "exit_zero_is_not_pass": true,
+    "stdout_sha256": "d5e2f1c5fbdb122803e909502bedf7e219d7d0955d063193f6c7a5b4ab7a2d52",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "authenticated_messages": [],
+  "local_commits": [],
+  "integration_result": "NOT_RUN",
+  "historical_consumption": {
+    "processes": 1,
+    "claude": 1,
+    "codex": 0,
+    "seconds": 43.095768451690674
+  },
+  "current_attempt_consumption": {
+    "processes": 1,
+    "claude": 1,
+    "codex": 0,
+    "seconds": 25.134379320777953
+  },
+  "cumulative_consumption": {
+    "processes": 2,
+    "claude": 2,
+    "codex": 0,
+    "seconds": 68.23014777246863
+  },
+  "remaining_numeric_budget": {
+    "processes": 4,
+    "claude": 1,
+    "codex": 3,
+    "seconds": 1474.865620679222
+  },
+  "remaining_execution_authority": "NONE for another initiator or automatic continuation; one corrective initiator invocation consumed. Four dependent roles not dispatched. Numeric balance grants no retry.",
+  "concurrency": {
+    "managed_peak": 0,
+    "qualification_peak": 1,
+    "observed_ai_processes_including_conduction_session": 2,
+    "scope": "Current conductor plus one initiator; no extra AI supervisor. Not a host-wide census."
+  },
+  "snapshots_before": {
+    "head": "f8716a1582ea040bb2ad9df9fb588490f243bafa",
+    "remote_sha": "f8716a1582ea040bb2ad9df9fb588490f243bafa",
+    "execution_inventory": "Domain exactly equal to sealed Phase A executions-before snapshot",
+    "fixture": "Clean frozen HEAD; no remote",
+    "real_claim": "absent",
+    "scoped_qualification_processes": "none observed"
+  },
+  "snapshots_after": {
+    "executions_unchanged": true,
+    "bindings_unchanged": true,
+    "workflow_unchanged": true,
+    "work_item_unchanged": true,
+    "fixture_head": {
+      "exit_code": 0,
+      "stdout": "d42a34097e3bb8f019441d2d66ecf317ed962c54\n"
+    },
+    "fixture_refs": {
+      "exit_code": 0,
+      "stdout": "d42a34097e3bb8f019441d2d66ecf317ed962c54 refs/heads/fixture/d4-initial\n258ce164e705d8ab4291d0658245f63cb6bfdf43 refs/heads/main\n"
+    },
+    "fixture_status": {
+      "exit_code": 0,
+      "stdout": ""
+    },
+    "fixture_remotes": {
+      "exit_code": 0,
+      "stdout": ""
+    },
+    "fixture_worktrees": {
+      "exit_code": 0,
+      "stdout": "worktree /home/grokbot/axiom-e2e/axm-12/ubuntu-20261121-t12/d4-prepare-01/fixtures/integration\nHEAD d42a34097e3bb8f019441d2d66ecf317ed962c54\nbranch refs/heads/fixture/d4-initial\n\n"
+    },
+    "config_exists": false,
+    "claim_exists": false,
+    "runner_record_exists": false,
+    "execution_identity_exists": false,
+    "scheduler_sha256": "a6ddf5287035a4bd84a1943ccd57c3596b7bc70ade3e76ec559637334dede52f",
+    "fixture_expected_head": "d42a34097e3bb8f019441d2d66ecf317ed962c54",
+    "scoped_active_processes": [],
+    "initiator_pids_absent": true
+  },
+  "cleanup": "Timeout owner and observed native child absent; no config, claim, runner or Execution created. No cancellation needed. Private evidence retained.",
+  "technical_decisions": [
+    {
+      "decision": "Preserve all sealed Phase A files and create additive private phase-b binding",
+      "reason": "Use verified current authorization without repeating preparation or changing runner payload"
+    },
+    {
+      "decision": "Stop after the native Write denial; no manual config creation or alternate tool",
+      "reason": "No circumvention, fallback, substitution or second retry authorized"
+    },
+    {
+      "decision": "Keep the 47-row matrix unchanged",
+      "reason": "No complete new functional obligation proven"
+    }
+  ],
+  "deferred_findings": [
+    "Native Write denial cause unconfirmed; no permission change proposed or applied",
+    "Final manifest-reference guard validation occurred after invocation, although required before inference; postflight success cannot repair this timing gap"
+  ],
+  "remaining_work": [
+    "Maestro reviews the Write denial and pre-dispatch validation timing gap; no automatic rerun",
+    "D4 managed proofs remain NOT_RUN",
+    "D5 human T11 review pending; D6 delivery and acceptance not granted"
+  ],
+  "commits": [],
+  "remote_sha": null,
+  "remote_sha_verified": false,
+  "git_push_status": "Post-push values belong to separate private final completion receipt; this versioned evidence snapshot precedes its own commit",
+  "pr_url": "https://github.com/rgomids/axiom/pull/407",
+  "ci_status": "Entry f8716a1 PR Checks and delivery-metadata SUCCESS; new Evidence commit not yet created",
+  "backend_recommendation": "NO_GO",
+  "human_acceptance": "NOT_GRANTED",
+  "next_gate": "REVIEW_AND_RECONCILIATION",
+  "linear_published": false,
+  "matrix_47": "UNCHANGED; no criterion promoted",
+  "D3_C": "T14/P-AC7 historical FAIL and deferral retained",
+  "D5": "Human T11 review pending",
+  "D6": "Delivery and acceptance not granted",
+  "design": "NOT_APPLICABLE",
+  "validation": {
+    "verify_final": "NOT_RUN; no integrated result exists",
+    "gitleaks": "NOT_AVAILABLE",
+    "full_product_tests": "NOT_RUN; Evidence-only change",
+    "repository": "PASS ./scripts/validate-repository.sh .",
+    "json_checksums": "PASS",
+    "diff_check": "PASS",
+    "sensitive_staged": "PASS ./scripts/check-sensitive-files.sh --staged .",
+    "repository_log_sha256": "a62004f3004d98db02bb99919700a40bfe392fd873b1c57a95af932d6c7dc144"
+  },
+  "observation_limits": "No remote effect was observed in inspected fixture Git metadata, public Axiom state or scheduler filesystem. No host-wide/network-complete guarantee. Operator descriptions of successful tool reads are not independently authenticated tool transcripts.",
+  "security_review": {
+    "method": "Executor self-review using axiom-review and ponytail-review; no independent agent",
+    "expected_load": "One authorized bounded lab invocation",
+    "operational_finding": "Final reference binding was validated after inference; readiness timing incomplete. No attempt to repair by retry.",
+    "evidence_publication": "Sanitized facts and hashes only; no new product/contract/architecture decision. No blocking finding for publishing this truthful blocked outcome."
+  }
+}
