@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "work_item": "AXM-12",
+  "event_id": "AXM-12:implement:D4-EXECUTE-04:completion",
+  "attempt": "D4-EXECUTE-04",
+  "type": "stage.blocked",
+  "result": "BLOCKED_INITIATOR_PERMISSION_DENIAL",
+  "execution_id": "a76eeb50-fa95-4f70-9e0c-65b1d8d077f3",
+  "effective_scheduler_sha256": "e9e1fc9371d5df3ed0f3f26bea133f8374208401ea5ab00fa3b013ea3a4e2cbd",
+  "guard_sha256": "7e32350b902e9637367628c611e18816d8c106beafed679ad0bc6dada6151121",
+  "final_manifest_sha256": "7696c250048cfed9204509c0e66108496567bce338e65db83c1e459f01068250",
+  "prompt_sha256": "90f1e7f4508d825cd58404b9f5de5cae5b94a3de4ec7813b06bb7040ec4330e6",
+  "argv_sha256": "161efc6b16ff923e3066fbbe25b89e915940d29a8170dc457a87a40262337227",
+  "expected_config_sha256": "e1e663d9ac08ba41df8075614fc5eb91c51799a85bd13f189f9c123832e37908",
+  "first_qualification_process_started_at": "2026-12-16T21:31:04.525694+00:00",
+  "pre_dispatch_timing_verified": true,
+  "readiness_result": "READY_FOR_D4_EXECUTION",
+  "historical_consumption": {
+    "processes": 3,
+    "claude": 3,
+    "codex": 0,
+    "seconds": "164.31726124556736"
+  },
+  "current_attempt_consumption": {
+    "processes": 2,
+    "claude": 2,
+    "codex": 0,
+    "seconds_charged_upper_bound": "68.70097815385898",
+    "initiator_seconds": "28.882677814",
+    "writer_a_seconds_charged_upper_bound": "39.81830033985898",
+    "time_basis": "Writer A exact lifetime not captured; entire deterministic runner elapsed charged conservatively, including non-inference overhead. No refund."
+  },
+  "cumulative_consumption": {
+    "processes": 5,
+    "claude": 5,
+    "codex": 0,
+    "seconds_charged_upper_bound": "233.01823939942634"
+  },
+  "remaining_numeric_budget": {
+    "processes": 3,
+    "claude": 0,
+    "codex": 3,
+    "seconds_at_least": "1431.29902184614102"
+  },
+  "remaining_execution_authority": "NONE; no retries or dependent roles after permission denial",
+  "correlation_result": "SCHEDULER_EXECUTION_CORRELATION_PASS",
+  "detailed_identity_result": "PASS",
+  "proof_results": [
+    {
+      "criterion": "NATIVE_INITIATION",
+      "result": "PARTIAL_PROTOCOL_BLOCKED",
+      "observed": "Config bytes equal expected; claim and runner unique; identity confirmed; initiator permission denial mandates stop"
+    },
+    {
+      "criterion": "WRITER_A",
+      "result": "PARTIAL_CANCELLED"
+    },
+    {
+      "criterion": "WRITER_B_REVIEWER_INSPECTOR",
+      "result": "NOT_RUN"
+    },
+    {
+      "criterion": "AUTHENTICATED_MESSAGES",
+      "result": "NOT_OBSERVED"
+    },
+    {
+      "criterion": "INTEGRATION",
+      "result": "NOT_COMPLETED"
+    }
+  ],
+  "local_commits": [
+    "3e613d2389ac831e7a1e0ec27875054df4e7dace"
+  ],
+  "integration_result": "NOT_COMPLETED; integration ref remains fixture baseline",
+  "source_scope_result": "PARTIAL same Repository writer A only; no multi-repository claim",
+  "observability_limitations": [
+    "Permission denial was visible in final initiating-operator JSON after scheduler had already launched; supervisor stopped on observation.",
+    "Writer A created a local commit before cancellation; no registered artifacts or authenticated message files observed.",
+    "Inspector NOT_RUN; independent Codex initiation not proven.",
+    "Bounded process snapshots do not prove universal absence of transient effects.",
+    "No verify-final run: no integrated result.",
+    "No D2 material published; 47-criterion matrix not promoted."
+  ],
+  "permission_denial": {
+    "tool": "Bash",
+    "operation": "unallowlisted python3 gate inspection and ls",
+    "observed_at": "initiator final JSON",
+    "count": 1
+  },
+  "frozen_artifacts_unchanged": true,
+  "next_gate": "REVIEW_AND_RECONCILIATION",
+  "linear_published": false,
+  "execution_terminal": {
+    "status": "cancelled",
+    "revision": 7,
+    "writer_a": "cancelled; group_stop_confirmed",
+    "writer_b": "NOT_RUN",
+    "reviewer": "NOT_RUN",
+    "inspector": "NOT_RUN",
+    "scheduler_clean": true,
+    "observed_known_pids_alive": []
+  },
+  "timestamps": {
+    "final_manifest_frozen_at": "2026-12-16T21:18:53.735520+00:00",
+    "final_guard_validation_started_at": "2026-12-16T21:18:53.746098+00:00",
+    "final_guard_validation_completed_at": "2026-12-16T21:18:53.961881+00:00",
+    "readiness_recorded_at": "2026-12-16T21:18:53.962095+00:00"
+  }
+}

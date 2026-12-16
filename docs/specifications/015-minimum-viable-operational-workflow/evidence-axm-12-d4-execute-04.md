@@ -132,3 +132,55 @@ AWF-EVENT:v1
 
 Completion event: `AXM-12:implement:D4-EXECUTE-04-PREPARE:completion`.
 The full receipt is returned privately to Maestro for authorized publication.
+
+
+## Phase B — 16 December 2026
+
+Result: **BLOCKED_INITIATOR_PERMISSION_DENIAL** (`stage.blocked`). The frozen
+pre-inference gate was read without rerunning it; all frozen hashes matched.
+Input HEAD `db72cdc` was reconciled as the evidence-only successor of `73de8ef`,
+with equal local/remote HEAD, Draft PR and successful input CI. No frozen
+artifact, scheduler, permission setting, Workflow or product code was modified.
+
+The initiator was invoked once with the exact bounded argv, cwd, environment
+and frozen stdin. Its start was recorded after readiness. It wrote config
+bytes identical to expected-config and launched the scheduler once. Public
+inventory discovery and detailed binding confirmed Execution
+`a76eeb50-fa95-4f70-9e0c-65b1d8d077f3`: **SCHEDULER_EXECUTION_CORRELATION_PASS**.
+Project, Repository, Work Item, Workflow r1 and frozen snapshot digest matched.
+
+The final operator JSON nevertheless recorded one Bash permission denial for
+an unallowlisted inspection command. This became visible after it had already
+launched the scheduler. The executor stopped on that observation through the
+existing scheduler stop-request, after confirming ownership. No inspector,
+retry, fallback or replacement tool invocation was performed by the executor.
+Exit 0 from the initiator does not make this battery PASS.
+
+The Execution is cancelled revision 7; Writer A is cancelled with
+`group_stop_confirmed`. Writer B, reviewer and inspector are NOT_RUN. Writer A's
+process was observed with canonical Attempt/Execution environment identity. It
+created local commit `3e613d2389ac831e7a1e0ec27875054df4e7dace` before the stop;
+that commit is retained, not promoted to a validated contribution. No registered
+artifact or authenticated message file was observed. Integration stayed at the
+fixture baseline; verify-final was not applicable. Historical Execution, claim,
+worktree and refs remain preserved. Scheduler `clean=true`; all known process
+PIDs were absent after stop. Snapshots remain bounded observations.
+
+Consumption: **2 new Claude, 0 new Codex; 5 cumulative Claude, 0 Codex**.
+Initiator elapsed 28.882677814 s. Exact Writer A lifetime was not captured;
+the entire runner elapsed 39.81830033985898 s is charged as a conservative upper
+bound. New charged time is 68.70097815385898 s; cumulative charged time is
+233.01823939942634 s. Numeric balance is three Codex processes and at least
+1431.29902184614102 s, with **no remaining execution authority** in this run.
+
+The [Phase B structured Evidence](evidence-axm-12-d4-execute-04-phase-b.json)
+records timestamps and bounded outcomes. Earlier Phase A statements above are
+historical and remain unchanged. No 47-row criterion beyond observed correlation
+is promoted. Scoped Edit history, D3-C deferral, D5 human review, D6 non-acceptance
+and NO-GO remain unchanged. No Linear publication or Cursor notification.
+Next gate: **REVIEW_AND_RECONCILIATION**; no automatic new attempt.
+
+AWF-EVENT:v1
+<!-- axiom-workflow-event:v1 -->
+
+Completion event: `AXM-12:implement:D4-EXECUTE-04:completion`.
