@@ -148,3 +148,53 @@ Event `AXM-12:implement:D4-EXECUTE-03-PREPARE:completion`, `stage.completed`
 for Phase A only. Next gate: **PREPARATION_VALIDATED_AWAITING_FINAL_BINDING**.
 Receipt is returned to Maestro for authorized publication; executor publication
 to Linear is not authorized.
+
+## Phase B — 2026-12-16 authorized execution
+
+**BLOCKED_SCHEDULER_EXECUTION_CORRELATION**. The Phase A account above is a
+dated historical snapshot. Maestro's final gate recorded READY_FOR_D4_EXECUTION
+at 19:53:48.815642 UTC; all nine frozen hashes were revalidated by reading.
+No attempt directory, claim, new Execution or concurrent lab process was observed
+before the one initiator spawn at 19:58:56.663233 UTC. Final manifest SHA256:
+`4d5c0b8bb54e20766cd026831110c8dabfaa494a31d82951ad3c9c84abb63b69`.
+Gate timestamps, guard negatives and complementary controls are in the JSON.
+Frozen artifacts remained unchanged after execution.
+
+Claude created the config itself. Its final content exactly matches the frozen
+expected config. The native result contains no permission denials; the claim
+and single runner establish successful guard traversal and scheduler launch.
+The operator reports correcting a PATH transcription before launch with a second
+Write. Aggregate JSON lacks an independent tool-call transcript: scope the native
+permission conclusion to the observed config/launch, without generalizing.
+
+Execution `4e2727ad-0e5f-48cc-aa2f-0467520cc11a` was created, then cancelled by
+the frozen scheduler. Its correlator requires `projectId` in a public list entry,
+but that entry omits the field. It wrote inspector-blocked.json and stopped the
+runner: exit 2, identity mismatch, clean=false, no live remnants. A subsequent
+public stage read confirms Project, Work Item #4, Workflow r1, and terminal
+`cancelled`. Writer A Attempt `53417ff2-d1b3-4a2d-9a3c-93b5aaa2bcae` has
+`cancelled_before_spawn`. Writer B, reviewer and inspector remain NOT_RUN.
+No managed model process, authenticated messages, contribution commits or
+integration occurred. verify-final.py is inapplicable. No retry or fallback.
+
+The initiator exited 0 at 20:00:32.750324 UTC, consuming **96.08711347309873 s**.
+Current consumption: **1 Claude, 0 Codex**; cumulative: **3 Claude, 0 Codex,
+164.31726124556736 s**. Numeric balance: 4 processes / 1403.91288652690127 s;
+remaining execution authority is **NONE**. Exit 0 is not functional PASS.
+Fixture HEAD and clean status remain unchanged; Axiom-created source/integration
+refs and worktree remain at the original base, without remote. Claim and all
+private artifacts are preserved. Postflight observed a Cursor shell/sleep that
+started after dispatch; their purpose is unverified and they were not terminated.
+Snapshots cannot prove absence of transient effects.
+
+No scheduler, runner, guard, Workflow, product code or permission policy changed.
+The 47-row matrix, historical findings, D3-C deferral, D5/D6 and NO-GO remain.
+No Linear publication, merge, release or acceptance. PR #407 remains Draft.
+
+AWF-EVENT:v1
+<!-- axiom-workflow-event:v1 -->
+
+Event `AXM-12:implement:D4-EXECUTE-03:completion`, **stage.blocked**.
+Next gate: **REVIEW_AND_RECONCILIATION**. See [Phase B JSON](evidence-axm-12-d4-execute-03-phase-b.json) for
+accounting and postflight. The private final receipt records publication checks
+and actual commit/remote SHA after this pre-commit snapshot.
