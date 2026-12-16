@@ -1,0 +1,617 @@
+{
+  "schema_version": 1,
+  "work_item": "AXM-12",
+  "stage": "implement",
+  "publisher": "executor",
+  "event_id": "AXM-12:implement:D4-EXECUTE-04-PREPARE:completion",
+  "attempt": "D4-EXECUTE-04-PREPARE",
+  "phase": "A",
+  "type": "stage.completed",
+  "scope": "Deterministic preparation only; qualification NOT_RUN",
+  "authority_refs": [
+    "https://linear.app/rgomids/issue/AXM-12#comment-610262c7"
+  ],
+  "prior_receipt": "https://linear.app/rgomids/issue/AXM-12#comment-ededd565",
+  "prior_scheduler_sha256": "a6ddf5287035a4bd84a1943ccd57c3596b7bc70ade3e76ec559637334dede52f",
+  "candidate_scheduler_sha256": "e9e1fc9371d5df3ed0f3f26bea133f8374208401ea5ab00fa3b013ea3a4e2cbd",
+  "effective_scheduler_sha256": "a6ddf5287035a4bd84a1943ccd57c3596b7bc70ade3e76ec559637334dede52f",
+  "guard_sha256": "7e32350b902e9637367628c611e18816d8c106beafed679ad0bc6dada6151121",
+  "scheduler_structural_diff": {
+    "changed_functions": [
+      "correlate",
+      "validate_stage",
+      "observe_execution"
+    ],
+    "unchanged_functions": [
+      "write",
+      "identity",
+      "same",
+      "public",
+      "qualification_guard",
+      "owned_children",
+      "cleanup_children",
+      "supervise",
+      "launch"
+    ],
+    "function_hashes": {
+      "write": {
+        "old": "743b0b9aeb6d17bbcf6f0696a4e1cf3a3f6bcb9685b37a06e64774ad435fdbae",
+        "candidate": "743b0b9aeb6d17bbcf6f0696a4e1cf3a3f6bcb9685b37a06e64774ad435fdbae"
+      },
+      "identity": {
+        "old": "e966957218d3580357169c0bf57b4d26812ae3417dd80dcd2deaccc46a35e6a7",
+        "candidate": "e966957218d3580357169c0bf57b4d26812ae3417dd80dcd2deaccc46a35e6a7"
+      },
+      "same": {
+        "old": "3ec68876f00a75c0cd74c36b843cd716c62b8184c4e9362e1a45f2226d085c76",
+        "candidate": "3ec68876f00a75c0cd74c36b843cd716c62b8184c4e9362e1a45f2226d085c76"
+      },
+      "correlate": {
+        "old": "ec7c610b9741dd06e92046ad473af979bf90f29410a77d30870849dc75d2c0d8",
+        "candidate": "44ce307cd99a7a051947735926e979e028000981dccbd7849385756a5df1c86b"
+      },
+      "public": {
+        "old": "3721693e18ca02b9ac6e4e974c34c6252078c8e45d903b5e3d92d62f93a61880",
+        "candidate": "3721693e18ca02b9ac6e4e974c34c6252078c8e45d903b5e3d92d62f93a61880"
+      },
+      "validate_stage": {
+        "old": "d26904ed456be041585a32904c51b913d86b5745e2c3c70a49c91d7d5e4294d2",
+        "candidate": "54c05dd5bfda762fbfde1d10c9f6a7b8f7f48cbb756639a3d2d7b782ba0f3317"
+      },
+      "observe_execution": {
+        "old": "26f26397665b6606c9777a7588e3a68961aaeea9407f37fd95cd09cc6aa06d16",
+        "candidate": "127c06972e5b6f8fbd96bc1393bdb66ac7b69f4f9ee58fe4322cbd6c192ef35b"
+      },
+      "qualification_guard": {
+        "old": "7e32350b902e9637367628c611e18816d8c106beafed679ad0bc6dada6151121",
+        "candidate": "7e32350b902e9637367628c611e18816d8c106beafed679ad0bc6dada6151121"
+      },
+      "owned_children": {
+        "old": "40468eab979068911b1949cae83c74d13962d2a164881b3c909521b0b40179b4",
+        "candidate": "40468eab979068911b1949cae83c74d13962d2a164881b3c909521b0b40179b4"
+      },
+      "cleanup_children": {
+        "old": "af180ff42c1df7ed9f49ea426849cb378710de67c8e0ae6309630d55cbdfaf05",
+        "candidate": "af180ff42c1df7ed9f49ea426849cb378710de67c8e0ae6309630d55cbdfaf05"
+      },
+      "supervise": {
+        "old": "2ab1d33a4eb433ac1ffde62c4611c10a9c357ba1771c98273de85193a03538e4",
+        "candidate": "2ab1d33a4eb433ac1ffde62c4611c10a9c357ba1771c98273de85193a03538e4"
+      },
+      "launch": {
+        "old": "8e573b63fdb74281516f7b17d26a3d25aca4095383c5b3020ba8543adb589efa",
+        "candidate": "8e573b63fdb74281516f7b17d26a3d25aca4095383c5b3020ba8543adb589efa"
+      }
+    },
+    "imports_added": [
+      "uuid",
+      "re"
+    ],
+    "diff_sha256": "389b44349bde01867486e32ac168d3c8caa56f4e9e2caa6a0464583c3a07af5a"
+  },
+  "root_cause_classification": "HARNESS_CONTRACT_DEFECT",
+  "public_list_contract": {
+    "project_scope": "Public workflow list --project uses frozen project_id before and after launch",
+    "required_fields": [
+      "executionId",
+      "repositoryKey",
+      "workItem",
+      "status",
+      "currentGate",
+      "revision",
+      "createdAt",
+      "updatedAt"
+    ],
+    "work_item_fields": [
+      "provider",
+      "resource",
+      "externalId"
+    ],
+    "projectId": "omitted by v0.25.0 DTO; consistency checked if additionally present",
+    "lifecycleStage": "optional DTO field",
+    "source": "089f0f9159af9200d56a83d9eeab7ab42e188995:internal/cli/execution_lifecycle.go:27"
+  },
+  "public_stage_contract": {
+    "required_identity_fields": [
+      "executionId",
+      "projectId",
+      "workflowId",
+      "workflowRevision",
+      "workflowDigest",
+      "workItem.provider",
+      "workItem.id",
+      "workItem.repositoryKey"
+    ],
+    "source": "089f0f9159af9200d56a83d9eeab7ab42e188995:cmd/lingo/execution_run.go:executionView",
+    "digest": "Execution frozen StageSpec snapshot digest, distinct from authoring-document digest; recomputed from preserved snapshot; Work Item frozen content compared read-only with current source"
+  },
+  "captured_response_provenance": [
+    {
+      "source": "<lab-root>/d4-execute-03/phase-b/post-executions.json",
+      "sha256": "8a2b23ff05d2ceef194a0afcecebb71fce9f71af070c1a65349fe74e906c7047",
+      "transformation": "NONE"
+    },
+    {
+      "source": "<lab-root>/d4-execute-03/phase-b/post-stage.json",
+      "sha256": "d097442fa4ca0666a86b6c28595e8514f714cab8e62452bba0e74b786bdbdd9c",
+      "transformation": "NONE"
+    },
+    {
+      "source": "<lab-root>/d4-prepare-02/operator-inputs/D4-EXECUTE-01/executions-observed.json",
+      "sha256": "4139e734754ac48c9c733377ad9f77822878b92eb4402ad0fce5420529ab6517",
+      "transformation": "NONE"
+    }
+  ],
+  "synthetic_stub_discrepancies": [
+    "Sealed PREPARE-02 observed-unique expected omitted projectId although real qualification expected included it. No projectId was found in that sealed inventory; enriched-projectId hypothesis NOT_CONFIRMED there.",
+    "Sealed inventory had only repositoryKey/workItem/executionId/createdAt; missing status/currentGate/revision/updatedAt. IDs were observed-execution/second rather than canonical UUIDs.",
+    "Synthetic timestamp used Python microseconds and +00:00; preserved release response used variable fractional precision and Z. Both are RFC3339-compatible, but only captured replay preserves actual precision/shape.",
+    "No historical entries in sealed observed-unique inventory; fake stage always completed; no transient unavailable detail or real progression. fake-public did use distinct executions/stage wrappers; wrapper omission NOT_FOUND for that stub.",
+    "PREPARE-03 guard-check only refused missing separate dispatch; EXECUTE-03 preparation tested permission and guard controls, not a fresh full list/detail replay. It inherited prior unproven correlation assumptions."
+  ],
+  "historical_regression_result": {
+    "result": "EXPECTED_FAIL",
+    "observed": "new Execution identity mismatch: projectId"
+  },
+  "candidate_regression_results": {
+    "historical": {
+      "result": "EXPECTED_FAIL",
+      "observed": "new Execution identity mismatch: projectId"
+    },
+    "C01": {
+      "expected": "accept",
+      "observed": "accepted",
+      "result": "PASS"
+    },
+    "C02": {
+      "expected": "pending",
+      "observed": "pending",
+      "result": "PASS"
+    },
+    "C03": {
+      "expected": "pending",
+      "observed": "pending",
+      "result": "PASS"
+    },
+    "C04": {
+      "expected": "reject",
+      "observed": "rejected: ambiguous new Execution inventory; inspector blocked; never relaunch",
+      "result": "PASS"
+    },
+    "C05": {
+      "expected": "reject",
+      "observed": "rejected: new Execution identity mismatch: repositoryKey",
+      "result": "PASS"
+    },
+    "C06": {
+      "expected": "reject",
+      "observed": "rejected: new Execution identity mismatch: workItem",
+      "result": "PASS"
+    },
+    "C07": {
+      "expected": "reject",
+      "observed": "rejected: new Execution outside observed launch window",
+      "result": "PASS"
+    },
+    "C08:None": {
+      "expected": "reject",
+      "observed": "rejected: invalid or duplicate Execution ID",
+      "result": "PASS"
+    },
+    "C08:invalid": {
+      "expected": "reject",
+      "observed": "rejected: badly formed hexadecimal UUID string",
+      "result": "PASS"
+    },
+    "C08:78004e9d-f6cb-4560-b050-af51b2c83e21": {
+      "expected": "reject",
+      "observed": "rejected: invalid or duplicate Execution ID",
+      "result": "PASS"
+    },
+    "C09:None": {
+      "expected": "reject",
+      "observed": "rejected: malformed Execution field: createdAt",
+      "result": "PASS"
+    },
+    "C09:invalid": {
+      "expected": "reject",
+      "observed": "rejected: invalid Execution timestamp",
+      "result": "PASS"
+    },
+    "C09:2026-99-01T00:00:00Z": {
+      "expected": "reject",
+      "observed": "rejected: month must be in 1..12",
+      "result": "PASS"
+    },
+    "C10": {
+      "expected": "reject",
+      "observed": "rejected: Execution binding mismatch: projectId",
+      "result": "PASS"
+    },
+    "C11": {
+      "expected": "reject",
+      "observed": "rejected: Execution binding mismatch: executionId",
+      "result": "PASS"
+    },
+    "C12": {
+      "expected": "reject",
+      "observed": "rejected: Execution binding mismatch: workflowId",
+      "result": "PASS"
+    },
+    "C13": {
+      "expected": "reject",
+      "observed": "rejected: Execution binding mismatch: workflowRevision",
+      "result": "PASS"
+    },
+    "C14": {
+      "expected": "reject",
+      "observed": "rejected: Execution workflow snapshot digest mismatch",
+      "result": "PASS"
+    },
+    "C15": {
+      "expected": "pending",
+      "observed": "pending",
+      "result": "PASS"
+    },
+    "C16:<class 'NoneType'>20": {
+      "expected": "reject",
+      "observed": "rejected: malformed Execution inventory",
+      "result": "PASS"
+    },
+    "C16:<class 'dict'>21": {
+      "expected": "reject",
+      "observed": "rejected: malformed Execution inventory",
+      "result": "PASS"
+    },
+    "C16:<class 'list'>22": {
+      "expected": "reject",
+      "observed": "rejected: invalid or duplicate Execution ID",
+      "result": "PASS"
+    },
+    "C16:<class 'list'>23": {
+      "expected": "reject",
+      "observed": "rejected: malformed Execution revision",
+      "result": "PASS"
+    },
+    "C16:<class 'list'>24": {
+      "expected": "reject",
+      "observed": "rejected: malformed Execution Work Item",
+      "result": "PASS"
+    },
+    "C17": {
+      "expected": "accept",
+      "observed": "accepted",
+      "result": "PASS"
+    },
+    "C18": {
+      "expected": "accept",
+      "observed": "accepted",
+      "result": "PASS"
+    },
+    "C19": {
+      "expected": "reject",
+      "observed": "rejected: inventory Project identity mismatch",
+      "result": "PASS"
+    },
+    "C20": {
+      "expected": "reject",
+      "observed": "rejected: ambiguous new Execution inventory; inspector blocked; never relaunch",
+      "result": "PASS"
+    },
+    "C21": {
+      "expected": "signal gate accepts only same pid/ticks/boot",
+      "observed": "owned accepted, changed ticks rejected; no signal",
+      "result": "PASS_UNIT_ONLY"
+    },
+    "C22": {
+      "expected": "accept",
+      "observed": "accepted",
+      "result": "PASS"
+    },
+    "detail-before-inspector:executionId": {
+      "expected": "reject",
+      "observed": "rejected: Execution binding mismatch: executionId",
+      "result": "PASS"
+    },
+    "detail-before-inspector:projectId": {
+      "expected": "reject",
+      "observed": "rejected: Execution binding mismatch: projectId",
+      "result": "PASS"
+    },
+    "detail-before-inspector:workflowId": {
+      "expected": "reject",
+      "observed": "rejected: Execution binding mismatch: workflowId",
+      "result": "PASS"
+    },
+    "detail-before-inspector:workflowRevision": {
+      "expected": "reject",
+      "observed": "rejected: Execution binding mismatch: workflowRevision",
+      "result": "PASS"
+    }
+  },
+  "full_scheduler_synthetic_results": {
+    "contract": "PASS: 35 recorded cases/subcases, C01-C22 with C21 ownership predicate unit scope plus full owned-stop replay",
+    "os_lifecycle": "PASS: success/failure/timeout, detached runner, duplicate launch, exit code, descendants reaped",
+    "observed_cycles": "PASS: success/failure/timeout/stop/ambiguous/transient; no real models",
+    "additional_controls": "PASS: hard operator deadline, explicit owned-runner stop, 8-way claim race, orphan detection/cleanup",
+    "release_harnesses": "PASS: retained stage.test and public.test selected synthetic tests, exit 0, clean true; copied binaries, no rebuild",
+    "artifact_hashes": {
+      "scheduler.diff": "389b44349bde01867486e32ac168d3c8caa56f4e9e2caa6a0464583c3a07af5a",
+      "test-contract.py": "77443270717577b523fe4b7bdcbdd023215c24c2c3d99e38a08e44e4b03031fc",
+      "test-response-wrappers.py": "b91c206ab9bbfaff05dc48b07df5bc492921bb15df1626bfeff48204d2373f29",
+      "response-wrapper-results.json": "4e1352de794b13cc87ec6f93e785e8d09c9a87c4e1032a6d5e935303086ab47d",
+      "contract-results.json": "3a1b770f2f567c87e66b75c190d88ef2102ee77e4cb3a586d045363740f72467",
+      "full-replay-results.json": "e43f7a3c9a8785177ee626a15eaab233a35741b19e159122ed48e2cadad897fe",
+      "release-synthetic-results.json": "99a7e6ff1a1737c4d1cdb57b653202ce48f99ba53358243efc0da7af6f21b8f8",
+      "synthetic-guard-results.json": "bd32918a5b3a6502a967f26fce85af065973efb1c94b55c9b35f91dc9bb609ea",
+      "freshness.py": "a7d37ae7ecc69cb4bfaa053ca3e3e881e310f70b85868b8f45d0bfb5f719e985",
+      "test-freshness.py": "656d3d7d9487cd0213660c17f3261d5051df25312fad6f65fe4b3503cf1b8a3b",
+      "freshness-results.json": "d82ce70011b26ecf05b4280d1dc8eadd383f39e5b82b4c0f9b743d7b98532bfb",
+      "captured-provenance.json": "1bec9cfc7c98d1e48badda641f2f5971ba80bc1f68b1c91a889955d154e2721e",
+      "permission-audit.json": "c2b6f13001b608c2ad747e8154b42d6671d29f6f0317ce969eebcbd3cfdd4d2c",
+      "stub-audit.json": "88c23b0fdb616e594e5ab2299de02fa74f6cef620471c725bff7e18b821314dd",
+      "snapshot-digest-provenance.json": "68abe79ea85f94329b0435c4fa6023f448714676cbf1603b77f274f84aa8056d",
+      "freeze-input-invariance.json": "a402b1fd007fa000848728a45960345803259a0f7d473f4453c79a1246b1ec1b",
+      "recipe.md": "caacc9717f3100d672c33e1851c53da8cd52ac2d5490f8ce0ecc4405cb8d8d20",
+      "postflight.json": "208e6e99230a59756685df0258c522a7864e899d651a3eb8bedd18c342fa8a00"
+    }
+  },
+  "identity_negative_results": "PASS deterministic malformed/absent/duplicate IDs, timestamps, ambiguous list, wrong Repository/Work Item/Project/Workflow/revision/digest; no status-based selection",
+  "safe_cancellation_results": {
+    "unit": "same(pid,ticks,boot) accepts owned identity and refuses altered ticks",
+    "os": "Full explicit-stop/timeout/ambiguity cycles signal only the owned synthetic runner; no public cancellation command",
+    "unchanged_functions": [
+      "identity",
+      "same",
+      "supervise",
+      "cleanup_children",
+      "launch"
+    ],
+    "real_cancellation": "NOT_RUN"
+  },
+  "historical_execution_preserved": true,
+  "historical_claim_preserved": true,
+  "historical_worktree_preserved": true,
+  "new_attempt_namespace": "D4-EXECUTE-04: candidate path only; real launch directory/config/claim ABSENT",
+  "permission_configuration_diff": [],
+  "permission_activation_note": "Existing allowed scheduler entrypoint unchanged and still historical. Separate Phase B must explicitly preserve historical bytes then activate exact candidate bytes at that entrypoint. No symlink/wrapper or pattern expansion.",
+  "candidate_manifest_sha256": "832afc041f169ad4091c8ec2f8d292a2e96256fa22f41c827e9b7d11f1e5b5a6",
+  "final_manifest_sha256": null,
+  "prompt_sha256": "89bf9372fc361a5d20f67de4c0d5f44ce2db227217540182ea7735221513ea16",
+  "argv_sha256": "161efc6b16ff923e3066fbbe25b89e915940d29a8170dc457a87a40262337227",
+  "expected_config_sha256": "f620368e9664745a2bb64b3221edcd4f9c4b625bcc3a1980382ea364c908eb44",
+  "authority_validation": "Verified Linear read-back 610262c7 and unique Phase A dispatch 2e97a63a; current executor is forbidden to run Phase B or publish to Linear",
+  "consumed_attempt_rejection": "PASS: historical consumed manifest accepted by isolated unchanged guard, rejected by complementary frozen attempt/consumption checks; no freshness claim attributed to guard",
+  "final_reference_guard_result": "NOT_RUN: real final binding belongs to separate Phase B",
+  "composite_control_results": [
+    {
+      "case": "positive_complement",
+      "result": "PASS_SYNTHETIC_ONLY"
+    },
+    {
+      "case": "consumed_attempt",
+      "expected": "reject",
+      "observed": "attempt or retry consumed",
+      "result": "PASS"
+    },
+    {
+      "case": "retry_used",
+      "expected": "reject",
+      "observed": "attempt or retry consumed",
+      "result": "PASS"
+    },
+    {
+      "case": "obsolete_manifest",
+      "expected": "reject",
+      "observed": "obsolete manifest",
+      "result": "PASS"
+    },
+    {
+      "case": "expired_authority",
+      "expected": "reject",
+      "observed": "authority expired or incompatible",
+      "result": "PASS"
+    },
+    {
+      "case": "incompatible_authority",
+      "expected": "reject",
+      "observed": "authority expired or incompatible",
+      "result": "PASS"
+    },
+    {
+      "case": "duplicate_dispatch",
+      "expected": "reject",
+      "observed": "missing or duplicate dispatch",
+      "result": "PASS"
+    },
+    {
+      "case": "claim_preexists",
+      "expected": "reject",
+      "observed": "claim or namespace already used",
+      "result": "PASS"
+    },
+    {
+      "case": "namespace_used",
+      "expected": "reject",
+      "observed": "claim or namespace already used",
+      "result": "PASS"
+    },
+    {
+      "case": "scheduler_changed",
+      "expected": "reject",
+      "observed": "artifact or permissions diverged: scheduler_sha256",
+      "result": "PASS"
+    },
+    {
+      "case": "prompt_changed",
+      "expected": "reject",
+      "observed": "artifact or permissions diverged: prompt_sha256",
+      "result": "PASS"
+    },
+    {
+      "case": "permissions_changed",
+      "expected": "reject",
+      "observed": "artifact or permissions diverged: argv_sha256",
+      "result": "PASS"
+    },
+    {
+      "case": "config_changed",
+      "expected": "reject",
+      "observed": "artifact or permissions diverged: expected_config_sha256",
+      "result": "PASS"
+    },
+    {
+      "case": "process_budget",
+      "expected": "reject",
+      "observed": "insufficient budget",
+      "result": "PASS"
+    },
+    {
+      "case": "time_budget",
+      "expected": "reject",
+      "observed": "insufficient budget",
+      "result": "PASS"
+    },
+    {
+      "case": "binding_absent",
+      "expected": "reject",
+      "observed": "missing or duplicate dispatch",
+      "result": "PASS"
+    },
+    {
+      "case": "historical_guard_accepts_consumed_but_composite_rejects",
+      "result": "PASS",
+      "guard_alone": "ACCEPTED_REAL_READ_ONLY",
+      "complement": "REJECTED"
+    },
+    {
+      "case": "guard_plus_complement",
+      "result": "PASS_SYNTHETIC_ONLY",
+      "no_launch": true
+    }
+  ],
+  "final_manifest_frozen_at": null,
+  "final_guard_validation_started_at": null,
+  "final_guard_validation_completed_at": null,
+  "readiness_recorded_at": "2026-12-16T20:58:02.352672+00:00",
+  "first_qualification_process_started_at": null,
+  "pre_dispatch_timing_verified": "NOT_APPLICABLE_PHASE_A; no qualification dispatch",
+  "readiness_result": "PREPARATION_VALIDATED_AWAITING_FINAL_BINDING",
+  "historical_consumption": {
+    "processes": 3,
+    "claude": 3,
+    "codex": 0,
+    "seconds": "164.31726124556736"
+  },
+  "current_attempt_consumption": {
+    "processes": 0,
+    "claude": 0,
+    "codex": 0,
+    "seconds": "0"
+  },
+  "cumulative_consumption": {
+    "processes": 3,
+    "claude": 3,
+    "codex": 0,
+    "seconds": "164.31726124556736"
+  },
+  "remaining_numeric_budget": {
+    "processes": 5,
+    "claude": 2,
+    "codex": 3,
+    "seconds": "1500"
+  },
+  "remaining_execution_authority": "NONE in this engineering run. Human option A exists; separate Maestro Phase B dispatch and final binding are still required. No subsequent retry.",
+  "execution_id": null,
+  "runtime_processes": [],
+  "engineering_processes": "One existing Codex engineering executor; no subagents or extra AI supervisor. Claude auth status/Codex login status diagnostics only, no inference. Engineering inference is outside qualification ledger; duration not measured here.",
+  "attempts": [],
+  "correlation_result": "PASS_SYNTHETIC_ONLY; REAL_NOT_RUN",
+  "detailed_identity_result": "PASS_SYNTHETIC_ONLY; REAL_NOT_RUN",
+  "proof_results": {
+    "native_initiation": "NOT_RUN_PHASE_A",
+    "writer_a": "NOT_RUN_PHASE_A",
+    "writer_b": "NOT_RUN_PHASE_A",
+    "reviewer": "NOT_RUN_PHASE_A",
+    "native_inspector": "NOT_RUN_PHASE_A",
+    "authenticated_messages": "NOT_RUN_PHASE_A",
+    "commits": "NOT_RUN_PHASE_A",
+    "integration": "NOT_RUN_PHASE_A",
+    "delivery": "NOT_RUN_PHASE_A"
+  },
+  "authenticated_messages": [],
+  "local_commits": [],
+  "integration_result": "NOT_RUN",
+  "source_scope_result": "NOT_RUN; no multi-repository/Q6/V9 promotion",
+  "observability_limitations": [
+    "Public list is a Project-scoped projection, not detailed identity.",
+    "Synthetic tests are not real Runtime qualification or a vendor matcher proof.",
+    "Snapshots and scoped process inspection do not prove universal absence of transient/external effects.",
+    "Final dispatch, artifact activation, final guard and ordered pre-inference timestamps remain unperformed."
+  ],
+  "snapshots_before": {
+    "head": "9f97115079c624185264633eaab53de01c1e8802",
+    "remote_sha": "9f97115079c624185264633eaab53de01c1e8802",
+    "fixture_head": "d42a34097e3bb8f019441d2d66ecf317ed962c54",
+    "executions": 2,
+    "historical_execution_status": "cancelled",
+    "historical_execution_revision": 5,
+    "runtime_bindings_revision": 2,
+    "pr_state": "OPEN_DRAFT"
+  },
+  "snapshots_after": {
+    "execution_inventory_unchanged": true,
+    "historical_execution_status": "cancelled",
+    "historical_execution_revision": 5,
+    "historical_files_sha256_unchanged": true,
+    "fixture_refs_worktrees_head_status_remotes_unchanged": true,
+    "real_namespace_absent": true,
+    "scheduler_effective_unchanged": true
+  },
+  "cleanup": "Synthetic artifacts retained; owned processes reaped; orphan synthetic case truthfully clean=false because a remnant was detected then reaped. Historical scheduler.clean=false preserved. No cleanup of history.",
+  "technical_decisions": [
+    {
+      "decision": "Use explicit list projection plus detailed confirmation",
+      "alternatives": [
+        "Remove Project expected identity",
+        "Enrich list stubs with fabricated projectId"
+      ],
+      "reason": "Matches release contract without weakening identity"
+    },
+    {
+      "decision": "Freeze Execution snapshot digest separately from authoring digest",
+      "reason": "Release uses distinct deterministic digests; preserved snapshot recomputed and frozen Work Item content compared read-only"
+    },
+    {
+      "decision": "Keep entrypoint and operator argv unchanged; activation deferred",
+      "reason": "Avoid permission expansion and preserve historical effective scheduler"
+    },
+    {
+      "decision": "Keep final references/timestamps null",
+      "reason": "No Phase B dispatch or inference in this run"
+    }
+  ],
+  "deferred_findings": [
+    "Native general permission matcher remains UNVERIFIED; attempt 03 Edit result remains PASS_SCOPED_CONFIG_WRITE_AND_SCHEDULER_LAUNCH and initiation PARTIAL.",
+    "Freshness belongs to Maestro complementary control; the unchanged guard alone accepts a consumed historical config."
+  ],
+  "remaining_work": [
+    "Maestro review, explicit exact-byte activation and final real dispatch binding",
+    "Run final guard plus complementary controls and timestamps before any inference",
+    "Separate Phase B qualification within authorized envelope",
+    "D3-C T14/P-AC7 historical FAIL deferred; D5 T11 human review pending; D6 delivery/acceptance not granted"
+  ],
+  "pr_url": "https://github.com/rgomids/axiom/pull/407",
+  "backend_recommendation": "NO_GO",
+  "human_acceptance": "NOT_GRANTED",
+  "next_gate": "PREPARATION_VALIDATED_AWAITING_FINAL_BINDING",
+  "linear_published": false,
+  "matrix_47": "UNCHANGED",
+  "design": "NOT_APPLICABLE",
+  "review": {
+    "method": "Executor self-review: axiom-review and ponytail-review; no subagents",
+    "expected_load": "One bounded launch supervised locally",
+    "findings": "No blocking candidate finding after scoped fixes; real activation remains gated"
+  },
+  "publication_receipt": "Final commit, remote read-back and CI observations are recorded in the private completion receipt returned to Maestro after push."
+}

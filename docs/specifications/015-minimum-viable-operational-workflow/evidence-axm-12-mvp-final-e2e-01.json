@@ -1,0 +1,1286 @@
+{
+  "attempt": "MVP-FINAL-E2E-01",
+  "outcome": "PARTIAL",
+  "recommendation": "NO_GO",
+  "source_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+  "version": "0.25.0",
+  "binary_sha256": "19eb8a14e452937c212d1940152128cf0b9342dd7c6a13ead6d3d3bb1f23c4c4",
+  "branch": "docs/axm-12-mvp-final-e2e",
+  "base": "main",
+  "criterion_matrix": [
+    {
+      "criterion": "T01",
+      "status": "UNVERIFIED",
+      "nature": "real installed + historical",
+      "observation": "Current Project/bindings valid/ready; new bootstrap creation retained from 5cd783bd history, not rerun."
+    },
+    {
+      "criterion": "T02",
+      "status": "BLOCKED",
+      "nature": "real diagnostic",
+      "observation": "Codex subscription observed; Claude not_logged_in. New effective attempt tuple/inference absent."
+    },
+    {
+      "criterion": "T03",
+      "status": "PASS",
+      "nature": "real installed + Provider read",
+      "observation": "Existing library#1 and cli#1 loaded through Axiom; GitHub read-back and hashes retained. No create-path claim."
+    },
+    {
+      "criterion": "T04",
+      "status": "NOT_RUN",
+      "nature": "historical only",
+      "observation": "Historical default-sdd results preserved; current default full outcome requires inference outside battery 03."
+    },
+    {
+      "criterion": "T05",
+      "status": "BLOCKED",
+      "nature": "real configuration; no inference",
+      "observation": "ubuntu-t12 r1 valid, DAG ceiling 2, library/cli roots then reviewer join. Real overlap/Q→A absent."
+    },
+    {
+      "criterion": "T06",
+      "status": "BLOCKED",
+      "nature": "real configuration; no inference",
+      "observation": "Two bound repositories; zero new Executions/outcomes, no inferred integration."
+    },
+    {
+      "criterion": "T07",
+      "status": "UNVERIFIED",
+      "nature": "synthetic + historical",
+      "observation": "Exact r1 unchanged; current r1/r2 pending-Execution/restart journey NOT_RUN."
+    },
+    {
+      "criterion": "T08",
+      "status": "NOT_RUN",
+      "nature": "historical only",
+      "observation": "No fresh authenticated native Codex and Claude conversational initiations in this attempt."
+    },
+    {
+      "criterion": "T09",
+      "status": "UNVERIFIED",
+      "nature": "real reads + synthetic checks",
+      "observation": "Installed help/status/docs/man and source checks observed; no new attempt artifacts/diffs."
+    },
+    {
+      "criterion": "T10",
+      "status": "UNVERIFIED",
+      "nature": "real refusal + synthetic checks",
+      "observation": "Two authority_required refusals with empty Execution lists; real fault/cancel/retry/abandon suite not run."
+    },
+    {
+      "criterion": "T11",
+      "status": "BLOCKED",
+      "nature": "historical human gate",
+      "observation": "d96fa903-a44e-4dc2-a5a5-a956a6c7d80d still requires actual human result decision; no approval inferred."
+    },
+    {
+      "criterion": "T12",
+      "status": "BLOCKED",
+      "nature": "real snapshots; no delivery",
+      "observation": "Battery 03 not launched; no new exact delivery request/authorization. Historical fixture PRs remain historical."
+    },
+    {
+      "criterion": "T13",
+      "status": "BLOCKED",
+      "nature": "synthetic + real negatives",
+      "observation": "Current deterministic safety coverage/release CI below; no claim of subprocess confinement or full operational qualification. Reproduced scanner findings require private security triage; no public vulnerability details."
+    },
+    {
+      "criterion": "T14",
+      "status": "FAIL",
+      "nature": "deterministic source measurement",
+      "observation": "334→328 production .go paths, net −6 versus required −15. Historical FAIL not waived."
+    },
+    {
+      "criterion": "T15",
+      "status": "BLOCKED",
+      "nature": "Evidence/human gate",
+      "observation": "This packet recommends NO-GO; independent review and explicit MVP acceptance absent."
+    },
+    {
+      "criterion": "P-AC1",
+      "status": "UNVERIFIED",
+      "nature": "real configuration + synthetic",
+      "observation": "Current configuration/one-run interface; default real dispatch and full removal acceptance not established."
+    },
+    {
+      "criterion": "P-AC2",
+      "status": "NOT_RUN",
+      "nature": "historical + synthetic",
+      "observation": "No new real single-agent outcome or recovery; unit/fault checks do not substitute."
+    },
+    {
+      "criterion": "P-AC3",
+      "status": "BLOCKED",
+      "nature": "synthetic + historical",
+      "observation": "Current real cross-Runtime Q→A and same-repository integration not demonstrated; battery 03 alone would not prove same-repo integration."
+    },
+    {
+      "criterion": "P-AC4",
+      "status": "BLOCKED",
+      "nature": "real configuration",
+      "observation": "Two available repositories, no new Execution-scoped outcomes."
+    },
+    {
+      "criterion": "P-AC5",
+      "status": "BLOCKED",
+      "nature": "synthetic + real negatives",
+      "observation": "Current test/CI evidence is bounded; real cancellation/uncertain-effect and native gaps retained. Reproduced scanner findings require private security triage; no public vulnerability details."
+    },
+    {
+      "criterion": "P-AC6",
+      "status": "BLOCKED",
+      "nature": "historical + human/effect gates",
+      "observation": "T11 review/rework and exact new-Execution delivery remain pending."
+    },
+    {
+      "criterion": "P-AC7",
+      "status": "FAIL",
+      "nature": "deterministic source measurement",
+      "observation": "Current production-file reduction misses approved Plan target; other historical deletion measures retained at own revisions."
+    },
+    {
+      "criterion": "R-1",
+      "status": "UNVERIFIED",
+      "nature": "deterministic + CI",
+      "observation": "Technical coverage below; full install/upgrade/planner/skills surface not all requalified at current artifact."
+    },
+    {
+      "criterion": "R-2",
+      "status": "BLOCKED",
+      "nature": "native conversational proof absent",
+      "observation": "No fresh subscription-authenticated Claude session; metadata/CLI alone insufficient."
+    },
+    {
+      "criterion": "R-3",
+      "status": "BLOCKED",
+      "nature": "human acceptance absent",
+      "observation": "T11/T12/T14/Q6 and full real journey unresolved; release/CI not acceptance."
+    },
+    {
+      "criterion": "K1",
+      "status": "UNVERIFIED",
+      "nature": "real installation + CI",
+      "observation": "Private Ubuntu arm64 exact release install/reinstall/docs/man observed; complete first-run/upgrade/native matrix not proved."
+    },
+    {
+      "criterion": "K2",
+      "status": "UNVERIFIED",
+      "nature": "real installed reads",
+      "observation": "Identity, repositories, Provider links, context readiness inspected; full maintainable Project-resource lifecycle not rerun."
+    },
+    {
+      "criterion": "K3",
+      "status": "UNVERIFIED",
+      "nature": "real installed configuration",
+      "observation": "Selected immutable custom revision validated; default journey and current authoring/edit cycle not rerun."
+    },
+    {
+      "criterion": "K4",
+      "status": "UNVERIFIED",
+      "nature": "real definition + synthetic",
+      "observation": "Stage/agent fields/topology/ceiling observed; not every configurable control exercised with real Runtimes."
+    },
+    {
+      "criterion": "K5",
+      "status": "UNVERIFIED",
+      "nature": "synthetic + historical",
+      "observation": "Binding/codec/concurrency checks available; current real r1/r2 restart preservation absent. Legacy resumes excluded by ADR-0037 cutover."
+    },
+    {
+      "criterion": "K6",
+      "status": "BLOCKED",
+      "nature": "real Work Item read",
+      "observation": "Targets resolved; dual native Runtime initiation absent."
+    },
+    {
+      "criterion": "K7",
+      "status": "BLOCKED",
+      "nature": "real auth diagnostic",
+      "observation": "Claude not_logged_in, Codex inference unproven; no hidden API prerequisite or fallback used."
+    },
+    {
+      "criterion": "K8",
+      "status": "BLOCKED",
+      "nature": "synthetic + historical",
+      "observation": "New dependency-safe real collaboration, messages/artifacts/progress not observed."
+    },
+    {
+      "criterion": "K9",
+      "status": "UNVERIFIED",
+      "nature": "real help/JSON/man",
+      "observation": "Current inspection surfaces verified in bounded reads; no new Execution frontier/attempt trace."
+    },
+    {
+      "criterion": "K10",
+      "status": "BLOCKED",
+      "nature": "no new delivery",
+      "observation": "No new integrated outcome or exact delivery grant; old PRs not attributed."
+    },
+    {
+      "criterion": "K11",
+      "status": "BLOCKED",
+      "nature": "human gate",
+      "observation": "Historical rejection/rework Evidence preserved; pending T11 decision is not supplied by executor."
+    },
+    {
+      "criterion": "K12",
+      "status": "BLOCKED",
+      "nature": "aggregate",
+      "observation": "Current-head functional journey incomplete and acceptance gaps remain."
+    },
+    {
+      "criterion": "Q6",
+      "status": "BLOCKED",
+      "nature": "real OS controls; no native Runtime proof",
+      "observation": "V8 succeeds in bounded Linux namespace; separate fresh Codex/Claude V9, A/B and independent review absent."
+    },
+    {
+      "criterion": "V1",
+      "status": "UNVERIFIED",
+      "nature": "synthetic + installed reads",
+      "observation": "Offline corpus/link/hash checks and exact-release installed inventory; complete native parity/exclusions matrix not proved."
+    },
+    {
+      "criterion": "V2",
+      "status": "UNVERIFIED",
+      "nature": "synthetic + installed reads",
+      "observation": "Mismatch reported truthfully for global skills; all A/B/PATH/surviving-process native cases not repeated."
+    },
+    {
+      "criterion": "V3",
+      "status": "UNVERIFIED",
+      "nature": "real install/reinstall + synthetic",
+      "observation": "Exact release clean install and unchanged reinstall; pinned v1 installer unavailable, historical variants not all qualified."
+    },
+    {
+      "criterion": "V4",
+      "status": "UNVERIFIED",
+      "nature": "synthetic",
+      "observation": "Repository installer fault/concurrency coverage; full native process-interruption matrix not separately demonstrated."
+    },
+    {
+      "criterion": "V5",
+      "status": "UNVERIFIED",
+      "nature": "synthetic + CI",
+      "observation": "Exact-source CI upgrade journeys successful; complete independent A-return shared-state/docs/skills/man criteria not established here."
+    },
+    {
+      "criterion": "V6",
+      "status": "UNVERIFIED",
+      "nature": "synthetic + artifact validation",
+      "observation": "Archive integrity and documentary tamper refusals; full native ACL/swap/sentinel matrix not performed."
+    },
+    {
+      "criterion": "V7",
+      "status": "UNVERIFIED",
+      "nature": "real man reader",
+      "observation": "man -w selected exact installed page and man axiom rendered version/source; crossed A/B and every mapped reader case absent."
+    },
+    {
+      "criterion": "V8",
+      "status": "PASS",
+      "nature": "real OS-observed, no Runtime",
+      "observation": "Linux arm64 release install in network namespace, clean HOME/CWD with spaces, no checkout/home mount; all 26 content files read/hashed and links closed. External strace positive/negative/descendant controls observed."
+    },
+    {
+      "criterion": "V9",
+      "status": "BLOCKED",
+      "nature": "native Runtime proof absent",
+      "observation": "No fresh native sessions, retrieval controls or A/B mismatch matrix under a separately granted inference envelope."
+    }
+  ],
+  "checks": [
+    {
+      "command": "go build ./...",
+      "exit_code": 0,
+      "source_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "log": "build.log",
+      "duration_seconds": null,
+      "duration_note": "Exit observed from tool completion; exact elapsed time not collected for this direct shell check."
+    },
+    {
+      "command": "./scripts/test-docs-offline.sh",
+      "exit_code": 0,
+      "source_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "log": "docs-offline.log",
+      "duration_seconds": null,
+      "duration_note": "Exit observed from tool completion; exact elapsed time not collected for this direct shell check."
+    },
+    {
+      "command": "./scripts/check-go-quality.sh format",
+      "exit_code": 0,
+      "source_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "log": "format.log",
+      "duration_seconds": null,
+      "duration_note": "Exit observed from tool completion; exact elapsed time not collected for this direct shell check."
+    },
+    {
+      "command": "go test -count=1 ./...",
+      "exit_code": 0,
+      "source_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "log": "go-test.log",
+      "duration_seconds": null,
+      "duration_note": "Tool completion observed; exact wall elapsed not collected."
+    },
+    {
+      "command": "go vet ./...",
+      "exit_code": 0,
+      "source_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "log": "go-vet.log",
+      "duration_seconds": null,
+      "duration_note": "Exit observed from tool completion; exact elapsed time not collected for this direct shell check."
+    },
+    {
+      "command": "go mod verify",
+      "exit_code": 0,
+      "source_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "log": "mod-verify.log",
+      "duration_seconds": null,
+      "duration_note": "Exit observed from tool completion; exact elapsed time not collected for this direct shell check."
+    },
+    {
+      "command": "CGO_ENABLED=1 go test -race -count=1 ./...",
+      "exit_code": 1,
+      "source_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "log": "race-cgo.log",
+      "duration_seconds": null,
+      "duration_note": "Exit observed from tool completion; exact elapsed time not collected for this direct shell check."
+    },
+    {
+      "command": "go test -race -count=1 ./...",
+      "exit_code": 2,
+      "source_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "log": "race.log",
+      "duration_seconds": null,
+      "duration_note": "Exit observed from tool completion; exact elapsed time not collected for this direct shell check."
+    },
+    {
+      "command": "PATH=/home/grokbot/go/bin:$PATH ./scripts/check-go-quality.sh staticcheck",
+      "exit_code": 1,
+      "source_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "log": "staticcheck-existing.log",
+      "duration_seconds": null,
+      "duration_note": "Exit observed from tool completion; exact elapsed time not collected for this direct shell check."
+    },
+    {
+      "command": "./scripts/check-go-quality.sh staticcheck",
+      "exit_code": 1,
+      "source_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "log": "staticcheck.log",
+      "duration_seconds": null,
+      "duration_note": "Exit observed from tool completion; exact elapsed time not collected for this direct shell check."
+    },
+    {
+      "command": "./scripts/check-go-quality.sh tidy",
+      "exit_code": 0,
+      "source_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "log": "tidy.log",
+      "duration_seconds": null,
+      "duration_note": "Exit observed from tool completion; exact elapsed time not collected for this direct shell check."
+    },
+    {
+      "command": "./scripts/validate-repository.sh .",
+      "exit_code": 0,
+      "source_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "log": "validate-repository.log",
+      "duration_seconds": null,
+      "duration_note": "Exit observed from tool completion; exact elapsed time not collected for this direct shell check."
+    }
+  ],
+  "public_cli_receipts": {
+    "version": {
+      "command": [
+        "/home/grokbot/axiom-e2e/axm-12/ubuntu-20261121-t12/install-v0250/bin/axiom",
+        "version"
+      ],
+      "exit_code": 0,
+      "start": 1797262494.3516886,
+      "duration": 0.30386972427368164
+    },
+    "install-replay": {
+      "command": [
+        "sh",
+        "scripts/install.sh",
+        "--version",
+        "v0.25.0",
+        "--bin-dir",
+        "/home/grokbot/axiom-e2e/axm-12/ubuntu-20261121-t12/install-v0250/bin",
+        "--receipt-dir",
+        "/home/grokbot/axiom-e2e/axm-12/ubuntu-20261121-t12/install-v0250/receipts"
+      ],
+      "exit_code": 0,
+      "start": 1797262743.0648232,
+      "duration": 60.98249316215515
+    },
+    "project": {
+      "command": [
+        "/home/grokbot/axiom-e2e/axm-12/ubuntu-20261121-t12/install-v0250/bin/axiom",
+        "--json",
+        "project",
+        "show",
+        "--selector",
+        "470991da-081b-467d-ad97-ad32f9a3a463"
+      ],
+      "exit_code": 0,
+      "start": 1797262513.3551214,
+      "duration": 0.5187504291534424
+    },
+    "workflow": {
+      "command": [
+        "/home/grokbot/axiom-e2e/axm-12/ubuntu-20261121-t12/install-v0250/bin/axiom",
+        "--json",
+        "project",
+        "workflow",
+        "show",
+        "--project",
+        "470991da-081b-467d-ad97-ad32f9a3a463",
+        "--workflow",
+        "ubuntu-t12",
+        "--revision",
+        "1",
+        "--digest",
+        "80b733ae0281f99c4b5f6714db078952580242dbd7fd6b05e623adb86f550df8"
+      ],
+      "exit_code": 0,
+      "start": 1797262513.874027,
+      "duration": 0.3869199752807617
+    },
+    "workflow-validation": {
+      "command": [
+        "/home/grokbot/axiom-e2e/axm-12/ubuntu-20261121-t12/install-v0250/bin/axiom",
+        "--json",
+        "project",
+        "workflow",
+        "validate",
+        "--project",
+        "470991da-081b-467d-ad97-ad32f9a3a463",
+        "--file",
+        "/home/grokbot/axiom-e2e/axm-12/ubuntu-20261121-t12/evidence/MVP-FINAL-E2E-01/workflow-definition.json"
+      ],
+      "exit_code": 0,
+      "start": 1797262629.5508034,
+      "duration": 0.7081072330474854
+    },
+    "codex-auth": {
+      "command": [
+        "/home/grokbot/axiom-e2e/axm-12/ubuntu-20261121-t12/install-v0250/bin/axiom",
+        "--json",
+        "runtime",
+        "codex",
+        "auth"
+      ],
+      "exit_code": 0,
+      "start": 1797262514.4495337,
+      "duration": 7.008284330368042
+    },
+    "claude-auth": {
+      "command": [
+        "/home/grokbot/axiom-e2e/axm-12/ubuntu-20261121-t12/install-v0250/bin/axiom",
+        "--json",
+        "runtime",
+        "claude",
+        "auth"
+      ],
+      "exit_code": 1,
+      "start": 1797262521.457949,
+      "duration": 12.895586967468262
+    },
+    "docs": {
+      "command": [
+        "/home/grokbot/axiom-e2e/axm-12/ubuntu-20261121-t12/install-v0250/bin/axiom",
+        "--json",
+        "docs",
+        "inspect"
+      ],
+      "exit_code": 0,
+      "start": 1797262630.2590892,
+      "duration": 1.0033791065216064
+    },
+    "negative-no-authority": {
+      "command": [
+        "/home/grokbot/axiom-e2e/axm-12/ubuntu-20261121-t12/install-v0250/bin/axiom",
+        "--json",
+        "workflow",
+        "run",
+        "--project",
+        "470991da-081b-467d-ad97-ad32f9a3a463",
+        "--repository",
+        "library",
+        "--work-item",
+        "github:rgomids/axiom-e2e-library#1"
+      ],
+      "exit_code": 1,
+      "start": 1797262656.7791052,
+      "duration": 0.6860778331756592
+    },
+    "negative-unknown-agent": {
+      "command": [
+        "/home/grokbot/axiom-e2e/axm-12/ubuntu-20261121-t12/install-v0250/bin/axiom",
+        "--json",
+        "workflow",
+        "run",
+        "--project",
+        "470991da-081b-467d-ad97-ad32f9a3a463",
+        "--repository",
+        "library",
+        "--work-item",
+        "github:rgomids/axiom-e2e-library#1",
+        "--select",
+        "build.not-an-agent.model=gpt-6.1-sol"
+      ],
+      "exit_code": 1,
+      "start": 1797262656.032894,
+      "duration": 0.7460622787475586
+    },
+    "executions-before": {
+      "command": [
+        "/home/grokbot/axiom-e2e/axm-12/ubuntu-20261121-t12/install-v0250/bin/axiom",
+        "--json",
+        "workflow",
+        "list",
+        "--project",
+        "470991da-081b-467d-ad97-ad32f9a3a463"
+      ],
+      "exit_code": 0,
+      "start": 1797262497.044144,
+      "duration": 0.2331526279449463
+    },
+    "executions-final": {
+      "command": [
+        "/home/grokbot/axiom-e2e/axm-12/ubuntu-20261121-t12/install-v0250/bin/axiom",
+        "--json",
+        "workflow",
+        "list",
+        "--project",
+        "470991da-081b-467d-ad97-ad32f9a3a463"
+      ],
+      "exit_code": 0,
+      "start": 1797263204.3247366,
+      "duration": 0.048248291015625
+    },
+    "man-selected": {
+      "command": [
+        "man",
+        "-w",
+        "axiom"
+      ],
+      "exit_code": 0,
+      "start": 1797262979.959534,
+      "duration": 0.016747713088989258
+    },
+    "man-render": {
+      "command": [
+        "man",
+        "axiom"
+      ],
+      "exit_code": 0,
+      "start": 1797262979.9765186,
+      "duration": 0.36866188049316406
+    },
+    "v8-os-isolation": {
+      "command": [
+        "strace",
+        "-f",
+        "-e",
+        "trace=%file,%network",
+        "-o",
+        "/home/grokbot/axiom-e2e/axm-12/ubuntu-20261121-t12/evidence/MVP-FINAL-E2E-01/v8-access.private.log",
+        "bwrap",
+        "--unshare-net",
+        "--unshare-pid",
+        "--die-with-parent",
+        "--ro-bind",
+        "/usr",
+        "/usr",
+        "--symlink",
+        "usr/bin",
+        "/bin",
+        "--symlink",
+        "usr/lib",
+        "/lib",
+        "--proc",
+        "/proc",
+        "--dev",
+        "/dev",
+        "--tmpfs",
+        "/tmp",
+        "--dir",
+        "/home/qualification",
+        "--clearenv",
+        "--setenv",
+        "HOME",
+        "/home/qualification",
+        "--setenv",
+        "PATH",
+        "/usr/bin:/bin",
+        "--chdir",
+        "/tmp",
+        "--ro-bind",
+        "/home/grokbot/axiom-e2e/axm-12/ubuntu-20261121-t12/install-v0250/bin",
+        "/home/grokbot/axiom-e2e/axm-12/ubuntu-20261121-t12/install-v0250/bin",
+        "/home/grokbot/axiom-e2e/axm-12/ubuntu-20261121-t12/install-v0250/bin/axiom",
+        "--json",
+        "docs",
+        "inspect"
+      ],
+      "exit_code": 0,
+      "start": 1797262860.160129,
+      "duration": 1.9851746559143066
+    },
+    "v8-clean-install": {
+      "command": [
+        "strace",
+        "-f",
+        "-e",
+        "trace=%file,%network",
+        "-o",
+        "/home/grokbot/axiom-e2e/axm-12/ubuntu-20261121-t12/evidence/MVP-FINAL-E2E-01/v8-clean-access.private.log",
+        "bwrap",
+        "--unshare-net",
+        "--unshare-pid",
+        "--die-with-parent",
+        "--ro-bind",
+        "/usr",
+        "/usr",
+        "--symlink",
+        "usr/bin",
+        "/bin",
+        "--symlink",
+        "usr/lib",
+        "/lib",
+        "--proc",
+        "/proc",
+        "--dev",
+        "/dev",
+        "--tmpfs",
+        "/tmp",
+        "--dir",
+        "/home/qualification",
+        "--clearenv",
+        "--setenv",
+        "HOME",
+        "/home/qualification",
+        "--setenv",
+        "PATH",
+        "/usr/bin:/bin",
+        "--setenv",
+        "LC_ALL",
+        "C",
+        "--chdir",
+        "/tmp",
+        "--ro-bind",
+        "/home/grokbot/axiom-e2e/axm-12/ubuntu-20261121-t12/evidence/MVP-FINAL-E2E-01/v8-inputs",
+        "/inputs",
+        "/usr/bin/python3",
+        "/inputs/check.py"
+      ],
+      "exit_code": 127,
+      "start": 1797262938.7580462,
+      "duration": 1.4783639907836914
+    },
+    "v8-clean-install-r2": {
+      "command": [
+        "strace",
+        "-f",
+        "-e",
+        "trace=%file,%network",
+        "-o",
+        "/home/grokbot/axiom-e2e/axm-12/ubuntu-20261121-t12/evidence/MVP-FINAL-E2E-01/v8-clean-access-r2.private.log",
+        "bwrap",
+        "--unshare-net",
+        "--unshare-pid",
+        "--die-with-parent",
+        "--ro-bind",
+        "/usr",
+        "/usr",
+        "--symlink",
+        "usr/bin",
+        "/bin",
+        "--symlink",
+        "usr/lib",
+        "/lib",
+        "--ro-bind",
+        "/etc/alternatives",
+        "/etc/alternatives",
+        "--proc",
+        "/proc",
+        "--dev",
+        "/dev",
+        "--tmpfs",
+        "/tmp",
+        "--dir",
+        "/home/qualification",
+        "--clearenv",
+        "--setenv",
+        "HOME",
+        "/home/qualification",
+        "--setenv",
+        "PATH",
+        "/usr/bin:/bin",
+        "--setenv",
+        "LC_ALL",
+        "C",
+        "--chdir",
+        "/tmp",
+        "--ro-bind",
+        "/home/grokbot/axiom-e2e/axm-12/ubuntu-20261121-t12/evidence/MVP-FINAL-E2E-01/v8-inputs",
+        "/inputs",
+        "/usr/bin/python3",
+        "/inputs/check.py"
+      ],
+      "exit_code": 0,
+      "start": 1797262959.9723568,
+      "duration": 100.75874519348145
+    }
+  },
+  "runtime_auth": {
+    "codex": {
+      "runtimeId": "codex",
+      "status": "subscription_observed",
+      "method": "chatgpt",
+      "version": "0.165.0",
+      "executableDigest": "e8f860b11a418eaaca801ddb58d26706d8d72f99f08fde339504a9816f6ebc0b",
+      "evidenceKind": "local_observation",
+      "usability": "unproven_until_real_dispatch",
+      "revalidation": "diagnostic_only"
+    },
+    "claude": {
+      "runtimeId": "claude",
+      "status": "unavailable",
+      "reason": "not_logged_in",
+      "method": "none",
+      "version": "2.1.312",
+      "executableDigest": "e9114297803643c2435d2e956429f117807fcff55d9fd19155f9f7cf6a2192f0",
+      "evidenceKind": "local_observation",
+      "usability": "unproven_until_real_dispatch",
+      "revalidation": "diagnostic_only"
+    }
+  },
+  "inference": {
+    "execution_ids": [],
+    "processes": 0,
+    "process_seconds": 0,
+    "attempts": 0,
+    "retry": false,
+    "fallback": false,
+    "subagents": false,
+    "remaining_original_grant_processes": 3,
+    "cost_currency": "NOT_OBSERVABLE",
+    "status": "BLOCKED_NOT_LOGGED_IN"
+  },
+  "snapshots": {
+    "comparisons": [
+      {
+        "repository": "library",
+        "surface": "head",
+        "equal": true,
+        "before_sha256": "483852af05af2a8c86379f9227337467b956bc2eada8f048bdd620e354c25eca",
+        "after_sha256": "483852af05af2a8c86379f9227337467b956bc2eada8f048bdd620e354c25eca"
+      },
+      {
+        "repository": "library",
+        "surface": "status",
+        "equal": true,
+        "before_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "after_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "repository": "library",
+        "surface": "refs",
+        "equal": true,
+        "before_sha256": "9a79d0e34a6b70afef38f73b3e630106d25032beda7c12f677ecc3521b49f995",
+        "after_sha256": "9a79d0e34a6b70afef38f73b3e630106d25032beda7c12f677ecc3521b49f995"
+      },
+      {
+        "repository": "library",
+        "surface": "remote-refs",
+        "equal": true,
+        "before_sha256": "26b29140d56121e6a8023ea9fab507b86e7ad45a2ed8450dad7098c7a4f58f15",
+        "after_sha256": "26b29140d56121e6a8023ea9fab507b86e7ad45a2ed8450dad7098c7a4f58f15"
+      },
+      {
+        "repository": "library",
+        "surface": "prs",
+        "equal": true,
+        "before_sha256": "e159002da9cf666804001d13015f3424d6455fdf790376b84163b9c44912a627",
+        "after_sha256": "e159002da9cf666804001d13015f3424d6455fdf790376b84163b9c44912a627"
+      },
+      {
+        "repository": "library",
+        "surface": "events",
+        "equal": true,
+        "before_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "after_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      },
+      {
+        "repository": "cli",
+        "surface": "head",
+        "equal": true,
+        "before_sha256": "a0870f48596528e6d35f2523f26d0ea88f44e647ee827e53ec5d25d5376b01b1",
+        "after_sha256": "a0870f48596528e6d35f2523f26d0ea88f44e647ee827e53ec5d25d5376b01b1"
+      },
+      {
+        "repository": "cli",
+        "surface": "status",
+        "equal": true,
+        "before_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "after_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "repository": "cli",
+        "surface": "refs",
+        "equal": true,
+        "before_sha256": "ca1f5296f250887f9d1f7072d782a45495d6d69cda1313c78460f66223ab143a",
+        "after_sha256": "ca1f5296f250887f9d1f7072d782a45495d6d69cda1313c78460f66223ab143a"
+      },
+      {
+        "repository": "cli",
+        "surface": "remote-refs",
+        "equal": true,
+        "before_sha256": "83a51103373312a3f42a171f2f9492813414b5340df6c1f86fcad98febc01bd2",
+        "after_sha256": "83a51103373312a3f42a171f2f9492813414b5340df6c1f86fcad98febc01bd2"
+      },
+      {
+        "repository": "cli",
+        "surface": "prs",
+        "equal": true,
+        "before_sha256": "3fc18532c55faceb2cf70fee55cab3e09f4b07e809aa84403ddf42a3e1b32d9b",
+        "after_sha256": "3fc18532c55faceb2cf70fee55cab3e09f4b07e809aa84403ddf42a3e1b32d9b"
+      },
+      {
+        "repository": "cli",
+        "surface": "events",
+        "equal": true,
+        "before_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "after_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      }
+    ],
+    "limit": "Observed snapshots only; no proof of absence of transient writes."
+  },
+  "simplification": {
+    "0a65d9a90e907fe1904241a82878e0196418e351": {
+      "production_files": 334,
+      "method": "all .go excluding *_test.go throughout tree; paths from git ls-tree -r --name-only"
+    },
+    "089f0f9159af9200d56a83d9eeab7ab42e188995": {
+      "production_files": 328,
+      "method": "all .go excluding *_test.go throughout tree; paths from git ls-tree -r --name-only"
+    },
+    "delta_files": -6,
+    "target_max_delta_files": -15,
+    "status": "FAIL"
+  },
+  "v8": {
+    "result": {
+      "case": "V8-linux-arm64",
+      "version": "0.25.0",
+      "binary_sha256": "19eb8a14e452937c212d1940152128cf0b9342dd7c6a13ead6d3d3bb1f23c4c4",
+      "source_commit": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "installed_files_read": [
+        {
+          "path": "docs/man/man1/axiom-artifact.1",
+          "sha256": "b9c9fba6fe73567026028164ccdf5d7a0a3395b9ca0b47f3b82cb2cc475b5566",
+          "bytes": 3118
+        },
+        {
+          "path": "docs/man/man1/axiom-compatibility.1",
+          "sha256": "b611963ac37f40300c78062bff82e503e8f00b62e993918dbcf83bf848ee1b56",
+          "bytes": 4028
+        },
+        {
+          "path": "docs/man/man1/axiom-docs.1",
+          "sha256": "fd4dd03b2dea6ce46c32abe3556dc018764e9324a101861d4ef857c8c79e0d6e",
+          "bytes": 1293
+        },
+        {
+          "path": "docs/man/man1/axiom-first-run.1",
+          "sha256": "edafc9ff8bf4b44b0105050b339dadc5b0e49d2fca4aad747789504bbd0073db",
+          "bytes": 706
+        },
+        {
+          "path": "docs/man/man1/axiom-integration.1",
+          "sha256": "fc88731c40ebadabb0084f33a07a76dbfb52c4282d3eabca02307191139a43b0",
+          "bytes": 8085
+        },
+        {
+          "path": "docs/man/man1/axiom-project.1",
+          "sha256": "50e22b5a893633f0c6825a107de27bac70e2156a18217836c93c1913c0c12699",
+          "bytes": 43105
+        },
+        {
+          "path": "docs/man/man1/axiom-recovery.1",
+          "sha256": "50c963e6fad76cbcdd82cb06769ecda8bb17ae5fd541e3890f563cf55bee6996",
+          "bytes": 2340
+        },
+        {
+          "path": "docs/man/man1/axiom-runtime-binding.1",
+          "sha256": "92740a16a0ec2133ed819e594f2eaa167ac51c4334925daeeb2a7f359b8a0b27",
+          "bytes": 16285
+        },
+        {
+          "path": "docs/man/man1/axiom-runtime-profile.1",
+          "sha256": "9ec3276d2f10b628e5d2f7a50837fcf071966841d23aefda7f44906c611831ff",
+          "bytes": 18583
+        },
+        {
+          "path": "docs/man/man1/axiom-runtime.1",
+          "sha256": "6fd17354d09688074b4af0e5df5c73ba3560f151d811ff3e4e4ee272c26cc81a",
+          "bytes": 5766
+        },
+        {
+          "path": "docs/man/man1/axiom-skill.1",
+          "sha256": "328b5c355e6db68898320fbff3b5292e7e4f64f101ead6181b0b084d9e49363d",
+          "bytes": 1273
+        },
+        {
+          "path": "docs/man/man1/axiom-upgrade.1",
+          "sha256": "6614796e3901add61aad917b903e491a6748759ef89b57d49312e5ee32a76fe4",
+          "bytes": 2071
+        },
+        {
+          "path": "docs/man/man1/axiom-work-item.1",
+          "sha256": "406a5ed36a2f8975f42a1f7fe0b11c935d52adba0405685245502672209c8155",
+          "bytes": 27984
+        },
+        {
+          "path": "docs/man/man1/axiom-workflow.1",
+          "sha256": "6eacac6fcbaa25fd8b99af4fdc069d686d67c7df41a31f774d14c23e3cdb613b",
+          "bytes": 33070
+        },
+        {
+          "path": "docs/man/man1/axiom.1",
+          "sha256": "9029acd0e4c64cad9a53d378ce422c326ee9884997ff8084bc98d03071621f63",
+          "bytes": 2488
+        },
+        {
+          "path": "docs/text/cli.md",
+          "sha256": "8b4f89243a98316a1b17da190e9ddcc1869c98f8f809a43c9f530b5e916976af",
+          "bytes": 159835
+        },
+        {
+          "path": "docs/text/concepts.md",
+          "sha256": "6054220d4e0743e0409adf9cdb2457d1e866a8ccadf2a2db79a1291c03b0dcfa",
+          "bytes": 1677
+        },
+        {
+          "path": "docs/text/configuration.md",
+          "sha256": "7cacb617069ed21fe1636c0917efec87247c37ccd39ff6e06d9a3d8cc84ed129",
+          "bytes": 1201
+        },
+        {
+          "path": "docs/text/index.md",
+          "sha256": "ecc961ddf4b0d31f699ecb69c397245ea4b6e1152fd26583780d2e5adac963c3",
+          "bytes": 1835
+        },
+        {
+          "path": "docs/text/installation.md",
+          "sha256": "ae1290ec52d33eb31dd900c60f563c56892a9b36196cd365b57834bb6383a68f",
+          "bytes": 3250
+        },
+        {
+          "path": "docs/text/notices.md",
+          "sha256": "f9c914cfcd39188baacb2e8f01fb6a342840753ecf854984d02fb58b10eccf0a",
+          "bytes": 1970
+        },
+        {
+          "path": "docs/text/project.md",
+          "sha256": "51f3111ff15112bc05320530763e7ed5c14ad71486fb3a0e51af07400d8e69e6",
+          "bytes": 3179
+        },
+        {
+          "path": "docs/text/runtime.md",
+          "sha256": "cb06e20087c033203ae13864058ba2ac32848211323a5d551468482cf56668e0",
+          "bytes": 5804
+        },
+        {
+          "path": "docs/text/troubleshooting.md",
+          "sha256": "0db4798d48a5707b923bbcba45885c684ca479a5879186968a9fa26581181dc4",
+          "bytes": 4128
+        },
+        {
+          "path": "docs/text/work-item.md",
+          "sha256": "3a3cf7c1672254e694872dc082161e4cde1e142ffed651797fd101cd7e042a5a",
+          "bytes": 1952
+        },
+        {
+          "path": "docs/text/workflow.md",
+          "sha256": "c6da09121534c532b8ede336dd47ffd427d533d14538ee000fef7bbe23ff9a05",
+          "bytes": 20077
+        }
+      ],
+      "controls": [
+        {
+          "source": "checkout",
+          "denied": true,
+          "errno": "ENOENT"
+        },
+        {
+          "source": "maintainer-config",
+          "denied": true,
+          "errno": "ENOENT"
+        },
+        {
+          "source": "network",
+          "denied": true,
+          "errno": 101
+        }
+      ],
+      "descendant_control_exit": 0,
+      "runtime_processes": 0,
+      "limit": "Linux namespace rehearsal; opaque vendor retrieval and native Runtime Q6/V9 NOT_RUN"
+    },
+    "observer": {
+      "tool": "strace -f -e trace=%file,%network",
+      "version": "strace -- version 6.8",
+      "trace_sha256": "49c69dd660fcefccadedbb4f8308a1e295fb4cfcb4614252791342ac7e3975b6",
+      "trace_bytes": 2747233,
+      "document_openat_successes": 360,
+      "checkout_denied_observations": 2,
+      "maintainer_config_denied_observations": 1,
+      "network_denied_observations": 1,
+      "limitations": "No native Runtime invocation or opaque server retrieval proof; raw trace retained privately."
+    }
+  },
+  "issues": [
+    {
+      "repository": "library",
+      "url": "https://github.com/rgomids/axiom-e2e-library/issues/1",
+      "state": "OPEN",
+      "titleSha256": "af63e1923ef4d126ba45a4f4e866f63178e3d4f0ce387bad3f91caba5cc63752",
+      "bodySha256": "44f365dee35d05a553a7eb3120966406dc7d3a7952dcf80d3d1e8a953bd89fff",
+      "local_readback_exit": 0
+    },
+    {
+      "repository": "cli",
+      "url": "https://github.com/rgomids/axiom-e2e-cli/issues/1",
+      "state": "OPEN",
+      "titleSha256": "deb5e6a6373e229928049a91200c784cc1ea77ac43645135276da95bc77c574a",
+      "bodySha256": "d12d9fdbebc33fb4d22feb5bce3f54ba8d438d2999a08e1a4c511ab7177d9c35",
+      "local_readback_exit": 0
+    }
+  ],
+  "exact_source_native_ci": {
+    "head_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+    "conclusion": "success",
+    "url": "https://github.com/rgomids/axiom/actions/runs/47232110240",
+    "jobs": [
+      {
+        "name": "native-suite / suite (macos)",
+        "conclusion": "success"
+      },
+      {
+        "name": "prepare",
+        "conclusion": "success"
+      },
+      {
+        "name": "native-suite / suite (linux)",
+        "conclusion": "success"
+      },
+      {
+        "name": "native-suite / contracts",
+        "conclusion": "success"
+      },
+      {
+        "name": "smoke-macos",
+        "conclusion": "success"
+      },
+      {
+        "name": "native-acceptance / linux-arm64",
+        "conclusion": "success"
+      },
+      {
+        "name": "native-suite / suite (macos, cmd/lingo)",
+        "conclusion": "success"
+      },
+      {
+        "name": "native-suite / upgrade-journeys (linux)",
+        "conclusion": "success"
+      },
+      {
+        "name": "native-suite / upgrade-journeys (macos)",
+        "conclusion": "success"
+      }
+    ]
+  },
+  "current_source_runs": [
+    {
+      "conclusion": "success",
+      "databaseId": 49313043870,
+      "headSha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "name": "Publish release",
+      "status": "completed",
+      "url": "https://github.com/rgomids/axiom/actions/runs/49313043870"
+    },
+    {
+      "conclusion": "failure",
+      "databaseId": 49156907294,
+      "headSha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "name": "Periodic monitoring",
+      "status": "completed",
+      "url": "https://github.com/rgomids/axiom/actions/runs/49156907294"
+    },
+    {
+      "conclusion": "success",
+      "databaseId": 49156095608,
+      "headSha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "name": "Nightly native suite",
+      "status": "completed",
+      "url": "https://github.com/rgomids/axiom/actions/runs/49156095608"
+    },
+    {
+      "conclusion": "failure",
+      "databaseId": 49024754547,
+      "headSha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "name": "Periodic monitoring",
+      "status": "completed",
+      "url": "https://github.com/rgomids/axiom/actions/runs/49024754547"
+    },
+    {
+      "conclusion": "success",
+      "databaseId": 49023824956,
+      "headSha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "name": "Nightly native suite",
+      "status": "completed",
+      "url": "https://github.com/rgomids/axiom/actions/runs/49023824956"
+    },
+    {
+      "conclusion": "failure",
+      "databaseId": 48885611261,
+      "headSha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "name": "Periodic monitoring",
+      "status": "completed",
+      "url": "https://github.com/rgomids/axiom/actions/runs/48885611261"
+    },
+    {
+      "conclusion": "failure",
+      "databaseId": 48884023373,
+      "headSha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "name": "Nightly native suite",
+      "status": "completed",
+      "url": "https://github.com/rgomids/axiom/actions/runs/48884023373"
+    },
+    {
+      "conclusion": "failure",
+      "databaseId": 48646090451,
+      "headSha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "name": "Periodic monitoring",
+      "status": "completed",
+      "url": "https://github.com/rgomids/axiom/actions/runs/48646090451"
+    },
+    {
+      "conclusion": "failure",
+      "databaseId": 48644574720,
+      "headSha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "name": "Nightly native suite",
+      "status": "completed",
+      "url": "https://github.com/rgomids/axiom/actions/runs/48644574720"
+    },
+    {
+      "conclusion": "failure",
+      "databaseId": 48381634761,
+      "headSha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "name": "Periodic monitoring",
+      "status": "completed",
+      "url": "https://github.com/rgomids/axiom/actions/runs/48381634761"
+    },
+    {
+      "conclusion": "success",
+      "databaseId": 48379745626,
+      "headSha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "name": "Nightly native suite",
+      "status": "completed",
+      "url": "https://github.com/rgomids/axiom/actions/runs/48379745626"
+    },
+    {
+      "conclusion": "failure",
+      "databaseId": 48111191924,
+      "headSha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "name": "Periodic monitoring",
+      "status": "completed",
+      "url": "https://github.com/rgomids/axiom/actions/runs/48111191924"
+    },
+    {
+      "conclusion": "failure",
+      "databaseId": 48108755685,
+      "headSha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "name": "Nightly native suite",
+      "status": "completed",
+      "url": "https://github.com/rgomids/axiom/actions/runs/48108755685"
+    },
+    {
+      "conclusion": "failure",
+      "databaseId": 47907531140,
+      "headSha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "name": "Periodic monitoring",
+      "status": "completed",
+      "url": "https://github.com/rgomids/axiom/actions/runs/47907531140"
+    },
+    {
+      "conclusion": "failure",
+      "databaseId": 47875947324,
+      "headSha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "name": "Periodic monitoring",
+      "status": "completed",
+      "url": "https://github.com/rgomids/axiom/actions/runs/47875947324"
+    },
+    {
+      "conclusion": "success",
+      "databaseId": 47872695248,
+      "headSha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "name": "Nightly native suite",
+      "status": "completed",
+      "url": "https://github.com/rgomids/axiom/actions/runs/47872695248"
+    },
+    {
+      "conclusion": "failure",
+      "databaseId": 47661184248,
+      "headSha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "name": "Periodic monitoring",
+      "status": "completed",
+      "url": "https://github.com/rgomids/axiom/actions/runs/47661184248"
+    },
+    {
+      "conclusion": "success",
+      "databaseId": 47660485415,
+      "headSha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "name": "Nightly native suite",
+      "status": "completed",
+      "url": "https://github.com/rgomids/axiom/actions/runs/47660485415"
+    },
+    {
+      "conclusion": "failure",
+      "databaseId": 47530749726,
+      "headSha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "name": "Periodic monitoring",
+      "status": "completed",
+      "url": "https://github.com/rgomids/axiom/actions/runs/47530749726"
+    },
+    {
+      "conclusion": "success",
+      "databaseId": 47529894291,
+      "headSha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+      "name": "Nightly native suite",
+      "status": "completed",
+      "url": "https://github.com/rgomids/axiom/actions/runs/47529894291"
+    }
+  ],
+  "security": {
+    "status": "BLOCKED_PRIVATE_TRIAGE",
+    "monitor_url": "https://github.com/rgomids/axiom/actions/runs/49156907294",
+    "local_source_and_release_binary_scans": "finding_records_present; exit 0 is not PASS",
+    "private_draft_report_submitted_and_readback_verified": true,
+    "private_fork_created": false,
+    "public_details": "WITHHELD per SECURITY.md",
+    "exploit_confirmed": false
+  },
+  "limitations": [
+    "Full current real backend journey incomplete",
+    "Native Runtime Q6/V9 not run",
+    "Race/compiler and Staticcheck/toolchain gaps",
+    "Global skills mismatch preserved",
+    "Independent review and human acceptance pending"
+  ],
+  "deferred_findings": []
+}

@@ -1,0 +1,466 @@
+{
+  "schema_version": 1,
+  "work_item": "AXM-12",
+  "stage": "implement",
+  "attempt": "D4-EXECUTE-04",
+  "gate": "FINAL_PRE_INFERENCE",
+  "publisher": "maestro",
+  "method": "deterministic Python gate, no model process, original qualification_guard imported from the activated effective scheduler without launch/claim",
+  "readiness_result": "READY_FOR_D4_EXECUTION",
+  "authority_ref": "https://linear.app/rgomids/issue/AXM-12#comment-610262c7",
+  "gate_run": "single deterministic re-run of the pre-inference gate after correcting the negative complementary case dispatch_file_changed; validation only, not a qualification retry; no model process started",
+  "scheduler_activation": {
+    "before": "a6ddf5287035a4bd84a1943ccd57c3596b7bc70ade3e76ec559637334dede52f",
+    "after": "e9e1fc9371d5df3ed0f3f26bea133f8374208401ea5ab00fa3b013ea3a4e2cbd",
+    "historical_backup": "a6ddf5287035a4bd84a1943ccd57c3596b7bc70ade3e76ec559637334dede52f"
+  },
+  "activation_record_sha256": "a6ef8d895dec6a8cf13d33581428a5680b8d5d24d32215af198337b75c25fbe8",
+  "prior_blocked_gate_attempt": {
+    "archived_directory": "<lab>/d4-execute-04/phase-b-gate-blocked-01",
+    "classification": "BLOCKED_GATE_ATTEMPT_NOT_A_DISPATCH",
+    "readiness_result": "BLOCKED_PREPARATION",
+    "failed_check": "complementary_controls",
+    "gate_record_sha256": "26de189d5f05982b5a34c0cae2243ef6e82b932a81aa10bf1e1de5d028fd6985",
+    "cause": "harness defect: the negative case zeroed binding dispatch_ref, which freshness.validate does not compare with the frozen dispatch sha; not a binding divergence",
+    "archive_record_sha256": "bfd5516ae53cb633d54d7fc8e6b83f5dae8e338463f1def3e843ff28e9548e00",
+    "preserved_byte_identical": true
+  },
+  "corrected_case": {
+    "case": "dispatch_file_changed",
+    "semantics": "as d4-execute-03/final-gate.py line 175: observed dispatch file sha replaced by zeros in the compared pair (frozen binding sha, observed dispatch sha)",
+    "control_comparison": "complementary Maestro control asserts manifest execution_dispatch_ref.sha256 == observed dispatch file sha256 == dispatch-binding.json sha256 == sha frozen at binding time",
+    "gate_script_sha256": "63f8428ef3a16e0e84132f7e4a98fed5710df3d6a27bdaf0682b18f1797f7a8d",
+    "previous_gate_script_sha256": "eceb5509ea80367c7f1588281f77a0c53c1b18bedcb051db24bac4a998bc1b5e"
+  },
+  "dispatch_sha256": "179f56ba9794cfeffaeb0ff7ec60e25b56b17a014fe1d30c661f47241591c226",
+  "dispatch_prefix_note": "canonical dispatch prefix states the pre-inference gate was already executed with READY_FOR_D4_EXECUTION; left unchanged (bound by sha256); true after this approved gate",
+  "final_manifest_sha256": "7696c250048cfed9204509c0e66108496567bce338e65db83c1e459f01068250",
+  "gate_record_sha256": "7810611a3bc8b854fbb5d8b0c697f1ebccb37db964c6318d21dcf54a52409c5b",
+  "frozen_artifacts": {
+    "final-manifest.json": "7696c250048cfed9204509c0e66108496567bce338e65db83c1e459f01068250",
+    "dispatch-binding.json": "7e45141f561ade7e4002bc602390c6f93d49d76b2bf968064a15c81ea6101232",
+    "final-initiator-prompt.txt": "90f1e7f4508d825cd58404b9f5de5cae5b94a3de4ec7813b06bb7040ec4330e6",
+    "final-argv.json": "161efc6b16ff923e3066fbbe25b89e915940d29a8170dc457a87a40262337227",
+    "expected-config.json": "e1e663d9ac08ba41df8075614fc5eb91c51799a85bd13f189f9c123832e37908",
+    "<maestro-prompts>/AXM-12-implement-D4-EXECUTE-04-prompt.txt": "179f56ba9794cfeffaeb0ff7ec60e25b56b17a014fe1d30c661f47241591c226",
+    "<lab>/d4-prepare-02/scheduler.py": "e9e1fc9371d5df3ed0f3f26bea133f8374208401ea5ab00fa3b013ea3a4e2cbd",
+    "<maestro-private>/d4e04-binding/scheduler.historical-a6ddf528.py": "a6ddf5287035a4bd84a1943ccd57c3596b7bc70ade3e76ec559637334dede52f",
+    "d4-execute-04/candidate-manifest.json": "832afc041f169ad4091c8ec2f8d292a2e96256fa22f41c827e9b7d11f1e5b5a6",
+    "d4-execute-04/scheduler.py": "e9e1fc9371d5df3ed0f3f26bea133f8374208401ea5ab00fa3b013ea3a4e2cbd",
+    "d4-execute-04/operators-candidate.json": "348f24e6969864b92ac9876d6359ca8e711ff0dccfaaa270fd143335d8253655",
+    "d4-execute-04/prompt-candidate.txt": "89bf9372fc361a5d20f67de4c0d5f44ce2db227217540182ea7735221513ea16",
+    "d4-execute-04/argv-candidate.json": "161efc6b16ff923e3066fbbe25b89e915940d29a8170dc457a87a40262337227",
+    "d4-execute-04/expected-config-candidate.json": "f620368e9664745a2bb64b3221edcd4f9c4b625bcc3a1980382ea364c908eb44"
+  },
+  "final_manifest_frozen_at": "2026-12-16T21:18:53.735520+00:00",
+  "final_guard_validation_started_at": "2026-12-16T21:18:53.746098+00:00",
+  "final_guard_validation_completed_at": "2026-12-16T21:18:53.961881+00:00",
+  "readiness_recorded_at": "2026-12-16T21:18:53.962095+00:00",
+  "first_qualification_process_started_at": null,
+  "timestamp_order_verified_pre_dispatch": true,
+  "checklist": {
+    "no_duplicate_dispatch": "PASS",
+    "archived_blocked_gate_attempt_preserved_not_a_dispatch": "PASS",
+    "new_namespace_absent_no_claim_no_config": "PASS",
+    "authority_verified": "PASS",
+    "activation_recorded": "PASS",
+    "dispatch_file_present_no_draft_marker": "PASS",
+    "dispatch_workflow_body_identical": "PASS",
+    "dispatch_rules_present": "PASS",
+    "phase_a_artifacts_integrity": "PASS",
+    "phase_a_receipt_sha": "PASS",
+    "candidate_manifest_sha": "PASS",
+    "candidate_prompt_sha": "PASS",
+    "argv_candidate_sha": "PASS",
+    "expected_config_candidate_sha": "PASS",
+    "operators_candidate_unchanged_vs_03": "PASS",
+    "effective_scheduler_is_reviewed_candidate": "PASS",
+    "entrypoint_regular_file_no_symlink_no_indirection": "PASS",
+    "historical_scheduler_preserved": "PASS",
+    "guard_preserved": "PASS",
+    "guard_identical_to_historical": "PASS",
+    "binary_preserved": "PASS",
+    "claude_executable_preserved": "PASS",
+    "codex_executable_preserved": "PASS",
+    "argv_equals_operator_initiator": "PASS",
+    "argv_equals_03_final_argv": "PASS",
+    "tools_mode_model_unchanged": "PASS",
+    "static_path_resolution": "PASS",
+    "ledger_historical": "PASS",
+    "envelope_correct": "PASS",
+    "no_new_execution": "PASS",
+    "historical_execution_cancelled_preserved": "PASS",
+    "work_item_correct": "PASS",
+    "fixture_clean_no_remote": "PASS",
+    "historical_claim_and_namespace_preserved": "PASS",
+    "no_real_claim_new_namespace": "PASS",
+    "no_concurrent_process": "PASS",
+    "head_expected": "PASS",
+    "pr_open_draft": "PASS",
+    "final_manifest_references_consistent": "PASS",
+    "final_manifest_no_fictitious_refs": "PASS",
+    "expected_config_payload_equal": "PASS",
+    "final_argv_unchanged": "PASS",
+    "final_prompt_extends_candidate": "PASS",
+    "effective_scheduler_equals_candidate_at_freeze": "PASS",
+    "guard_positive_final": "PASS",
+    "guard_negatives_final": "PASS",
+    "freshness_module_preserved": "PASS",
+    "complementary_positive_final": "PASS",
+    "complementary_controls": "PASS",
+    "composite_rejects_all_incompatible": "PASS",
+    "frozen_unchanged_after_guard": "PASS",
+    "phase_a_artifacts_integrity_after": "PASS"
+  },
+  "final_reference_guard_result": "PASS",
+  "final_reference_guard_positive": {
+    "case": "positive_final_references",
+    "expected_accept": true,
+    "accepted": true
+  },
+  "final_reference_guard_negative_results": [
+    {
+      "case": "manifest_hash_altered",
+      "accepted": false,
+      "reason": "readiness manifest changed"
+    },
+    {
+      "case": "wrong_manifest_reference",
+      "accepted": false,
+      "reason": "readiness manifest changed"
+    },
+    {
+      "case": "payload_altered",
+      "accepted": false,
+      "reason": "runner command/configuration differs from authorized dispatch"
+    },
+    {
+      "case": "workflow_incorrect",
+      "accepted": false,
+      "reason": "runner command/configuration differs from authorized dispatch"
+    },
+    {
+      "case": "repository_incorrect",
+      "accepted": false,
+      "reason": "runner command/configuration differs from authorized dispatch"
+    },
+    {
+      "case": "work_item_incorrect",
+      "accepted": false,
+      "reason": "runner command/configuration differs from authorized dispatch"
+    },
+    {
+      "case": "deadline_altered",
+      "accepted": false,
+      "reason": "runner command/configuration differs from authorized dispatch"
+    },
+    {
+      "case": "argv_altered",
+      "accepted": false,
+      "reason": "runner command/configuration differs from authorized dispatch"
+    },
+    {
+      "case": "namespace_incorrect",
+      "accepted": false,
+      "reason": "runner command/configuration differs from authorized dispatch"
+    },
+    {
+      "case": "candidate_inert_manifest",
+      "accepted": false,
+      "reason": "BLOCKED_PREPARATION: readiness and separate execution dispatch required"
+    },
+    {
+      "case": "manifest_missing_dispatch",
+      "accepted": false,
+      "reason": "BLOCKED_PREPARATION: readiness and separate execution dispatch required"
+    },
+    {
+      "case": "manifest_not_ready",
+      "accepted": false,
+      "reason": "BLOCKED_PREPARATION: readiness and separate execution dispatch required"
+    },
+    {
+      "case": "manifest_binary_changed",
+      "accepted": false,
+      "reason": "release binary changed"
+    },
+    {
+      "case": "manifest_runner_config_changed",
+      "accepted": false,
+      "reason": "runner command/configuration differs from authorized dispatch"
+    },
+    {
+      "case": "consumed_03_final_manifest_guard_view",
+      "accepted": false,
+      "reason": "runner command/configuration differs from authorized dispatch"
+    },
+    {
+      "case": "consumed_02b_execution_manifest_guard_view",
+      "accepted": false,
+      "reason": "runner command/configuration differs from authorized dispatch"
+    }
+  ],
+  "scheduler_sha_divergent_guard_view": {
+    "case": "scheduler_sha_divergent_isolated_copy",
+    "accepted": true,
+    "note": "guard contract does not hash the scheduler; Maestro complementary control owns this check"
+  },
+  "known_guard_boundary": "The sealed guard does not hash the scheduler and may accept consumed historical READY manifests; those cases are rejected by the complementary Maestro freshness control.",
+  "complementary_control_results": [
+    {
+      "case": "positive_complement_final",
+      "control": "complementary Maestro control; NOT scheduler guard",
+      "expected": "accept",
+      "accepted": true
+    },
+    {
+      "case": "consumed_attempt",
+      "control": "complementary Maestro control; NOT scheduler guard",
+      "expected": "reject",
+      "rejected": true,
+      "reason": "attempt or retry consumed"
+    },
+    {
+      "case": "retry_used",
+      "control": "complementary Maestro control; NOT scheduler guard",
+      "expected": "reject",
+      "rejected": true,
+      "reason": "attempt or retry consumed"
+    },
+    {
+      "case": "obsolete_manifest_candidate",
+      "control": "complementary Maestro control; NOT scheduler guard",
+      "expected": "reject",
+      "rejected": true,
+      "reason": "obsolete manifest"
+    },
+    {
+      "case": "consumed_03_manifest_reference",
+      "control": "complementary Maestro control; NOT scheduler guard",
+      "expected": "reject",
+      "rejected": true,
+      "reason": "obsolete manifest"
+    },
+    {
+      "case": "consumed_02b_manifest_reference",
+      "control": "complementary Maestro control; NOT scheduler guard",
+      "expected": "reject",
+      "rejected": true,
+      "reason": "obsolete manifest"
+    },
+    {
+      "case": "expired_authority",
+      "control": "complementary Maestro control; NOT scheduler guard",
+      "expected": "reject",
+      "rejected": true,
+      "reason": "authority expired or incompatible"
+    },
+    {
+      "case": "incompatible_authority_attempt",
+      "control": "complementary Maestro control; NOT scheduler guard",
+      "expected": "reject",
+      "rejected": true,
+      "reason": "authority expired or incompatible"
+    },
+    {
+      "case": "authority_prior_82ff1eee",
+      "control": "complementary Maestro control; NOT scheduler guard",
+      "expected": "reject",
+      "rejected": true,
+      "reason": "frozen binding mismatch: authority_ref"
+    },
+    {
+      "case": "duplicate_dispatch",
+      "control": "complementary Maestro control; NOT scheduler guard",
+      "expected": "reject",
+      "rejected": true,
+      "reason": "missing or duplicate dispatch"
+    },
+    {
+      "case": "binding_absent",
+      "control": "complementary Maestro control; NOT scheduler guard",
+      "expected": "reject",
+      "rejected": true,
+      "reason": "missing or duplicate dispatch"
+    },
+    {
+      "case": "dispatch_file_changed",
+      "control": "complementary Maestro control; NOT scheduler guard",
+      "expected": "reject",
+      "rejected": true,
+      "reason": "assertion"
+    },
+    {
+      "case": "claim_preexists",
+      "control": "complementary Maestro control; NOT scheduler guard",
+      "expected": "reject",
+      "rejected": true,
+      "reason": "claim or namespace already used"
+    },
+    {
+      "case": "namespace_used",
+      "control": "complementary Maestro control; NOT scheduler guard",
+      "expected": "reject",
+      "rejected": true,
+      "reason": "claim or namespace already used"
+    },
+    {
+      "case": "scheduler_sha_divergent_historical",
+      "control": "complementary Maestro control; NOT scheduler guard",
+      "expected": "reject",
+      "rejected": true,
+      "reason": "artifact or permissions diverged: scheduler_sha256"
+    },
+    {
+      "case": "scheduler_sha_divergent_other",
+      "control": "complementary Maestro control; NOT scheduler guard",
+      "expected": "reject",
+      "rejected": true,
+      "reason": "artifact or permissions diverged: scheduler_sha256"
+    },
+    {
+      "case": "prompt_changed",
+      "control": "complementary Maestro control; NOT scheduler guard",
+      "expected": "reject",
+      "rejected": true,
+      "reason": "artifact or permissions diverged: prompt_sha256"
+    },
+    {
+      "case": "permissions_changed",
+      "control": "complementary Maestro control; NOT scheduler guard",
+      "expected": "reject",
+      "rejected": true,
+      "reason": "artifact or permissions diverged: argv_sha256"
+    },
+    {
+      "case": "config_changed",
+      "control": "complementary Maestro control; NOT scheduler guard",
+      "expected": "reject",
+      "rejected": true,
+      "reason": "artifact or permissions diverged: expected_config_sha256"
+    },
+    {
+      "case": "namespace_incorrect",
+      "control": "complementary Maestro control; NOT scheduler guard",
+      "expected": "reject",
+      "rejected": true,
+      "reason": "frozen binding mismatch: namespace"
+    },
+    {
+      "case": "process_budget",
+      "control": "complementary Maestro control; NOT scheduler guard",
+      "expected": "reject",
+      "rejected": true,
+      "reason": "insufficient budget"
+    },
+    {
+      "case": "time_budget",
+      "control": "complementary Maestro control; NOT scheduler guard",
+      "expected": "reject",
+      "rejected": true,
+      "reason": "insufficient budget"
+    },
+    {
+      "case": "binding_changed",
+      "control": "complementary Maestro control; NOT scheduler guard",
+      "expected": "reject",
+      "rejected": true,
+      "reason": "assertion"
+    },
+    {
+      "case": "argv_changed",
+      "control": "complementary Maestro control; NOT scheduler guard",
+      "expected": "reject",
+      "rejected": true,
+      "reason": "assertion"
+    },
+    {
+      "case": "broader_write_scope",
+      "control": "complementary Maestro control; NOT scheduler guard",
+      "expected": "reject",
+      "rejected": true,
+      "reason": "assertion"
+    }
+  ],
+  "composite": {
+    "consumed_attempt_manifests_guard_alone_accepted": [],
+    "scheduler_sha_divergent_guard_alone_accepted": true,
+    "composite_rejects_all": true
+  },
+  "static_path_resolution": [
+    {
+      "case": "new_namespace_target",
+      "rule": "Edit(/<lab>/d4-prepare-02/operator-inputs/**)",
+      "path": "<lab>/d4-prepare-02/operator-inputs/D4-EXECUTE-04/config.json",
+      "allowed": true,
+      "expected": true
+    },
+    {
+      "case": "historical_namespace_target",
+      "rule": "Edit(/<lab>/d4-prepare-02/operator-inputs/**)",
+      "path": "<lab>/d4-prepare-02/operator-inputs/D4-EXECUTE-01/config.json",
+      "allowed": true,
+      "expected": true
+    },
+    {
+      "case": "sibling",
+      "rule": "Edit(/<lab>/d4-prepare-02/operator-inputs/**)",
+      "path": "<lab>/d4-prepare-02/operator-inputs-other/a",
+      "allowed": false,
+      "expected": false
+    },
+    {
+      "case": "prefix",
+      "rule": "Edit(/<lab>/d4-prepare-02/operator-inputs/**)",
+      "path": "<lab>/d4-prepare-02/operator-inputs2/a",
+      "allowed": false,
+      "expected": false
+    },
+    {
+      "case": "traversal",
+      "rule": "Edit(/<lab>/d4-prepare-02/operator-inputs/**)",
+      "path": "<lab>/d4-prepare-02/operator-inputs/../outside/a",
+      "allowed": false,
+      "expected": false
+    },
+    {
+      "case": "other_root",
+      "rule": "Edit(/<lab>/d4-prepare-02/operator-inputs/**)",
+      "path": "<home>/axiom-e2e/axm-12/other/operator-inputs/a",
+      "allowed": false,
+      "expected": false
+    }
+  ],
+  "documented_rule_static_validation": "PASS",
+  "vendor_matcher_status": "UNVERIFIED",
+  "historical_consumption": {
+    "processes": 3,
+    "claude": 3,
+    "codex": 0,
+    "seconds": "164.31726124556736"
+  },
+  "authorized_envelope": {
+    "processes_max": 8,
+    "claude_max": 5,
+    "codex_max": 3,
+    "seconds_max": "1664.31726124556736",
+    "new_processes_max": 5,
+    "new_claude_max": 2,
+    "new_codex_max": 3,
+    "additional_seconds_max": "1500",
+    "per_process_seconds_max": 300,
+    "effort": "low",
+    "retry": "one new initiator attempt; no later retry"
+  },
+  "qualification_processes_started_by_gate": 0,
+  "real_config_created": false,
+  "execution_created": false,
+  "phase_b_dispatched": false,
+  "limitations": [
+    "Vendor matcher not executed; rule validated statically against documented anchoring only",
+    "Sealed guard does not hash the scheduler; scheduler divergence rejected by complementary Maestro controls",
+    "Raw manifests, prompts, argv environment and guard-negative fixtures remain private in the lab"
+  ],
+  "backend_recommendation": "NO_GO",
+  "human_acceptance": "NOT_GRANTED"
+}

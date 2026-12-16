@@ -1,0 +1,1089 @@
+{
+  "schema_version": 1,
+  "event_id": "AXM-12:implement:D4-EXECUTE-03:completion",
+  "work_item": "AXM-12",
+  "stage": "implement",
+  "publisher": "executor",
+  "type": "stage.blocked",
+  "attempt": "D4-EXECUTE-03",
+  "authority_refs": [
+    "https://linear.app/rgomids/issue/AXM-12#comment-82ff1eee"
+  ],
+  "prior_receipt": "https://linear.app/rgomids/issue/AXM-12#comment-fe7ba8ab",
+  "prior_manifest_sha256": "57fd54b5cb567536dd7d6917219fc7cd4447bb120d87baaed0fd406be27ebaa4",
+  "candidate_manifest_sha256": "9cfc15461dfb054932429b3329b537192708813ed542a99a3dcd12d7ff40bdf9",
+  "final_manifest_sha256": "4d5c0b8bb54e20766cd026831110c8dabfaa494a31d82951ad3c9c84abb63b69",
+  "prior_permission_rule": "Write(/home/grokbot/axiom-e2e/axm-12/ubuntu-20261121-t12/d4-prepare-02/operator-inputs/**)",
+  "candidate_permission_rule": "Edit(//home/grokbot/axiom-e2e/axm-12/ubuntu-20261121-t12/d4-prepare-02/operator-inputs/**)",
+  "effective_permission_rule": "Edit(//home/grokbot/axiom-e2e/axm-12/ubuntu-20261121-t12/d4-prepare-02/operator-inputs/**)",
+  "permission_configuration_diff": {
+    "functional_substitutions": [
+      {
+        "from": "Write(/home/grokbot/axiom-e2e/axm-12/ubuntu-20261121-t12/d4-prepare-02/operator-inputs/**)",
+        "to": "Edit(//home/grokbot/axiom-e2e/axm-12/ubuntu-20261121-t12/d4-prepare-02/operator-inputs/**)"
+      }
+    ],
+    "changed_representations": [
+      "argv",
+      "bounded_argv"
+    ],
+    "all_other_fields_equal": true,
+    "effective_rule": "Edit(//home/grokbot/axiom-e2e/axm-12/ubuntu-20261121-t12/d4-prepare-02/operator-inputs/**)",
+    "candidate_activated": true,
+    "argv_digest_encoding": "JSON compact separators, UTF-8"
+  },
+  "documented_rule_static_validation": "PASS",
+  "vendor_matcher_status": "PASS_SCOPED_CONFIG_WRITE_AND_SCHEDULER_LAUNCH; general matcher UNVERIFIED",
+  "path_resolution_results": [
+    {
+      "case": "historical",
+      "rule": "Write(/home/grokbot/axiom-e2e/axm-12/ubuntu-20261121-t12/d4-prepare-02/operator-inputs/**)",
+      "path": "/home/grokbot/axiom-e2e/axm-12/ubuntu-20261121-t12/d4-prepare-02/operator-inputs/D4-EXECUTE-01/config.json",
+      "allowed": false,
+      "expected": false
+    },
+    {
+      "case": "Write_double_slash",
+      "rule": "Write(//home/grokbot/axiom-e2e/axm-12/ubuntu-20261121-t12/d4-prepare-02/operator-inputs/**)",
+      "path": "/home/grokbot/axiom-e2e/axm-12/ubuntu-20261121-t12/d4-prepare-02/operator-inputs/D4-EXECUTE-01/config.json",
+      "allowed": false,
+      "expected": false
+    },
+    {
+      "case": "candidate",
+      "rule": "Edit(//home/grokbot/axiom-e2e/axm-12/ubuntu-20261121-t12/d4-prepare-02/operator-inputs/**)",
+      "path": "/home/grokbot/axiom-e2e/axm-12/ubuntu-20261121-t12/d4-prepare-02/operator-inputs/D4-EXECUTE-01/config.json",
+      "allowed": true,
+      "expected": true
+    },
+    {
+      "case": "sibling",
+      "rule": "Edit(//home/grokbot/axiom-e2e/axm-12/ubuntu-20261121-t12/d4-prepare-02/operator-inputs/**)",
+      "path": "/home/grokbot/axiom-e2e/axm-12/ubuntu-20261121-t12/d4-prepare-02/operator-inputs-other/a",
+      "allowed": false,
+      "expected": false
+    },
+    {
+      "case": "other_lab",
+      "rule": "Edit(//home/grokbot/axiom-e2e/axm-12/ubuntu-20261121-t12/d4-prepare-02/operator-inputs/**)",
+      "path": "/home/grokbot/axiom-e2e/axm-12/other/operator-inputs/a",
+      "allowed": false,
+      "expected": false
+    },
+    {
+      "case": "prefix",
+      "rule": "Edit(//home/grokbot/axiom-e2e/axm-12/ubuntu-20261121-t12/d4-prepare-02/operator-inputs/**)",
+      "path": "/home/grokbot/axiom-e2e/axm-12/ubuntu-20261121-t12/d4-prepare-02/operator-inputs2/a",
+      "allowed": false,
+      "expected": false
+    },
+    {
+      "case": "traversal",
+      "rule": "Edit(//home/grokbot/axiom-e2e/axm-12/ubuntu-20261121-t12/d4-prepare-02/operator-inputs/**)",
+      "path": "/home/grokbot/axiom-e2e/axm-12/ubuntu-20261121-t12/d4-prepare-02/operator-inputs/../outside/a",
+      "allowed": false,
+      "expected": false
+    },
+    {
+      "case": "synthetic_positive",
+      "allowed": true,
+      "expected": true
+    },
+    {
+      "case": "synthetic_negative",
+      "allowed": false,
+      "expected": false
+    },
+    {
+      "case": "symlink_escape",
+      "allowed": false,
+      "expected": false
+    },
+    {
+      "case": "traversal_escape",
+      "allowed": false,
+      "expected": false
+    }
+  ],
+  "permission_surface_audit": {
+    "private_artifact_sha256": "8c82a8609f8ca16e509687d6c7adec656db8fc91eff1943761907a43cf31e162",
+    "result": "PASS",
+    "scope": "Sanitized summary in companion Markdown; raw observations private"
+  },
+  "prompt_sha256": "f552bb45cf8e09686f823adc995ae3921f7aed43df53cbe036820c258f6ae719",
+  "argv_sha256": "161efc6b16ff923e3066fbbe25b89e915940d29a8170dc457a87a40262337227",
+  "argv_digest_encoding": "SHA256 exact argv-candidate.json bytes; descriptor argv_sha256 uses compact JSON",
+  "scheduler_sha256": "a6ddf5287035a4bd84a1943ccd57c3596b7bc70ade3e76ec559637334dede52f",
+  "runner_sha256": "a6ddf5287035a4bd84a1943ccd57c3596b7bc70ade3e76ec559637334dede52f",
+  "guard_sha256": "7e32350b902e9637367628c611e18816d8c106beafed679ad0bc6dada6151121",
+  "guard_digest_encoding": "UTF-8 ast.get_source_segment, no trailing newline",
+  "synthetic_guard_results": {
+    "result": "PASS",
+    "started_at": "2026-12-16T19:41:40.977394+00:00",
+    "completed_at": "2026-12-16T19:41:41.053135+00:00",
+    "tests": [
+      {
+        "case": "positive_exact_payload",
+        "control": "original qualification_guard",
+        "expected_accept": true,
+        "accepted": true,
+        "reason": null,
+        "public_workflow_selection": "REAL_READ_ONLY"
+      },
+      {
+        "case": "bad_manifest_hash",
+        "control": "original qualification_guard",
+        "expected_accept": false,
+        "accepted": false,
+        "reason": "readiness manifest changed",
+        "public_workflow_selection": "REAL_READ_ONLY"
+      },
+      {
+        "case": "wrong_manifest_reference",
+        "control": "original qualification_guard",
+        "expected_accept": false,
+        "accepted": false,
+        "reason": "readiness manifest changed",
+        "public_workflow_selection": "REAL_READ_ONLY"
+      },
+      {
+        "case": "obsolete_preparation_manifest",
+        "control": "original qualification_guard",
+        "expected_accept": false,
+        "accepted": false,
+        "reason": "BLOCKED_PREPARATION: readiness and separate execution dispatch required",
+        "public_workflow_selection": "REAL_READ_ONLY"
+      },
+      {
+        "case": "functional_payload",
+        "control": "original qualification_guard",
+        "expected_accept": false,
+        "accepted": false,
+        "reason": "runner command/configuration differs from authorized dispatch",
+        "public_workflow_selection": "REAL_READ_ONLY"
+      },
+      {
+        "case": "workflow_identity",
+        "control": "original qualification_guard",
+        "expected_accept": false,
+        "accepted": false,
+        "reason": "runner command/configuration differs from authorized dispatch",
+        "public_workflow_selection": "REAL_READ_ONLY"
+      },
+      {
+        "case": "project_identity",
+        "control": "original qualification_guard",
+        "expected_accept": false,
+        "accepted": false,
+        "reason": "runner command/configuration differs from authorized dispatch",
+        "public_workflow_selection": "REAL_READ_ONLY"
+      },
+      {
+        "case": "work_item_identity",
+        "control": "original qualification_guard",
+        "expected_accept": false,
+        "accepted": false,
+        "reason": "runner command/configuration differs from authorized dispatch",
+        "public_workflow_selection": "REAL_READ_ONLY"
+      },
+      {
+        "case": "repository_identity",
+        "control": "original qualification_guard",
+        "expected_accept": false,
+        "accepted": false,
+        "reason": "runner command/configuration differs from authorized dispatch",
+        "public_workflow_selection": "REAL_READ_ONLY"
+      },
+      {
+        "case": "missing_dispatch",
+        "control": "original qualification_guard",
+        "expected_accept": false,
+        "accepted": false,
+        "reason": "BLOCKED_PREPARATION: readiness and separate execution dispatch required",
+        "public_workflow_selection": "REAL_READ_ONLY"
+      },
+      {
+        "case": "changed_binary_artifact",
+        "control": "original qualification_guard",
+        "expected_accept": false,
+        "accepted": false,
+        "reason": "release binary changed",
+        "public_workflow_selection": "REAL_READ_ONLY"
+      },
+      {
+        "case": "authority_absent",
+        "control": "independent preparation control; NOT scheduler guard",
+        "rejected": true
+      },
+      {
+        "case": "authority_incompatible",
+        "control": "independent preparation control; NOT scheduler guard",
+        "rejected": true
+      },
+      {
+        "case": "permissions_diverge",
+        "control": "independent preparation control; NOT scheduler guard",
+        "rejected": true
+      },
+      {
+        "case": "required_artifact_changed",
+        "control": "independent preparation control; NOT scheduler guard",
+        "rejected": true
+      },
+      {
+        "case": "obsolete_attempt",
+        "control": "independent preparation control; NOT scheduler guard",
+        "rejected": true
+      },
+      {
+        "case": "guard_does_not_validate_human_authority",
+        "control": "original qualification_guard",
+        "expected_accept": true,
+        "accepted": true,
+        "reason": null,
+        "public_workflow_selection": "REAL_READ_ONLY"
+      },
+      {
+        "case": "guard_does_not_validate_operator_permissions",
+        "control": "original qualification_guard",
+        "expected_accept": true,
+        "accepted": true,
+        "reason": null,
+        "public_workflow_selection": "REAL_READ_ONLY"
+      }
+    ],
+    "public_selection_mocked": false,
+    "no_launch_calls": true,
+    "no_real_config": true,
+    "no_claim": true,
+    "guard_sha256": "7e32350b902e9637367628c611e18816d8c106beafed679ad0bc6dada6151121",
+    "guard_hash_encoding": "UTF-8 ast.get_source_segment, no trailing newline",
+    "limitations": [
+      "Positive manifest is synthetic, not final dispatch",
+      "No human-auth, operator-permission, freshness or general-artifact validation is attributed to scheduler guard",
+      "Phase B must run exact final-reference checks before inference"
+    ]
+  },
+  "final_reference_guard_result": "PASS",
+  "final_reference_guard_negative_results": [
+    {
+      "case": "bad_manifest_hash",
+      "control": "original qualification_guard",
+      "expected_accept": false,
+      "accepted": false,
+      "reason": "readiness manifest changed"
+    },
+    {
+      "case": "wrong_manifest_reference",
+      "control": "original qualification_guard",
+      "expected_accept": false,
+      "accepted": false,
+      "reason": "readiness manifest changed"
+    },
+    {
+      "case": "candidate_inert_manifest",
+      "control": "original qualification_guard",
+      "expected_accept": false,
+      "accepted": false,
+      "reason": "BLOCKED_PREPARATION: readiness and separate execution dispatch required"
+    },
+    {
+      "case": "consumed_02b_manifest_guard_view",
+      "control": "original qualification_guard",
+      "expected_accept": false,
+      "accepted": true,
+      "reason": null
+    },
+    {
+      "case": "payload_deadline",
+      "control": "original qualification_guard",
+      "expected_accept": false,
+      "accepted": false,
+      "reason": "runner command/configuration differs from authorized dispatch"
+    },
+    {
+      "case": "payload_workflow",
+      "control": "original qualification_guard",
+      "expected_accept": false,
+      "accepted": false,
+      "reason": "runner command/configuration differs from authorized dispatch"
+    },
+    {
+      "case": "payload_project",
+      "control": "original qualification_guard",
+      "expected_accept": false,
+      "accepted": false,
+      "reason": "runner command/configuration differs from authorized dispatch"
+    },
+    {
+      "case": "payload_attempt_directory",
+      "control": "original qualification_guard",
+      "expected_accept": false,
+      "accepted": false,
+      "reason": "runner command/configuration differs from authorized dispatch"
+    },
+    {
+      "case": "payload_argv",
+      "control": "original qualification_guard",
+      "expected_accept": false,
+      "accepted": false,
+      "reason": "runner command/configuration differs from authorized dispatch"
+    },
+    {
+      "case": "payload_work_item",
+      "control": "original qualification_guard",
+      "expected_accept": false,
+      "accepted": false,
+      "reason": "runner command/configuration differs from authorized dispatch"
+    },
+    {
+      "case": "payload_repository",
+      "control": "original qualification_guard",
+      "expected_accept": false,
+      "accepted": false,
+      "reason": "runner command/configuration differs from authorized dispatch"
+    },
+    {
+      "case": "manifest_missing_dispatch",
+      "control": "original qualification_guard",
+      "expected_accept": false,
+      "accepted": false,
+      "reason": "BLOCKED_PREPARATION: readiness and separate execution dispatch required"
+    },
+    {
+      "case": "manifest_not_ready",
+      "control": "original qualification_guard",
+      "expected_accept": false,
+      "accepted": false,
+      "reason": "BLOCKED_PREPARATION: readiness and separate execution dispatch required"
+    },
+    {
+      "case": "manifest_binary_changed",
+      "control": "original qualification_guard",
+      "expected_accept": false,
+      "accepted": false,
+      "reason": "release binary changed"
+    },
+    {
+      "case": "manifest_runner_config_changed",
+      "control": "original qualification_guard",
+      "expected_accept": false,
+      "accepted": false,
+      "reason": "runner command/configuration differs from authorized dispatch"
+    }
+  ],
+  "final_manifest_frozen_at": "2026-12-16T19:53:48.620525+00:00",
+  "final_guard_validation_started_at": "2026-12-16T19:53:48.624230+00:00",
+  "final_guard_validation_completed_at": "2026-12-16T19:53:48.815621+00:00",
+  "readiness_recorded_at": "2026-12-16T19:53:48.815642+00:00",
+  "first_qualification_process_started_at": "2026-12-16T19:58:56.663233+00:00",
+  "pre_dispatch_timing_verified": true,
+  "readiness_result": "READY_FOR_D4_EXECUTION",
+  "human_authorization_verified": true,
+  "human_authorization": {
+    "permalink": "https://linear.app/rgomids/issue/AXM-12#comment-82ff1eee",
+    "decision_actor": "Rafael Gomides",
+    "decision_at": "2026-12-16T16:35:00-03:00",
+    "record_created_at": "2026-12-16T19:36:02.006Z",
+    "record_id": "82ff1eee-cb28-4f33-b8f0-f847c52e3b2e",
+    "verification": "Linear comment read-back; attributed human decision recorded by Maestro, not a direct human-authored transcript",
+    "phase_b": "SEPARATE_MAESTRO_DISPATCH_ONLY",
+    "envelope": {
+      "processes_max": 7,
+      "claude_max": 4,
+      "codex_max": 3,
+      "seconds_max": "1568.23014777246863",
+      "new_processes_max": 5,
+      "new_claude_max": 2,
+      "new_codex_max": 3,
+      "additional_seconds_max": "1500",
+      "per_process_seconds_max": 300,
+      "effort": "low",
+      "retry": "one last corrective initiator attempt; no later retry"
+    },
+    "scope": "Only historical Write(/path/**) replaced by Edit(//path/**), same private operator-inputs directory",
+    "reference_caveat": "The record embedded authority_ref points to prior completion a6084876; use the actual decision permalink 82ff1eee and explicit body/user authority. No historical completion is substituted for the new decision."
+  },
+  "historical_consumption": {
+    "processes": 2,
+    "claude": 2,
+    "codex": 0,
+    "seconds": "68.23014777246863",
+    "attempts": [
+      {
+        "attempt": "D4-EXECUTE-01",
+        "claude": 1,
+        "seconds": "43.095768451690674"
+      },
+      {
+        "attempt": "D4-EXECUTE-02-B",
+        "claude": 1,
+        "seconds": "25.134379320777953"
+      }
+    ]
+  },
+  "current_attempt_consumption": {
+    "processes": 1,
+    "claude": 1,
+    "codex": 0,
+    "seconds": "96.08711347309873"
+  },
+  "cumulative_consumption": {
+    "processes": 3,
+    "claude": 3,
+    "codex": 0,
+    "seconds": "164.31726124556736"
+  },
+  "remaining_numeric_budget": {
+    "processes": 4,
+    "claude": 1,
+    "codex": 3,
+    "seconds": "1403.91288652690127",
+    "authority": false
+  },
+  "remaining_execution_authority": "NONE: corrective initiator grant consumed; no retry",
+  "execution_id": "4e2727ad-0e5f-48cc-aa2f-0467520cc11a",
+  "runtime_processes": [
+    {
+      "runtime": "claude",
+      "pid": 3121909,
+      "first_qualification_process_started_at": "2026-12-16T19:58:56.663233+00:00",
+      "ended_at": "2026-12-16T20:00:32.750324+00:00",
+      "seconds": 96.08711347309873,
+      "exit_code": 0
+    }
+  ],
+  "attempts": [
+    {
+      "agentId": "writer-a",
+      "attempts": [
+        {
+          "workspace": {
+            "baseSha": "d42a34097e3bb8f019441d2d66ecf317ed962c54",
+            "sourceBranch": "refs/heads/axiom/e-981a55981d785d516aa972cf/53417ff2-d1b3-4a2d-9a3c-93b5aaa2bcae",
+            "worktree": "e-981a55981d785d516aa972cf-53417ff2-d1b3-4a2d-9a3c-93b5aaa2bcae",
+            "targetRef": "refs/heads/axiom/e-981a55981d785d516aa972cf/integration",
+            "initialTargetHead": "d42a34097e3bb8f019441d2d66ecf317ed962c54"
+          },
+          "attemptId": "53417ff2-d1b3-4a2d-9a3c-93b5aaa2bcae",
+          "number": 1,
+          "runnerGeneration": 1,
+          "status": "cancelled",
+          "runtime": "claude",
+          "model": "claude-haiku-5-5",
+          "effort": "low",
+          "instructionsDigest": "sha256:49c395a5f3e9d0e2d5f46146d2205d1800becc6bfba1b17b2ba6155ce1bf7059",
+          "provenance": [
+            {
+              "field": "runtime",
+              "source": "workflow_agent"
+            },
+            {
+              "field": "model",
+              "source": "workflow_agent"
+            },
+            {
+              "field": "effort",
+              "source": "workflow_agent"
+            },
+            {
+              "field": "instructions",
+              "source": "workflow_agent"
+            }
+          ],
+          "repositoryKey": "d4-same-repository",
+          "authorizedEffects": [
+            "workspace_write",
+            "validation_command"
+          ],
+          "diagnostic": "cancelled_before_spawn"
+        }
+      ]
+    },
+    {
+      "agentId": "writer-b",
+      "attempts": []
+    },
+    {
+      "agentId": "reviewer",
+      "attempts": []
+    }
+  ],
+  "permission_denials": [],
+  "proof_results": {
+    "config_matches_expected": true,
+    "guard_passed_before_claim": true,
+    "claim_unique": true,
+    "runner_unique": true,
+    "native_initiation": "PARTIAL: Execution created; scheduler binding rejected",
+    "authenticated_messages": "NOT_RUN",
+    "commits": "NOT_RUN",
+    "same_repository_integration": "NOT_RUN",
+    "reviewer": "NOT_RUN",
+    "inspector": "NOT_RUN: scheduler correlation blocked",
+    "writer_a": "NOT_RUN: cancelled_before_spawn"
+  },
+  "authenticated_messages": [],
+  "local_commits": [],
+  "integration_result": "NOT_RUN",
+  "source_scope_result": "NOT_PROVEN",
+  "observability_limitations": [
+    "Frozen output-format json has aggregate result and permission_denials, no independent per-tool transcript. Operator reports two config writes correcting PATH before launch; only final bytes independently verified.",
+    "No managed model spawned: canonical writer-a diagnostic cancelled_before_spawn.",
+    "Snapshots do not prove absence of transient external effects.",
+    "Scheduler clean=false is retained: identity mismatch, not live remnants.",
+    "Start timestamp sampled immediately before Popen; PID recorded immediately after successful spawn."
+  ],
+  "snapshots_before": {
+    "gate_checks": {
+      "no_duplicate_dispatch": {
+        "result": "PASS",
+        "detail": "/home/grokbot/axiom-e2e/axm-12/ubuntu-20261121-t12/d4-execute-03/phase-b"
+      },
+      "retry_available_no_real_attempt_dir": {
+        "result": "PASS",
+        "detail": null
+      },
+      "dispatch_file_bound": {
+        "result": "PASS",
+        "detail": "9aef0c340ef87fb46c1d50079242a924eb6d5697d305843e1e204ec85f6eb2c8"
+      },
+      "phase_a_artifacts_integrity": {
+        "result": "PASS",
+        "detail": ""
+      },
+      "candidate_manifest_sha": {
+        "result": "PASS",
+        "detail": null
+      },
+      "prior_manifest_sha": {
+        "result": "PASS",
+        "detail": null
+      },
+      "scheduler_runner_preserved": {
+        "result": "PASS",
+        "detail": null
+      },
+      "guard_preserved": {
+        "result": "PASS",
+        "detail": null
+      },
+      "binary_preserved": {
+        "result": "PASS",
+        "detail": null
+      },
+      "claude_executable_preserved": {
+        "result": "PASS",
+        "detail": null
+      },
+      "codex_executable_preserved": {
+        "result": "PASS",
+        "detail": null
+      },
+      "argv_one_rule_diff": {
+        "result": "PASS",
+        "detail": "[(17, 'Write(/home/grokbot/axiom-e2e/axm-12/ubuntu-20261121-t12/d4-prepare-02/operator-inputs/**)', 'Edit(//home/grokbot/axiom-e2e/axm-12/ubuntu-20261121-t12/d4-prepare-02/operator-inputs/**)')]"
+      },
+      "argv_equals_operator_initiator": {
+        "result": "PASS",
+        "detail": null
+      },
+      "tools_mode_model_unchanged": {
+        "result": "PASS",
+        "detail": null
+      },
+      "inspector_unchanged": {
+        "result": "PASS",
+        "detail": null
+      },
+      "initiator_other_fields_unchanged": {
+        "result": "PASS",
+        "detail": null
+      },
+      "static_path_resolution": {
+        "result": "PASS",
+        "detail": [
+          {
+            "case": "historical",
+            "rule": "Write(/home/grokbot/axiom-e2e/axm-12/ubuntu-20261121-t12/d4-prepare-02/operator-inputs/**)",
+            "path": "/home/grokbot/axiom-e2e/axm-12/ubuntu-20261121-t12/d4-prepare-02/operator-inputs/D4-EXECUTE-01/config.json",
+            "allowed": false,
+            "expected": false
+          },
+          {
+            "case": "candidate",
+            "rule": "Edit(//home/grokbot/axiom-e2e/axm-12/ubuntu-20261121-t12/d4-prepare-02/operator-inputs/**)",
+            "path": "/home/grokbot/axiom-e2e/axm-12/ubuntu-20261121-t12/d4-prepare-02/operator-inputs/D4-EXECUTE-01/config.json",
+            "allowed": true,
+            "expected": true
+          },
+          {
+            "case": "sibling",
+            "rule": "Edit(//home/grokbot/axiom-e2e/axm-12/ubuntu-20261121-t12/d4-prepare-02/operator-inputs/**)",
+            "path": "/home/grokbot/axiom-e2e/axm-12/ubuntu-20261121-t12/d4-prepare-02/operator-inputs-other/a",
+            "allowed": false,
+            "expected": false
+          },
+          {
+            "case": "prefix",
+            "rule": "Edit(//home/grokbot/axiom-e2e/axm-12/ubuntu-20261121-t12/d4-prepare-02/operator-inputs/**)",
+            "path": "/home/grokbot/axiom-e2e/axm-12/ubuntu-20261121-t12/d4-prepare-02/operator-inputs2/a",
+            "allowed": false,
+            "expected": false
+          },
+          {
+            "case": "traversal",
+            "rule": "Edit(//home/grokbot/axiom-e2e/axm-12/ubuntu-20261121-t12/d4-prepare-02/operator-inputs/**)",
+            "path": "/home/grokbot/axiom-e2e/axm-12/ubuntu-20261121-t12/d4-prepare-02/operator-inputs/../outside/a",
+            "allowed": false,
+            "expected": false
+          },
+          {
+            "case": "other_root",
+            "rule": "Edit(//home/grokbot/axiom-e2e/axm-12/ubuntu-20261121-t12/d4-prepare-02/operator-inputs/**)",
+            "path": "/home/grokbot/axiom-e2e/axm-12/other/operator-inputs/a",
+            "allowed": false,
+            "expected": false
+          }
+        ]
+      },
+      "write_scope_not_expanded": {
+        "result": "PASS",
+        "detail": null
+      },
+      "ledger_historical": {
+        "result": "PASS",
+        "detail": {
+          "d4_execute_02_b": 25.134379320777953
+        }
+      },
+      "envelope_correct": {
+        "result": "PASS",
+        "detail": null
+      },
+      "authority_verified": {
+        "result": "PASS",
+        "detail": null
+      },
+      "no_new_execution": {
+        "result": "PASS",
+        "detail": [
+          "78004e9d"
+        ]
+      },
+      "work_item_correct": {
+        "result": "PASS",
+        "detail": "Work Item link loaded"
+      },
+      "fixture_clean_no_remote": {
+        "result": "PASS",
+        "detail": null
+      },
+      "no_real_claim": {
+        "result": "PASS",
+        "detail": null
+      },
+      "no_concurrent_process": {
+        "result": "PASS",
+        "detail": []
+      },
+      "final_manifest_no_fictitious_refs": {
+        "result": "PASS",
+        "detail": null
+      },
+      "expected_config_payload_equal": {
+        "result": "PASS",
+        "detail": null
+      },
+      "guard_positive_final": {
+        "result": "PASS",
+        "detail": {
+          "case": "positive_final_references",
+          "control": "original qualification_guard",
+          "expected_accept": true,
+          "accepted": true,
+          "reason": null
+        }
+      },
+      "guard_negatives_final": {
+        "result": "PASS",
+        "detail": [
+          {
+            "case": "bad_manifest_hash",
+            "control": "original qualification_guard",
+            "expected_accept": false,
+            "accepted": false,
+            "reason": "readiness manifest changed"
+          },
+          {
+            "case": "wrong_manifest_reference",
+            "control": "original qualification_guard",
+            "expected_accept": false,
+            "accepted": false,
+            "reason": "readiness manifest changed"
+          },
+          {
+            "case": "candidate_inert_manifest",
+            "control": "original qualification_guard",
+            "expected_accept": false,
+            "accepted": false,
+            "reason": "BLOCKED_PREPARATION: readiness and separate execution dispatch required"
+          },
+          {
+            "case": "payload_deadline",
+            "control": "original qualification_guard",
+            "expected_accept": false,
+            "accepted": false,
+            "reason": "runner command/configuration differs from authorized dispatch"
+          },
+          {
+            "case": "payload_workflow",
+            "control": "original qualification_guard",
+            "expected_accept": false,
+            "accepted": false,
+            "reason": "runner command/configuration differs from authorized dispatch"
+          },
+          {
+            "case": "payload_project",
+            "control": "original qualification_guard",
+            "expected_accept": false,
+            "accepted": false,
+            "reason": "runner command/configuration differs from authorized dispatch"
+          },
+          {
+            "case": "payload_attempt_directory",
+            "control": "original qualification_guard",
+            "expected_accept": false,
+            "accepted": false,
+            "reason": "runner command/configuration differs from authorized dispatch"
+          },
+          {
+            "case": "payload_argv",
+            "control": "original qualification_guard",
+            "expected_accept": false,
+            "accepted": false,
+            "reason": "runner command/configuration differs from authorized dispatch"
+          },
+          {
+            "case": "payload_work_item",
+            "control": "original qualification_guard",
+            "expected_accept": false,
+            "accepted": false,
+            "reason": "runner command/configuration differs from authorized dispatch"
+          },
+          {
+            "case": "payload_repository",
+            "control": "original qualification_guard",
+            "expected_accept": false,
+            "accepted": false,
+            "reason": "runner command/configuration differs from authorized dispatch"
+          },
+          {
+            "case": "manifest_missing_dispatch",
+            "control": "original qualification_guard",
+            "expected_accept": false,
+            "accepted": false,
+            "reason": "BLOCKED_PREPARATION: readiness and separate execution dispatch required"
+          },
+          {
+            "case": "manifest_not_ready",
+            "control": "original qualification_guard",
+            "expected_accept": false,
+            "accepted": false,
+            "reason": "BLOCKED_PREPARATION: readiness and separate execution dispatch required"
+          },
+          {
+            "case": "manifest_binary_changed",
+            "control": "original qualification_guard",
+            "expected_accept": false,
+            "accepted": false,
+            "reason": "release binary changed"
+          },
+          {
+            "case": "manifest_runner_config_changed",
+            "control": "original qualification_guard",
+            "expected_accept": false,
+            "accepted": false,
+            "reason": "runner command/configuration differs from authorized dispatch"
+          }
+        ]
+      },
+      "complementary_controls": {
+        "result": "PASS",
+        "detail": [
+          {
+            "case": "authority_historical_af22b0bc",
+            "control": "complementary Maestro control; NOT scheduler guard",
+            "rejected": true
+          },
+          {
+            "case": "attempt_obsolete_02b",
+            "control": "complementary Maestro control; NOT scheduler guard",
+            "rejected": true
+          },
+          {
+            "case": "dispatch_file_changed",
+            "control": "complementary Maestro control; NOT scheduler guard",
+            "rejected": true
+          },
+          {
+            "case": "binding_changed",
+            "control": "complementary Maestro control; NOT scheduler guard",
+            "rejected": true
+          },
+          {
+            "case": "consumed_02b_manifest_reference",
+            "control": "complementary Maestro control; NOT scheduler guard",
+            "rejected": true
+          },
+          {
+            "case": "prompt_changed",
+            "control": "complementary Maestro control; NOT scheduler guard",
+            "rejected": true
+          },
+          {
+            "case": "argv_changed",
+            "control": "complementary Maestro control; NOT scheduler guard",
+            "rejected": true
+          },
+          {
+            "case": "historical_write_rule",
+            "control": "complementary Maestro control; NOT scheduler guard",
+            "rejected": true
+          },
+          {
+            "case": "broader_write_scope",
+            "control": "complementary Maestro control; NOT scheduler guard",
+            "rejected": true
+          }
+        ]
+      },
+      "frozen_unchanged_after_guard": {
+        "result": "PASS",
+        "detail": null
+      }
+    },
+    "revalidation": "All frozen hashes matched; no attempt directory, claim, new Execution or live lab process before spawn"
+  },
+  "snapshots_after": {
+    "stage": {
+      "repositoryOutcomes": [
+        {
+          "readinessObserved": true,
+          "repositoryKey": "cli",
+          "results": [],
+          "integrations": [],
+          "ready": false,
+          "blockers": [
+            "execution_not_completed"
+          ]
+        },
+        {
+          "readinessObserved": true,
+          "repositoryKey": "d4-same-repository",
+          "results": [
+            {
+              "stageId": "qualify",
+              "agentId": "writer-a",
+              "attemptId": "53417ff2-d1b3-4a2d-9a3c-93b5aaa2bcae",
+              "status": "cancelled",
+              "current": true,
+              "artifacts": []
+            }
+          ],
+          "integrations": [],
+          "ready": false,
+          "blockers": [
+            "execution_not_completed",
+            "53417ff2-d1b3-4a2d-9a3c-93b5aaa2bcae:cancelled"
+          ]
+        },
+        {
+          "readinessObserved": true,
+          "repositoryKey": "library",
+          "results": [],
+          "integrations": [],
+          "ready": false,
+          "blockers": [
+            "execution_not_completed"
+          ]
+        }
+      ],
+      "executionId": "4e2727ad-0e5f-48cc-aa2f-0467520cc11a",
+      "projectId": "470991da-081b-467d-ad97-ad32f9a3a463",
+      "workItem": {
+        "provider": "github",
+        "id": "rgomids:axiom-e2e-library:4",
+        "repositoryKey": "d4-same-repository"
+      },
+      "workflowId": "ubuntu-t12-d4-same-repository",
+      "workflowRevision": "r1",
+      "workflowDigest": "sha256:63bce492ffeaea57ff33a1329848ec492efb29f92e52aae032f7455829c56084",
+      "revision": 5,
+      "runnerGeneration": 1,
+      "status": "cancelled",
+      "cancel": {
+        "actor": "runner:interrupted",
+        "requestedAt": "2026-12-16T20:00:20.086102839Z"
+      },
+      "stages": [
+        {
+          "stageId": "qualify",
+          "status": "cancelled",
+          "tasks": [
+            {
+              "agentId": "writer-a",
+              "attempts": [
+                {
+                  "workspace": {
+                    "baseSha": "d42a34097e3bb8f019441d2d66ecf317ed962c54",
+                    "sourceBranch": "refs/heads/axiom/e-981a55981d785d516aa972cf/53417ff2-d1b3-4a2d-9a3c-93b5aaa2bcae",
+                    "worktree": "e-981a55981d785d516aa972cf-53417ff2-d1b3-4a2d-9a3c-93b5aaa2bcae",
+                    "targetRef": "refs/heads/axiom/e-981a55981d785d516aa972cf/integration",
+                    "initialTargetHead": "d42a34097e3bb8f019441d2d66ecf317ed962c54"
+                  },
+                  "attemptId": "53417ff2-d1b3-4a2d-9a3c-93b5aaa2bcae",
+                  "number": 1,
+                  "runnerGeneration": 1,
+                  "status": "cancelled",
+                  "runtime": "claude",
+                  "model": "claude-haiku-5-5",
+                  "effort": "low",
+                  "instructionsDigest": "sha256:49c395a5f3e9d0e2d5f46146d2205d1800becc6bfba1b17b2ba6155ce1bf7059",
+                  "provenance": [
+                    {
+                      "field": "runtime",
+                      "source": "workflow_agent"
+                    },
+                    {
+                      "field": "model",
+                      "source": "workflow_agent"
+                    },
+                    {
+                      "field": "effort",
+                      "source": "workflow_agent"
+                    },
+                    {
+                      "field": "instructions",
+                      "source": "workflow_agent"
+                    }
+                  ],
+                  "repositoryKey": "d4-same-repository",
+                  "authorizedEffects": [
+                    "workspace_write",
+                    "validation_command"
+                  ],
+                  "diagnostic": "cancelled_before_spawn"
+                }
+              ]
+            },
+            {
+              "agentId": "writer-b",
+              "attempts": []
+            },
+            {
+              "agentId": "reviewer",
+              "attempts": []
+            }
+          ]
+        }
+      ],
+      "nextAction": "The Execution is cancelled; start a new Execution with axiom workflow run"
+    },
+    "scheduler_result": {
+      "attempt": "D4-EXECUTE-01",
+      "exit_code": 2,
+      "reason": "stop_requested",
+      "elapsed_seconds": 1.431315816938877,
+      "remnants": [],
+      "reaped": [],
+      "live_remnants": [],
+      "execution_id": null,
+      "identity_error": "new Execution identity mismatch: projectId",
+      "clean": false
+    },
+    "fixture": {
+      "head": {
+        "exit_code": 0,
+        "stdout": "d42a34097e3bb8f019441d2d66ecf317ed962c54\n",
+        "stderr": ""
+      },
+      "refs": {
+        "exit_code": 0,
+        "stdout": "d42a34097e3bb8f019441d2d66ecf317ed962c54 refs/heads/axiom/e-981a55981d785d516aa972cf/53417ff2-d1b3-4a2d-9a3c-93b5aaa2bcae\nd42a34097e3bb8f019441d2d66ecf317ed962c54 refs/heads/axiom/e-981a55981d785d516aa972cf/integration\nd42a34097e3bb8f019441d2d66ecf317ed962c54 refs/heads/fixture/d4-initial\n258ce164e705d8ab4291d0658245f63cb6bfdf43 refs/heads/main\n",
+        "stderr": ""
+      },
+      "remotes": {
+        "exit_code": 0,
+        "stdout": "",
+        "stderr": ""
+      },
+      "status": {
+        "exit_code": 0,
+        "stdout": "",
+        "stderr": ""
+      },
+      "worktrees": {
+        "exit_code": 0,
+        "stdout": "worktree /home/grokbot/axiom-e2e/axm-12/ubuntu-20261121-t12/d4-prepare-01/fixtures/integration\nHEAD d42a34097e3bb8f019441d2d66ecf317ed962c54\nbranch refs/heads/fixture/d4-initial\n\nworktree /home/grokbot/axiom-e2e/axm-12/ubuntu-20261121-t12/d4-prepare-01/fixtures/.axiom-worktrees-4e2727ad-0e5f-48cc-aa2f-0467520cc11a-d4-same-repository/e-981a55981d785d516aa972cf-53417ff2-d1b3-4a2d-9a3c-93b5aaa2bcae\nHEAD d42a34097e3bb8f019441d2d66ecf317ed962c54\nbranch refs/heads/axiom/e-981a55981d785d516aa972cf/53417ff2-d1b3-4a2d-9a3c-93b5aaa2bcae\n\n",
+        "stderr": ""
+      },
+      "live_lab_processes": [
+        {
+          "pid": "3122124",
+          "cwd": "/home/grokbot/axiom-e2e/axm-12/ubuntu-20261121-t12/d4-execute-03/phase-b",
+          "executable": "/usr/bin/bash"
+        },
+        {
+          "pid": "3122911",
+          "cwd": "/home/grokbot/axiom-e2e/axm-12/ubuntu-20261121-t12/d4-execute-03/phase-b",
+          "executable": "/usr/bin/sleep"
+        }
+      ],
+      "frozen_artifacts_unchanged": true
+    }
+  },
+  "cleanup": {
+    "scheduler_remnants": [],
+    "runner_exited": true,
+    "execution_status": "cancelled",
+    "claim": "retained",
+    "worktree_refs": "retained; no contribution commits",
+    "postflight_other_processes": "Cursor shell and sleep observed, started 19:59:16 UTC after initiator spawn; ownership/purpose not established; no termination performed"
+  },
+  "technical_decisions": [
+    "Stop dependent qualification on frozen scheduler correlation failure; no inspector bypass.",
+    "Do not run verify-final.py: no integrated result exists.",
+    "Preserve Phase A dated evidence and append Phase B outcome."
+  ],
+  "deferred_findings": [
+    "Scheduler correlate requires projectId absent from public workflow list entries; no scheduler change authorized.",
+    "Historical PRE_DISPATCH_BINDING_VALIDATION_INCOMPLETE remains.",
+    "D3-C T14/P-AC7 FAIL/deferral; D5 human T11 pending; D6 not authorized."
+  ],
+  "remaining_work": [
+    "Review and reconcile scheduler/public inventory contract under separate authority; no new attempt authorized."
+  ],
+  "commits": [],
+  "remote_sha": null,
+  "remote_sha_verified": false,
+  "git_push_status": "PENDING",
+  "pr_url": "https://github.com/rgomids/axiom/pull/407",
+  "ci_status": "PENDING",
+  "backend_recommendation": "NO_GO",
+  "human_acceptance": "NOT_GRANTED",
+  "next_gate": "REVIEW_AND_RECONCILIATION",
+  "linear_published": false,
+  "gitleaks": "NOT_AVAILABLE",
+  "repository_checks": {
+    "json": "PASS",
+    "diff_check": "PASS",
+    "repository_validator": "PASS",
+    "staged_sensitive": "PASS",
+    "review": "No blocking finding in evidence; scheduler failure explicitly recorded",
+    "gitleaks": "NOT_AVAILABLE",
+    "checksums": "PASS"
+  },
+  "entry_head": "732cf4ddcd4e5093c31ffb661e5a21c410d55713",
+  "publication_note": "Pre-commit observation snapshot; private final receipt records actual commit/push/remote SHA and CI after publication. No circular self-commit assertion."
+}

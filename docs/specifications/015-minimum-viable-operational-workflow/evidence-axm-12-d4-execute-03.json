@@ -1,0 +1,458 @@
+{
+  "schema_version": 1,
+  "event_id": "AXM-12:implement:D4-EXECUTE-03-PREPARE:completion",
+  "work_item": "AXM-12",
+  "stage": "implement",
+  "publisher": "executor",
+  "type": "stage.completed",
+  "attempt": "D4-EXECUTE-03-PREPARE",
+  "authority_refs": [
+    "https://linear.app/rgomids/issue/AXM-12#comment-82ff1eee"
+  ],
+  "prior_receipt": "https://linear.app/rgomids/issue/AXM-12#comment-a6084876",
+  "prior_manifest_sha256": "57fd54b5cb567536dd7d6917219fc7cd4447bb120d87baaed0fd406be27ebaa4",
+  "candidate_manifest_sha256": "9cfc15461dfb054932429b3329b537192708813ed542a99a3dcd12d7ff40bdf9",
+  "final_manifest_sha256": null,
+  "prior_permission_rule": "Write(/home/grokbot/axiom-e2e/axm-12/ubuntu-20261121-t12/d4-prepare-02/operator-inputs/**)",
+  "candidate_permission_rule": "Edit(//home/grokbot/axiom-e2e/axm-12/ubuntu-20261121-t12/d4-prepare-02/operator-inputs/**)",
+  "effective_permission_rule": "Write(/home/grokbot/axiom-e2e/axm-12/ubuntu-20261121-t12/d4-prepare-02/operator-inputs/**)",
+  "permission_configuration_diff": {
+    "functional_substitutions": [
+      {
+        "from": "Write(/home/grokbot/axiom-e2e/axm-12/ubuntu-20261121-t12/d4-prepare-02/operator-inputs/**)",
+        "to": "Edit(//home/grokbot/axiom-e2e/axm-12/ubuntu-20261121-t12/d4-prepare-02/operator-inputs/**)"
+      }
+    ],
+    "changed_representations": [
+      "argv",
+      "bounded_argv"
+    ],
+    "all_other_fields_equal": true,
+    "effective_rule": "Write(/home/grokbot/axiom-e2e/axm-12/ubuntu-20261121-t12/d4-prepare-02/operator-inputs/**)",
+    "candidate_activated": false,
+    "argv_digest_encoding": "JSON compact separators, UTF-8"
+  },
+  "documented_rule_static_validation": "PASS",
+  "vendor_matcher_status": "UNVERIFIED",
+  "path_resolution_results": [
+    {
+      "case": "historical",
+      "rule": "Write(/home/grokbot/axiom-e2e/axm-12/ubuntu-20261121-t12/d4-prepare-02/operator-inputs/**)",
+      "path": "/home/grokbot/axiom-e2e/axm-12/ubuntu-20261121-t12/d4-prepare-02/operator-inputs/D4-EXECUTE-01/config.json",
+      "allowed": false,
+      "expected": false
+    },
+    {
+      "case": "Write_double_slash",
+      "rule": "Write(//home/grokbot/axiom-e2e/axm-12/ubuntu-20261121-t12/d4-prepare-02/operator-inputs/**)",
+      "path": "/home/grokbot/axiom-e2e/axm-12/ubuntu-20261121-t12/d4-prepare-02/operator-inputs/D4-EXECUTE-01/config.json",
+      "allowed": false,
+      "expected": false
+    },
+    {
+      "case": "candidate",
+      "rule": "Edit(//home/grokbot/axiom-e2e/axm-12/ubuntu-20261121-t12/d4-prepare-02/operator-inputs/**)",
+      "path": "/home/grokbot/axiom-e2e/axm-12/ubuntu-20261121-t12/d4-prepare-02/operator-inputs/D4-EXECUTE-01/config.json",
+      "allowed": true,
+      "expected": true
+    },
+    {
+      "case": "sibling",
+      "rule": "Edit(//home/grokbot/axiom-e2e/axm-12/ubuntu-20261121-t12/d4-prepare-02/operator-inputs/**)",
+      "path": "/home/grokbot/axiom-e2e/axm-12/ubuntu-20261121-t12/d4-prepare-02/operator-inputs-other/a",
+      "allowed": false,
+      "expected": false
+    },
+    {
+      "case": "other_lab",
+      "rule": "Edit(//home/grokbot/axiom-e2e/axm-12/ubuntu-20261121-t12/d4-prepare-02/operator-inputs/**)",
+      "path": "/home/grokbot/axiom-e2e/axm-12/other/operator-inputs/a",
+      "allowed": false,
+      "expected": false
+    },
+    {
+      "case": "prefix",
+      "rule": "Edit(//home/grokbot/axiom-e2e/axm-12/ubuntu-20261121-t12/d4-prepare-02/operator-inputs/**)",
+      "path": "/home/grokbot/axiom-e2e/axm-12/ubuntu-20261121-t12/d4-prepare-02/operator-inputs2/a",
+      "allowed": false,
+      "expected": false
+    },
+    {
+      "case": "traversal",
+      "rule": "Edit(//home/grokbot/axiom-e2e/axm-12/ubuntu-20261121-t12/d4-prepare-02/operator-inputs/**)",
+      "path": "/home/grokbot/axiom-e2e/axm-12/ubuntu-20261121-t12/d4-prepare-02/operator-inputs/../outside/a",
+      "allowed": false,
+      "expected": false
+    },
+    {
+      "case": "synthetic_positive",
+      "allowed": true,
+      "expected": true
+    },
+    {
+      "case": "synthetic_negative",
+      "allowed": false,
+      "expected": false
+    },
+    {
+      "case": "symlink_escape",
+      "allowed": false,
+      "expected": false
+    },
+    {
+      "case": "traversal_escape",
+      "allowed": false,
+      "expected": false
+    }
+  ],
+  "permission_surface_audit": {
+    "private_artifact_sha256": "8c82a8609f8ca16e509687d6c7adec656db8fc91eff1943761907a43cf31e162",
+    "result": "PASS",
+    "scope": "Sanitized summary in companion Markdown; raw observations private"
+  },
+  "prompt_sha256": "310e54d9892f4a737889731680247292ec2f9dfcf5872b5f0e2014777f711e46",
+  "argv_sha256": "161efc6b16ff923e3066fbbe25b89e915940d29a8170dc457a87a40262337227",
+  "argv_digest_encoding": "SHA256 exact argv-candidate.json bytes; descriptor argv_sha256 uses compact JSON",
+  "scheduler_sha256": "a6ddf5287035a4bd84a1943ccd57c3596b7bc70ade3e76ec559637334dede52f",
+  "runner_sha256": "a6ddf5287035a4bd84a1943ccd57c3596b7bc70ade3e76ec559637334dede52f",
+  "guard_sha256": "7e32350b902e9637367628c611e18816d8c106beafed679ad0bc6dada6151121",
+  "guard_digest_encoding": "UTF-8 ast.get_source_segment, no trailing newline",
+  "synthetic_guard_results": {
+    "result": "PASS",
+    "started_at": "2026-12-16T19:41:40.977394+00:00",
+    "completed_at": "2026-12-16T19:41:41.053135+00:00",
+    "tests": [
+      {
+        "case": "positive_exact_payload",
+        "control": "original qualification_guard",
+        "expected_accept": true,
+        "accepted": true,
+        "reason": null,
+        "public_workflow_selection": "REAL_READ_ONLY"
+      },
+      {
+        "case": "bad_manifest_hash",
+        "control": "original qualification_guard",
+        "expected_accept": false,
+        "accepted": false,
+        "reason": "readiness manifest changed",
+        "public_workflow_selection": "REAL_READ_ONLY"
+      },
+      {
+        "case": "wrong_manifest_reference",
+        "control": "original qualification_guard",
+        "expected_accept": false,
+        "accepted": false,
+        "reason": "readiness manifest changed",
+        "public_workflow_selection": "REAL_READ_ONLY"
+      },
+      {
+        "case": "obsolete_preparation_manifest",
+        "control": "original qualification_guard",
+        "expected_accept": false,
+        "accepted": false,
+        "reason": "BLOCKED_PREPARATION: readiness and separate execution dispatch required",
+        "public_workflow_selection": "REAL_READ_ONLY"
+      },
+      {
+        "case": "functional_payload",
+        "control": "original qualification_guard",
+        "expected_accept": false,
+        "accepted": false,
+        "reason": "runner command/configuration differs from authorized dispatch",
+        "public_workflow_selection": "REAL_READ_ONLY"
+      },
+      {
+        "case": "workflow_identity",
+        "control": "original qualification_guard",
+        "expected_accept": false,
+        "accepted": false,
+        "reason": "runner command/configuration differs from authorized dispatch",
+        "public_workflow_selection": "REAL_READ_ONLY"
+      },
+      {
+        "case": "project_identity",
+        "control": "original qualification_guard",
+        "expected_accept": false,
+        "accepted": false,
+        "reason": "runner command/configuration differs from authorized dispatch",
+        "public_workflow_selection": "REAL_READ_ONLY"
+      },
+      {
+        "case": "work_item_identity",
+        "control": "original qualification_guard",
+        "expected_accept": false,
+        "accepted": false,
+        "reason": "runner command/configuration differs from authorized dispatch",
+        "public_workflow_selection": "REAL_READ_ONLY"
+      },
+      {
+        "case": "repository_identity",
+        "control": "original qualification_guard",
+        "expected_accept": false,
+        "accepted": false,
+        "reason": "runner command/configuration differs from authorized dispatch",
+        "public_workflow_selection": "REAL_READ_ONLY"
+      },
+      {
+        "case": "missing_dispatch",
+        "control": "original qualification_guard",
+        "expected_accept": false,
+        "accepted": false,
+        "reason": "BLOCKED_PREPARATION: readiness and separate execution dispatch required",
+        "public_workflow_selection": "REAL_READ_ONLY"
+      },
+      {
+        "case": "changed_binary_artifact",
+        "control": "original qualification_guard",
+        "expected_accept": false,
+        "accepted": false,
+        "reason": "release binary changed",
+        "public_workflow_selection": "REAL_READ_ONLY"
+      },
+      {
+        "case": "authority_absent",
+        "control": "independent preparation control; NOT scheduler guard",
+        "rejected": true
+      },
+      {
+        "case": "authority_incompatible",
+        "control": "independent preparation control; NOT scheduler guard",
+        "rejected": true
+      },
+      {
+        "case": "permissions_diverge",
+        "control": "independent preparation control; NOT scheduler guard",
+        "rejected": true
+      },
+      {
+        "case": "required_artifact_changed",
+        "control": "independent preparation control; NOT scheduler guard",
+        "rejected": true
+      },
+      {
+        "case": "obsolete_attempt",
+        "control": "independent preparation control; NOT scheduler guard",
+        "rejected": true
+      },
+      {
+        "case": "guard_does_not_validate_human_authority",
+        "control": "original qualification_guard",
+        "expected_accept": true,
+        "accepted": true,
+        "reason": null,
+        "public_workflow_selection": "REAL_READ_ONLY"
+      },
+      {
+        "case": "guard_does_not_validate_operator_permissions",
+        "control": "original qualification_guard",
+        "expected_accept": true,
+        "accepted": true,
+        "reason": null,
+        "public_workflow_selection": "REAL_READ_ONLY"
+      }
+    ],
+    "public_selection_mocked": false,
+    "no_launch_calls": true,
+    "no_real_config": true,
+    "no_claim": true,
+    "guard_sha256": "7e32350b902e9637367628c611e18816d8c106beafed679ad0bc6dada6151121",
+    "guard_hash_encoding": "UTF-8 ast.get_source_segment, no trailing newline",
+    "limitations": [
+      "Positive manifest is synthetic, not final dispatch",
+      "No human-auth, operator-permission, freshness or general-artifact validation is attributed to scheduler guard",
+      "Phase B must run exact final-reference checks before inference"
+    ]
+  },
+  "final_reference_guard_result": "NOT_RUN_AWAITING_FINAL_BINDING",
+  "final_reference_guard_negative_results": [],
+  "final_manifest_frozen_at": null,
+  "final_guard_validation_started_at": null,
+  "final_guard_validation_completed_at": null,
+  "readiness_recorded_at": "2026-12-16T19:44:16.138115+00:00",
+  "first_qualification_process_started_at": null,
+  "pre_dispatch_timing_verified": false,
+  "readiness_result": "PREPARATION_VALIDATED_AWAITING_FINAL_BINDING",
+  "human_authorization_verified": true,
+  "human_authorization": {
+    "permalink": "https://linear.app/rgomids/issue/AXM-12#comment-82ff1eee",
+    "decision_actor": "Rafael Gomides",
+    "decision_at": "2026-12-16T16:35:00-03:00",
+    "record_created_at": "2026-12-16T19:36:02.006Z",
+    "record_id": "82ff1eee-cb28-4f33-b8f0-f847c52e3b2e",
+    "verification": "Linear comment read-back; attributed human decision recorded by Maestro, not a direct human-authored transcript",
+    "phase_b": "SEPARATE_MAESTRO_DISPATCH_ONLY",
+    "envelope": {
+      "processes_max": 7,
+      "claude_max": 4,
+      "codex_max": 3,
+      "seconds_max": "1568.23014777246863",
+      "new_processes_max": 5,
+      "new_claude_max": 2,
+      "new_codex_max": 3,
+      "additional_seconds_max": "1500",
+      "per_process_seconds_max": 300,
+      "effort": "low",
+      "retry": "one last corrective initiator attempt; no later retry"
+    },
+    "scope": "Only historical Write(/path/**) replaced by Edit(//path/**), same private operator-inputs directory",
+    "reference_caveat": "The record embedded authority_ref points to prior completion a6084876; use the actual decision permalink 82ff1eee and explicit body/user authority. No historical completion is substituted for the new decision."
+  },
+  "historical_consumption": {
+    "processes": 2,
+    "claude": 2,
+    "codex": 0,
+    "seconds": "68.23014777246863",
+    "attempts": [
+      {
+        "attempt": "D4-EXECUTE-01",
+        "claude": 1,
+        "seconds": "43.095768451690674"
+      },
+      {
+        "attempt": "D4-EXECUTE-02-B",
+        "claude": 1,
+        "seconds": "25.134379320777953"
+      }
+    ]
+  },
+  "current_attempt_consumption": {
+    "processes": 0,
+    "claude": 0,
+    "codex": 0,
+    "seconds": "0"
+  },
+  "cumulative_consumption": {
+    "processes": 2,
+    "claude": 2,
+    "codex": 0,
+    "seconds": "68.23014777246863",
+    "attempts": [
+      {
+        "attempt": "D4-EXECUTE-01",
+        "claude": 1,
+        "seconds": "43.095768451690674"
+      },
+      {
+        "attempt": "D4-EXECUTE-02-B",
+        "claude": 1,
+        "seconds": "25.134379320777953"
+      }
+    ]
+  },
+  "remaining_numeric_budget": {
+    "processes": 5,
+    "claude": 2,
+    "codex": 3,
+    "seconds": "1500"
+  },
+  "remaining_execution_authority": "None in this engineering run; separately gated Maestro Phase B dispatch only",
+  "execution_id": null,
+  "runtime_processes": [],
+  "attempts": [],
+  "permission_denials": [],
+  "proof_results": [
+    {
+      "proof": "native_matching",
+      "result": "NOT_RUN"
+    },
+    {
+      "proof": "native_initiation",
+      "result": "NOT_RUN"
+    },
+    {
+      "proof": "writer_claude",
+      "result": "NOT_RUN"
+    },
+    {
+      "proof": "writer_codex",
+      "result": "NOT_RUN"
+    },
+    {
+      "proof": "reviewer",
+      "result": "NOT_RUN"
+    },
+    {
+      "proof": "inspector",
+      "result": "NOT_RUN"
+    },
+    {
+      "proof": "authenticated_messages",
+      "result": "NOT_RUN"
+    },
+    {
+      "proof": "commits",
+      "result": "NOT_RUN"
+    },
+    {
+      "proof": "integration",
+      "result": "NOT_RUN"
+    },
+    {
+      "proof": "same_repository_source_scope",
+      "result": "NOT_RUN"
+    }
+  ],
+  "authenticated_messages": [],
+  "local_commits": [],
+  "integration_result": "NOT_RUN",
+  "source_scope_result": "NOT_RUN",
+  "observability_limitations": [
+    "Candidate cannot authorize launch",
+    "Static permission model and installed implementation inspection are not vendor matcher execution",
+    "Synthetic guard manifest is not the final dispatch binding",
+    "Final manifest, expected config references, final prompt/argv and guard must be frozen and checked by Maestro before qualification",
+    "Historical PRE_DISPATCH_BINDING_VALIDATION_INCOMPLETE remains unchanged",
+    "Scoped process/state snapshots do not prove absence of all transient writes or host/network effects"
+  ],
+  "snapshots_before": {
+    "private_artifact_sha256": "3a41865d6dae8c0d275e16d16758ff898eeedd6fa2644c299d4220a680017ef4",
+    "result": "PASS",
+    "scope": "Sanitized summary in companion Markdown; raw observations private"
+  },
+  "snapshots_after": {
+    "private_artifact_sha256": "20f301082c4241f9838638cd5ac181b01f243728642bcef9bbc18a2bc66159a9",
+    "result": "PASS",
+    "scope": "Sanitized summary in companion Markdown; raw observations private"
+  },
+  "cleanup": {
+    "real_attempt_state_created": false,
+    "synthetic_state_retained_privately": true,
+    "qualification_processes_started": 0
+  },
+  "technical_decisions": [
+    "One candidate Edit rule substitution; no effective configuration activation",
+    "Original guard called directly without launch/claim; real read-only Workflow selection, no mocks",
+    "Human authority, permission descriptors, stale manifest and required artifact checks are complementary controls",
+    "Private one-shot engineering scripts are ephemeral evidence, not durable product automation",
+    "Prompt changes limited to attempt/authority/manifest, corrected historical ledger and Write-versus-Edit rule wording"
+  ],
+  "deferred_findings": [
+    "PRE_DISPATCH_BINDING_VALIDATION_INCOMPLETE remains historical for attempt 02",
+    "NATIVE_PERMISSION_MATCHING remains UNVERIFIED",
+    "D3-C T14/P-AC7 historical FAIL and deferral preserved",
+    "D5 human T11 pending",
+    "D6 delivery/acceptance not granted"
+  ],
+  "remaining_work": [
+    "Maestro builds real final dispatch binding under separate Phase B instruction",
+    "Freeze final manifest/prompt/argv/expected config and authority references",
+    "Validate guard positive and negatives against exact final references and complementary controls before any inference",
+    "Record final gate timestamps in required order; any byte change invalidates readiness",
+    "Do not create the real config on behalf of Claude"
+  ],
+  "commits": [],
+  "remote_sha": null,
+  "remote_sha_verified": false,
+  "git_push_status": "PENDING",
+  "pr_url": "https://github.com/rgomids/axiom/pull/407",
+  "ci_status": "ENTRY_HEAD_SUCCESS; NEW_HEAD_PENDING",
+  "backend_recommendation": "NO_GO",
+  "human_acceptance": "NOT_GRANTED",
+  "next_gate": "PREPARATION_VALIDATED_AWAITING_FINAL_BINDING",
+  "linear_published": false,
+  "gitleaks": "NOT_AVAILABLE",
+  "repository_checks": "PENDING",
+  "entry_head": "ae17327146354d3236a3501a2738d47f93f32ca8",
+  "publication_note": "Pre-commit observation snapshot; private final receipt records actual commit/push/remote SHA and CI after publication. No circular self-commit assertion."
+}

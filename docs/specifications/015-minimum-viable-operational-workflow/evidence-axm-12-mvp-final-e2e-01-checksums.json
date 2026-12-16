@@ -1,0 +1,123 @@
+{
+  "source_sha": "089f0f9159af9200d56a83d9eeab7ab42e188995",
+  "private_evidence_root": "/home/grokbot/axiom-e2e/axm-12/ubuntu-20261121-t12/evidence/MVP-FINAL-E2E-01",
+  "note": "Hashes bind private sanitized/unpublished observations; raw private logs and ephemeral collectors are not imported into Git. Report and JSON files bound by their Git blob/commit, not self-referential hashes.",
+  "private_evidence_files": [
+    {
+      "path": "SHA256SUMS",
+      "bytes": 718,
+      "sha256": "a165d3f584c80966382f9fa5729a83cc4b167dd39a8c239a3cc3668c08aa4073"
+    },
+    {
+      "path": "install.log",
+      "bytes": 2650,
+      "sha256": "1393c748fdf5affaa2830f280588c0bc5addf0f78404fb7e64a5e5f930ef590e"
+    },
+    {
+      "path": "install-replay.stdout",
+      "bytes": 488,
+      "sha256": "602cc33e1912e8e98e8f262ea4b71c3463c769a1c4ad24e0d078b2a67656f5e9"
+    },
+    {
+      "path": "go-test.log",
+      "bytes": 2235,
+      "sha256": "ddea43cd4face962a7f535c2a41533604c9583a2386998553a71c5406f44c3bc"
+    },
+    {
+      "path": "go-vet.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "mod-verify.log",
+      "bytes": 21,
+      "sha256": "b4537ed75f533f993f371954de47e42a793b8e5b0587577de7e27fb3e50696bd"
+    },
+    {
+      "path": "format.log",
+      "bytes": 106,
+      "sha256": "86a3fc4f9de171716d98c9a85fc246777e0f819e77fe4ce8f5e2a4def8d800f2"
+    },
+    {
+      "path": "tidy.log",
+      "bytes": 129,
+      "sha256": "b62740af4d85fa10380e1f02731d2fd90b758980c7a240482d74633f0fe50760"
+    },
+    {
+      "path": "docs-offline.log",
+      "bytes": 1750,
+      "sha256": "9ba325cd6879bac9ac586f32c03f83f9b5316487aeefe45d9e736465ab3e0103"
+    },
+    {
+      "path": "validate-repository.log",
+      "bytes": 1138,
+      "sha256": "efd148997ef7b53f99bc3afcdc14614f700289c6df4e2ac3ba088caa18a805f7"
+    },
+    {
+      "path": "race.log",
+      "bytes": 60,
+      "sha256": "bcd3567ad97fdf5efa956a2d361fc3af77867bc977f4c224fc26d22ff130f817"
+    },
+    {
+      "path": "race-cgo.log",
+      "bytes": 2578,
+      "sha256": "8c7a68c9232fc49ffbf965102b0336b3fe600a175e022ce78b3b450d21b6dd4a"
+    },
+    {
+      "path": "staticcheck.log",
+      "bytes": 224,
+      "sha256": "02fa0258aee2b360a78405e5b8f58a3677c4cf9f74beff19d7c2815f042cd48b"
+    },
+    {
+      "path": "staticcheck-existing.log",
+      "bytes": 1023,
+      "sha256": "d677ebc7280ebb77081e97c68bb8f1a7a4437e0c6996a0fe0b9a65f7ebd546cc"
+    },
+    {
+      "path": "project.stdout",
+      "bytes": 942,
+      "sha256": "d861c4ecd3e2c1a5e0745eb954c039919533de02913e4d990249a60f28493a13"
+    },
+    {
+      "path": "workflow.stdout",
+      "bytes": 4001,
+      "sha256": "d289cb6d9332bc08c46f270ed89de77e1c3c5d8fff74e7c3fc6c455a5e9f12ca"
+    },
+    {
+      "path": "workflow-validation.stdout",
+      "bytes": 4001,
+      "sha256": "c411ea7aea68e3fb5b507d3b5997040967cc89e70f86eebe4cd6c5ba32f5bb2a"
+    },
+    {
+      "path": "docs.stdout",
+      "bytes": 3167,
+      "sha256": "c099022dc72eeb1b2393b2d324851bb115d420a83fa1e90b9179319078c86fef"
+    },
+    {
+      "path": "codex-auth.stdout",
+      "bytes": 720,
+      "sha256": "acdfa568f5d0e8ac640696169cb80f4d63dd73c921734247af0af35963deb00b"
+    },
+    {
+      "path": "claude-auth.stdout",
+      "bytes": 634,
+      "sha256": "6c124c88ea7cf9e8170a8271e111ff77438bb10339fdd1140f08914f661f900e"
+    },
+    {
+      "path": "v8-clean-access-r2.private.log",
+      "bytes": 2747233,
+      "sha256": "49c69dd660fcefccadedbb4f8308a1e295fb4cfcb4614252791342ac7e3975b6"
+    },
+    {
+      "path": "v8-inputs/check.py",
+      "bytes": 2691,
+      "sha256": "1ba8627a754a30100ba72edfc4cc2421670a74759618af13dc509183690f8f1d"
+    }
+  ],
+  "published_summary_sha256": "e613adc2ea5f8cb25a421e0548541f3f8494fbc87d0cc6e0ba1d8b593c8d543f"
+}
