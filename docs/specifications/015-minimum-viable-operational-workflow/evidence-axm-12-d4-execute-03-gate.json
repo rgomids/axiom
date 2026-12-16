@@ -1,0 +1,275 @@
+{
+  "schema_version": 1,
+  "work_item": "AXM-12",
+  "stage": "implement",
+  "attempt": "D4-EXECUTE-03",
+  "gate": "FINAL_PRE_INFERENCE",
+  "publisher": "maestro",
+  "method": "deterministic Python gate, no model process, original sealed qualification_guard imported without launch/claim",
+  "readiness_result": "READY_FOR_D4_EXECUTION",
+  "authority_ref": "https://linear.app/rgomids/issue/AXM-12#comment-82ff1eee",
+  "final_manifest_sha256": "4d5c0b8bb54e20766cd026831110c8dabfaa494a31d82951ad3c9c84abb63b69",
+  "gate_record_sha256": "bc9beecc4abe360174e297483d0479ba16687239af7ce52a066b31414f8b68f3",
+  "frozen_artifacts": {
+    "final-manifest.json": "4d5c0b8bb54e20766cd026831110c8dabfaa494a31d82951ad3c9c84abb63b69",
+    "dispatch-binding.json": "588c1b763ce59aea14935320dafddc6b2395c1e6d0ee53c6d172a73e1a5878e2",
+    "final-initiator-prompt.txt": "f552bb45cf8e09686f823adc995ae3921f7aed43df53cbe036820c258f6ae719",
+    "final-argv.json": "161efc6b16ff923e3066fbbe25b89e915940d29a8170dc457a87a40262337227",
+    "expected-config.json": "7fc91cbb85391c5cd0fc4ab60781a32cd861c11cc5cd4f87d54525b38a047880",
+    "<maestro-prompts>/AXM-12-implement-D4-EXECUTE-03-prompt.txt": "9aef0c340ef87fb46c1d50079242a924eb6d5697d305843e1e204ec85f6eb2c8",
+    "<lab>/d4-prepare-02/scheduler.py": "a6ddf5287035a4bd84a1943ccd57c3596b7bc70ade3e76ec559637334dede52f",
+    "d4-execute-03/candidate-manifest.json": "9cfc15461dfb054932429b3329b537192708813ed542a99a3dcd12d7ff40bdf9",
+    "d4-execute-03/operators-candidate.json": "348f24e6969864b92ac9876d6359ca8e711ff0dccfaaa270fd143335d8253655"
+  },
+  "final_manifest_frozen_at": "2026-12-16T19:53:48.620525+00:00",
+  "final_guard_validation_started_at": "2026-12-16T19:53:48.624230+00:00",
+  "final_guard_validation_completed_at": "2026-12-16T19:53:48.815621+00:00",
+  "readiness_recorded_at": "2026-12-16T19:53:48.815642+00:00",
+  "first_qualification_process_started_at": null,
+  "timestamp_order_verified_pre_dispatch": true,
+  "checklist": {
+    "no_duplicate_dispatch": "PASS",
+    "retry_available_no_real_attempt_dir": "PASS",
+    "dispatch_file_bound": "PASS",
+    "phase_a_artifacts_integrity": "PASS",
+    "candidate_manifest_sha": "PASS",
+    "prior_manifest_sha": "PASS",
+    "scheduler_runner_preserved": "PASS",
+    "guard_preserved": "PASS",
+    "binary_preserved": "PASS",
+    "claude_executable_preserved": "PASS",
+    "codex_executable_preserved": "PASS",
+    "argv_one_rule_diff": "PASS",
+    "argv_equals_operator_initiator": "PASS",
+    "tools_mode_model_unchanged": "PASS",
+    "inspector_unchanged": "PASS",
+    "initiator_other_fields_unchanged": "PASS",
+    "static_path_resolution": "PASS",
+    "write_scope_not_expanded": "PASS",
+    "ledger_historical": "PASS",
+    "envelope_correct": "PASS",
+    "authority_verified": "PASS",
+    "no_new_execution": "PASS",
+    "work_item_correct": "PASS",
+    "fixture_clean_no_remote": "PASS",
+    "no_real_claim": "PASS",
+    "no_concurrent_process": "PASS",
+    "final_manifest_no_fictitious_refs": "PASS",
+    "expected_config_payload_equal": "PASS",
+    "guard_positive_final": "PASS",
+    "guard_negatives_final": "PASS",
+    "complementary_controls": "PASS",
+    "frozen_unchanged_after_guard": "PASS"
+  },
+  "final_reference_guard_result": "PASS",
+  "final_reference_guard_positive": {
+    "case": "positive_final_references",
+    "expected_accept": true,
+    "accepted": true
+  },
+  "final_reference_guard_negative_results": [
+    {
+      "case": "bad_manifest_hash",
+      "accepted": false,
+      "reason": "readiness manifest changed"
+    },
+    {
+      "case": "wrong_manifest_reference",
+      "accepted": false,
+      "reason": "readiness manifest changed"
+    },
+    {
+      "case": "candidate_inert_manifest",
+      "accepted": false,
+      "reason": "BLOCKED_PREPARATION: readiness and separate execution dispatch required"
+    },
+    {
+      "case": "consumed_02b_manifest_guard_view",
+      "accepted": true,
+      "reason": null
+    },
+    {
+      "case": "payload_deadline",
+      "accepted": false,
+      "reason": "runner command/configuration differs from authorized dispatch"
+    },
+    {
+      "case": "payload_workflow",
+      "accepted": false,
+      "reason": "runner command/configuration differs from authorized dispatch"
+    },
+    {
+      "case": "payload_project",
+      "accepted": false,
+      "reason": "runner command/configuration differs from authorized dispatch"
+    },
+    {
+      "case": "payload_attempt_directory",
+      "accepted": false,
+      "reason": "runner command/configuration differs from authorized dispatch"
+    },
+    {
+      "case": "payload_argv",
+      "accepted": false,
+      "reason": "runner command/configuration differs from authorized dispatch"
+    },
+    {
+      "case": "payload_work_item",
+      "accepted": false,
+      "reason": "runner command/configuration differs from authorized dispatch"
+    },
+    {
+      "case": "payload_repository",
+      "accepted": false,
+      "reason": "runner command/configuration differs from authorized dispatch"
+    },
+    {
+      "case": "manifest_missing_dispatch",
+      "accepted": false,
+      "reason": "BLOCKED_PREPARATION: readiness and separate execution dispatch required"
+    },
+    {
+      "case": "manifest_not_ready",
+      "accepted": false,
+      "reason": "BLOCKED_PREPARATION: readiness and separate execution dispatch required"
+    },
+    {
+      "case": "manifest_binary_changed",
+      "accepted": false,
+      "reason": "release binary changed"
+    },
+    {
+      "case": "manifest_runner_config_changed",
+      "accepted": false,
+      "reason": "runner command/configuration differs from authorized dispatch"
+    }
+  ],
+  "known_guard_boundary": "Sealed guard alone accepts the consumed 02-B READY manifest; rejection enforced by complementary controls (consumed_02b_manifest_reference).",
+  "complementary_control_results": [
+    {
+      "case": "authority_historical_af22b0bc",
+      "control": "complementary Maestro control; NOT scheduler guard",
+      "rejected": true
+    },
+    {
+      "case": "attempt_obsolete_02b",
+      "control": "complementary Maestro control; NOT scheduler guard",
+      "rejected": true
+    },
+    {
+      "case": "dispatch_file_changed",
+      "control": "complementary Maestro control; NOT scheduler guard",
+      "rejected": true
+    },
+    {
+      "case": "binding_changed",
+      "control": "complementary Maestro control; NOT scheduler guard",
+      "rejected": true
+    },
+    {
+      "case": "consumed_02b_manifest_reference",
+      "control": "complementary Maestro control; NOT scheduler guard",
+      "rejected": true
+    },
+    {
+      "case": "prompt_changed",
+      "control": "complementary Maestro control; NOT scheduler guard",
+      "rejected": true
+    },
+    {
+      "case": "argv_changed",
+      "control": "complementary Maestro control; NOT scheduler guard",
+      "rejected": true
+    },
+    {
+      "case": "historical_write_rule",
+      "control": "complementary Maestro control; NOT scheduler guard",
+      "rejected": true
+    },
+    {
+      "case": "broader_write_scope",
+      "control": "complementary Maestro control; NOT scheduler guard",
+      "rejected": true
+    }
+  ],
+  "static_path_resolution": [
+    {
+      "case": "historical",
+      "rule": "Write(<lab>/d4-prepare-02/operator-inputs/**)",
+      "path": "<lab>/d4-prepare-02/operator-inputs/D4-EXECUTE-01/config.json",
+      "allowed": false,
+      "expected": false
+    },
+    {
+      "case": "candidate",
+      "rule": "Edit(/<lab>/d4-prepare-02/operator-inputs/**)",
+      "path": "<lab>/d4-prepare-02/operator-inputs/D4-EXECUTE-01/config.json",
+      "allowed": true,
+      "expected": true
+    },
+    {
+      "case": "sibling",
+      "rule": "Edit(/<lab>/d4-prepare-02/operator-inputs/**)",
+      "path": "<lab>/d4-prepare-02/operator-inputs-other/a",
+      "allowed": false,
+      "expected": false
+    },
+    {
+      "case": "prefix",
+      "rule": "Edit(/<lab>/d4-prepare-02/operator-inputs/**)",
+      "path": "<lab>/d4-prepare-02/operator-inputs2/a",
+      "allowed": false,
+      "expected": false
+    },
+    {
+      "case": "traversal",
+      "rule": "Edit(/<lab>/d4-prepare-02/operator-inputs/**)",
+      "path": "<lab>/d4-prepare-02/operator-inputs/../outside/a",
+      "allowed": false,
+      "expected": false
+    },
+    {
+      "case": "other_root",
+      "rule": "Edit(/<lab>/d4-prepare-02/operator-inputs/**)",
+      "path": "<home>/axiom-e2e/axm-12/other/operator-inputs/a",
+      "allowed": false,
+      "expected": false
+    }
+  ],
+  "documented_rule_static_validation": "PASS",
+  "vendor_matcher_status": "UNVERIFIED",
+  "permission_rule_change": {
+    "from": "Write(/<lab-abs>/d4-prepare-02/operator-inputs/**)",
+    "to": "Edit(//<lab-abs>/d4-prepare-02/operator-inputs/**)",
+    "tools_permission_mode_models": "unchanged"
+  },
+  "historical_consumption": {
+    "processes": 2,
+    "claude": 2,
+    "codex": 0,
+    "seconds": "68.23014777246863"
+  },
+  "authorized_envelope": {
+    "processes_max": 7,
+    "claude_max": 4,
+    "codex_max": 3,
+    "seconds_max": "1568.23014777246863",
+    "new_processes_max": 5,
+    "new_claude_max": 2,
+    "new_codex_max": 3,
+    "additional_seconds_max": "1500",
+    "per_process_seconds_max": 300,
+    "effort": "low",
+    "retry": "one last corrective initiator attempt; no later retry"
+  },
+  "qualification_processes_started_by_gate": 0,
+  "real_config_created": false,
+  "execution_created": false,
+  "limitations": [
+    "Vendor matcher not executed; rule validated statically against documented anchoring only",
+    "Sealed guard alone accepts the consumed 02-B READY manifest; rejection enforced by complementary Maestro controls",
+    "Raw manifests, prompts, argv environment and guard-negative fixtures remain private in the lab"
+  ],
+  "backend_recommendation": "NO_GO",
+  "human_acceptance": "NOT_GRANTED"
+}
